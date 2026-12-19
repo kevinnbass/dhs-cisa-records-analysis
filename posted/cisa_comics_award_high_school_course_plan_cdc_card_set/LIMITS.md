@@ -19,15 +19,16 @@
   (4,958 of 4,975 transcribed, 17 declined by the service; a transcription is a lead, read on the image before a
   word is drawn) "high school" stands on 17 pages, all of them pages of these monthly reports but one (DHS_Part_41 file page 294,
   another matter: a Justice Department curriculum on extremism for which CISA's advice was asked). None of the 17 says a lesson
-  was given or the novels were used with students.
+  was given or the novels were used with students. 393 picture pages of DHS_Part_41 to 43 are not transcribed: the negative holds
+  for the pages read and the pages transcribed.
 - (d) The eight reports are the contractor's own words (CTEC writes "we"; "Completed By: Kannan Raj, PM"). The CDC sentence of
   report No. 18 (DHS_Part_43 file page 74) is the contractor reporting what CDC would like, not CDC's words. The message of March 6,
   2023 (DHS_Part_44 file page 52) is from a CISA writer whose name is blanked.
 - (e) What became of CDC's graphic novel is not shown on the pages read. The report's next sentence (DHS_Part_43 file page 74):
   "CDC and CTEC will follow up once CDC makes the necessary contract amendments to fund its graphic novel initiative."
-  No later report in the set mentions the CDC novel again: the contractor's monthly reports No. 19 to 23 (April to August 2023;
-  DHS_Part_43 file pages 89, 149, 155, 171, 178 and 183) do not print "CDC" (searched in their transcriptions; the same search
-  finds it in No. 18). Report No. 18 stands twice in the file with one phrase different: file page 74 "By way of the ESR PPS
+  The contractor's monthly reports No. 19 to 23 (April to August 2023; DHS_Part_43 file pages 89, 149, 155, 171, 178 and 183) do
+  not print "CDC" (searched in their transcriptions; the same search finds it in No. 18); 393 picture pages of DHS_Part_41 to 43
+  are not transcribed. Report No. 18 stands twice in the file with one phrase different: file page 74 "By way of the ESR PPS
   team", file page 144 "By way of the ESR MDM Branch"; the sentence quoted is the same in both.
 - (f) The name CTEC: "Cybermedia Technologies d/b/a CTEC, Inc." (DHS_Part_42 file page 362, an invoice; the same on later invoices).
 
@@ -40,7 +41,8 @@
 - Seven of the eight name the Resilience graphic novel series in their plan for the high school course. The report for October
   2022 (No. 13, DHS_Part_43 file page 20) tells of a discussion with high school teachers and administrators in Rhode Island on
   10/1 and does not name the series in that paragraph.
-- 7,147 of the release's 19,955 pages are pictures and have no text layer. 384 of the 454 pages of DHS_Part_44 are pictures.
+- At least 7,147 of the release's 19,955 pages are pictures and have no text layer; that count was made before 463 more pages of
+  DHS_Part_41 to 44, which hold only the release's banner, were found to be pictures too. All 454 pages of DHS_Part_44 are pictures.
 
 ## What the pages show and do not show
 - The course is a plan on every page read: "will include", "will feature", outlines, a proof of concept; only the discussion of
