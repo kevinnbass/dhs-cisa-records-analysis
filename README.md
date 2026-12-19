@@ -26,8 +26,16 @@ and "CISA to HSGAC 7/21/2025 Letter" (883 pages). 2,029 pages hold none of the f
 e-mails are blanked.
 
 The text layer of 7,147 of the 19,955 pages holds fewer than five words beside those marks: such a page is a picture.
-7,088 of them embed a picture, 4,916 distinct pictures in all, because the same page stands in several files; 59 embed none. No search of the files' text sees the words on these pages. Each folder says under
-"Limits" what that means for its count.
+7,088 of them embed a picture, 4,916 distinct pictures in all, because the same page stands in several files; 59 embed none. No
+search of the files' text sees the words on these pages. Each folder says under "Limits" what that means for its count.
+
+CORRECTED 2026-12-18 (US Central): that count is too low. 463 more pages, all in DHS_Part_41 to DHS_Part_44 (49, 199, 145 and 70
+pages), hold in their text layer only the marks and a handling banner ("Not for Further Distribution // May Contain Personally
+Identifiable, Procurement Sensitive, ..."): they are pictures too, so at least 7,610 pages are pictures, and every page of
+DHS_Part_44 is one. Transcribed by machine so far: the first 7,147 (4,958 of their 4,975 distinct pictures; the service declined
+17) and the 70 of DHS_Part_44; 393 pages of DHS_Part_41, 42 and 43 are not transcribed. A transcription is a lead: a line stands
+on a card only after it was read on the image of its page. A statement in a folder here that "no page" shows something holds for
+the pages read and the pages transcribed.
 
 ## What this repository is not
 
