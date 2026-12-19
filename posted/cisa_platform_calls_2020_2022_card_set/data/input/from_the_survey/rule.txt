@@ -1,0 +1,95 @@
+RECORD D: THE MEETINGS IN SENATOR PAUL'S DHS RELEASE (Dec. 18, 2026). What a row is and how each column was read.
+
+SOURCES
+- The text layer of the 46 DHS files, read only. The one-pager is left out.
+- For pages without a usable text layer (fewer than 15 words once the release's own stamps are removed): the owner's transcriptions
+  (ocr/batch_release/<file>/pNNNN.json), as LEADS. By that rule 7,396 pages have no usable text layer; 4,947 of them have a
+  transcription; 2,449 have neither and were not searched. Every count is a floor ("at least").
+- Page images: rendered one at a time (pdftoppm -r 110) and read by eye; their hashes are in rendered_pages_sha256.txt.
+
+WHAT IS FOUND (raw_entries.tsv: one line per printed entry, before copies are joined; 1,233 lines)
+1. A calendar entry: a line "Start:" or "Start Time:" followed by a date (Outlook calendar print). The title is the nearest
+   "Subject:" line above it, within the same printed header. Kind: "calendar entry (Start:)".
+2. An invitation: a line "When:" followed by a date (a meeting request printed inside an e-mail). Kind: "invitation (When:)".
+3. An agenda or notes page: a page whose first 15 lines of words hold "Agenda", "Meeting Summary", "Meeting Minutes", "Minutes",
+   "Meeting Notes", "Readout" or "Memorandum for the Record", with a printed date within four lines of that word, and with no
+   e-mail header (From/Sent/Subject/To), no "Attendees", "Start Time", "Meeting number", "wrote:", "Deliverables" or web address
+   in those lines. Kind: "agenda" or "notes, minutes or summary".
+   Agendas and notes printed INSIDE e-mails are not found by this rule (they are found only when the e-mail carries a calendar
+   entry or a When: line). So the count of agendas and notes is a floor.
+- Dates are read as printed. Calendar prints use the time the page prints; some print UTC (Part 44: "(UTC)"), some local time;
+  invitations print a time zone or none. So the same meeting can print two times (see joining).
+
+COLUMNS OF meetings.tsv (one row a meeting as printed; 314 rows)
+- date, time_as_printed: the meeting's own date and start time as the entry prints them (not the date the e-mail was sent).
+- title_as_printed: the Subject line as the text layer (or transcription) gives it; OCR errors are kept as read ("OHS I FB").
+- organiser_domain: the domain of the first From: address of the entry's header; "Exchange address (DHS/CISA mail system)" when
+  the From: prints an /O=EXCHANGELABS address; "not read" when the text layer (or transcription) gives no domain on that line.
+  "not read" is NOT "not printed": on Part 22 p46 and Part 19 p61 the image prints a From address at fb.com that the text
+  layer lost. The sender of the pages the plan relies on was read on the image (result.md). organiser_as_printed: an "Organizer:" line as printed
+  (names under a bar stay [REDACTED] or blank).
+- outside_bodies: organisations from the address domains printed in the entry's header (From, To, CC) and its Required/Optional
+  Attendees lists, the attendee list followed onto the next page. CISA's own domains (cisa.dhs.gov, associates.cisa.dhs.gov,
+  dhs.ic.gov) are not outside bodies. A name without an address gives no organisation. A side under a bar gives nothing.
+  Classes, by the domain alone:
+    platform: fb.com, facebook.com, meta.com, instagram.com = Facebook or Meta; twitter.com = Twitter; google.com, youtube.com =
+      Google or YouTube; microsoft.com, linkedin.com = Microsoft or LinkedIn; amazon.com = Amazon; cloudflare.com; yahooinc.com;
+      reddit, tiktok, pinterest, nextdoor, wikimedia, discord, snap, apple, zoom.us (none of these last printed).
+      NOTE: Microsoft and Amazon are printed mostly on the long invitation lists of the Election Infrastructure Subsector
+      Coordinating Council (SCC), next to the election-equipment companies; see platform_meetings.tsv for small meetings.
+    other federal agency (DHS headquarters included): a fixed list (usdoj.gov, fbi.gov, nsa.gov, eac.gov, odni.gov, dni.gov,
+      nctc.gov, cdc.gov, va.gov, nist.gov, nitrd.gov, state.gov, uspis.gov, uspsoig.gov, hq.dhs.gov, ... see scripts/build.py)
+      and every .mil.
+    state and local government: every other .gov; state.xx.us and co.xx.us; .us names with county, city, sos, vote or elect;
+      and a short list of election offices whose address is not .gov (cco.hctx.net, wvsos.com, wysos.com, myokaloosa.com,
+      escambiavotes.com, douglascountyks.org, larimer.org, jacksoncounty.org, dos.myflorida.com, crowwing.us,
+      douglas-county.com, rov.ocgov.com, vote.cccounty.us, co.weber.ut.us), chosen by the domain's own name.
+    university or college: .edu.
+    personal mail address (persons not named): gmail.com, me.com, protonmail.com, yahoo.com, hotmail.com, outlook.com,
+      icloud.com, aol.com, comcast.net. Counted, never typed.
+    non-profit, research or news body: any other .org (cisecurity.org, ap.org, nased.org, sso.org, ...), named by domain.
+    company (address domain): everything else, named by domain. Whether a company was a CISA contractor is NOT read from the
+      domain; the tables only print the domain.
+  Where a bar covers the "@" (the page prints "███ reddit.com;"), the domain is still read from To, CC and attendee lines; such a
+  domain is kept only if the same domain is printed with "@" in some entry, or it is on the platform, federal, CISA or
+  personal-mail lists, or it is the end of exactly one domain printed with "@" ("crosoft.com" -> microsoft.com); otherwise it is
+  dropped and listed as dropped in domain_map.tsv (marked with a leading ~).
+  OCR variants of a domain are joined to an anchor domain (a known domain, or one printed in 30 or more entries) when the
+  spelling is at least 86% alike and the variant is 8 or more characters; a .gov, .us or .mil variant joins only a DHS or CISA
+  domain. Every join is listed in domain_map.tsv. One printed misspelling, "cloudfare.com" (Part 21 p442, as the page prints
+  it), is joined to Cloudflare. Some garbled leftovers stay as read (for example "1o.com", "fla.com" on the DHS/FB calls).
+- kind_of_page: as above. took_place: "the page reports it (notes, minutes or summary)" only for kind 3 notes; "agenda only
+  (a plan)"; "invitation or calendar entry only (a plan)"; "canceled as printed" (title opens Canceled:). AN INVITATION IS A PLAN.
+  "Meeting Status: Accepted" is copied as printed and is not read as the meeting having taken place.
+- recurrence_as_printed: a "Recurrence:" or "Recurrence Pattern:" line other than "(none)". Recurrences printed elsewhere
+  (for example in a When: line "Occurs the first Wednesday of every 1 month(s)") are NOT carried (found in the sample, M0312).
+- source: "text layer" when at least one copy is in the text layer; otherwise "transcription only (lead)".
+- file, page_in_file: the anchor line's page; pages_spanned in raw_entries.tsv when the header runs over two pages.
+  printed_number: the numbers the page prints in its foot (production pages "Page NNNNNN", and the six-digit number by "Rand
+  Paul"); never computed.
+
+COPIES (JOINING)
+- Stage 1 (meetings.tsv rows): entries with the same date, the same start time and the same title are one row. The title is
+  compared after removing prefixes FW:, RE:, Accepted:, Updated invitation:, Invitation:, SAVE THE DATE:, HOLD:, [REDACTED],
+  a Google Calendar suffix " @ Thu ...", all characters but letters and digits, and folding l/1/| to i, 0 to o, rn to m.
+  1,233 printed entries became 314 rows (919 joined).
+- Stage 2 (meeting units, the counting unit): rows of the same date whose titles are alike (equal, one inside the other, or
+  85% alike) are one meeting; untitled rows join a titled meeting of the same date and start time. 314 rows -> 176 meetings
+  (canceled rows not counted). Column meeting_unit; suspected_same_as lists the other rows of the unit.
+- Kept apart but marked: other meetings with the same date and the same printed start time (column
+  same_date_and_time_other_units). Counting those once gives the lowest floor (174).
+
+STANDING SERIES (series.tsv)
+- A series is a set of meetings whose title matches one of the patterns in scripts/build.py (SERIES), each pattern the printed
+  name and its variants; or any other title printed on three or more dates. dated_occurrences = distinct dates printed.
+  cadence_as_printed: a Recurrence line, or a word of the title (Weekly, Monthly, Bi-Monthly) as printed.
+
+COUNTS (counts.tsv)
+- Every count is of meeting units unless it says rows, and is a floor. By month and year: the meeting's printed date.
+  By body: meetings printing at least one address of the body. Platform named in the title: the title with spaces removed
+  matches the pattern in the filter column.
+- small meetings printing a platform (platform_meetings.tsv): a meeting whose invitees print a platform address among at most
+  eight outside bodies, or whose title names a platform or "industry". This leaves out the long SCC and Election Partner lists.
+
+PRIVATE PERSONS: no name or account of a member of the public is typed. Personal mail addresses are counted only. Names of
+officials and of company and contractor staff appear only where a page prints them, in the organiser column.

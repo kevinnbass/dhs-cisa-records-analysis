@@ -1,0 +1,74 @@
+element	card	picture	text	claims	source	font	size	x0	y0	x1	y1
+c1.e1	1	card_1_the_calls.png	HOMELAND SECURITY RECORDS  ·  THE STANDING CALLS		card.tsv:kicker	b	70	135	127	2043	179
+c1.e2	1	card_1_the_calls.png	1 / 4		label:n_of	b	70	2737.0625	125	2865.0625	186
+c1.e3	1	card_1_the_calls.png	At least 25 calls with the platforms were set on	C.calls	card.tsv:headline	h	112	134	292	2416	402
+c1.e4	1	card_1_the_calls.png	Homeland Security calendars from February 2020 to	C.calls	card.tsv:headline	h	112	135	412	2745	522
+c1.e5	1	card_1_the_calls.png	November 2022.	C.calls	card.tsv:headline	h	112	135	532	968	616
+c1.e6	1	card_1_the_calls.png	15 of the invitations came from a platform's address. 13 came from Facebook's.	C.from_platforms C.from_facebook	card.tsv:sub	b	76	135	692	2826	763
+c1.e7	1	card_1_the_calls.png	25	C.calls	count:calls	N	330	195	812	634	1064
+c1.e8	1	card_1_the_calls.png	calls set on the calendar (invitations and calendar entries), at least;		label:number_label	b	70	704	956	2799	1020
+c1.e9	1	card_1_the_calls.png	copies counted once		label:number_label	b	70	704	1046	1364	1111
+c1.e10	1	card_1_the_calls.png	ONE MARK A CALL, BY THE PLATFORMS THE PAGE PRINTS (A CALL WITH SEVERAL		card.tsv:label_1	b	70	135	1252	2858	1320
+c1.e11	1	card_1_the_calls.png	PLATFORMS HAS A MARK IN EACH ROW)		card.tsv:label_1	b	70	135	1339	1478	1403
+c1.e12	1	card_1_the_calls.png	the standing call		label:series_row	b	62	135	1485	597	1544
+c1.e13	1	card_1_the_calls.png	("USG | Industry")		label:series_row	b	62	135	1540	641	1615
+c1.e14	1	card_1_the_calls.png	10	C.series	count:series	x	76	2785.953125	1502	2864.953125	1559
+c1.e15	1	card_1_the_calls.png	Facebook or Meta		calls.tsv:platforms=Facebook or Meta	x	76	135	1672	767	1728
+c1.e16	1	card_1_the_calls.png	19	C.platform:Facebook or Meta	count:platform:Facebook or Meta	x	76	2788.484375	1672	2865.484375	1729
+c1.e17	1	card_1_the_calls.png	Twitter		calls.tsv:platforms=Twitter	x	76	135	1822	382	1878
+c1.e18	1	card_1_the_calls.png	7	C.platform:Twitter	count:platform:Twitter	x	76	2823.21875	1822	2865.21875	1878
+c1.e19	1	card_1_the_calls.png	Microsoft		calls.tsv:platforms=Microsoft	x	76	135	1972	473	2028
+c1.e20	1	card_1_the_calls.png	2	C.platform:Microsoft	count:platform:Microsoft	x	76	2819.5	1972	2865.5	2028
+c1.e21	1	card_1_the_calls.png	Google		calls.tsv:platforms=Google	x	76	135	2122	386	2193
+c1.e22	1	card_1_the_calls.png	5	C.platform:Google	count:platform:Google	x	76	2819.390625	2122	2865.390625	2178
+c1.e23	1	card_1_the_calls.png	five more (one call)		label:others_row	x	76	135	2269	800	2338
+c1.e24	1	card_1_the_calls.png	1	C.platform:others	count:platform:others	x	76	2835.390625	2272	2865.390625	2327
+c1.e25	1	card_1_the_calls.png	2020  (from Feb.)		label:year	b	62	789.0	2395	1275.0	2452
+c1.e26	1	card_1_the_calls.png	2021		label:year	b	62	1416.6470588235295	2397	1552.6470588235295	2444
+c1.e27	1	card_1_the_calls.png	2022		label:year	b	62	2101.3529411764707	2397	2250.3529411764707	2444
+c1.e28	1	card_1_the_calls.png	Nov. 2022		label:year	b	62	2431.0	2397	2715.0	2444
+c1.e29	1	card_1_the_calls.png	ringed: a call of the standing series  ·  others: LinkedIn, Pinterest, Reddit, Yahoo, Wikimedia		label:series_key	r	62	135	2491	2544	2550
+c1.e30	1	card_1_the_calls.png	WHO SENT THE INVITATION, AS THE PAGE PRINTS THE ADDRESS		card.tsv:label_2	b	70	135	2643	2266	2704
+c1.e31	1	card_1_the_calls.png	15  from a platform's address	C.from_platforms	count:from_platforms	x	76	135	2874	1138	2944
+c1.e32	1	card_1_the_calls.png	13  Facebook or Meta	C.sender:Facebook or Meta	count:sender:Facebook or Meta	x	72	211	2975	913	3030
+c1.e33	1	card_1_the_calls.png	2  Twitter	C.sender:Twitter	count:sender:Twitter	b	72	211	3070	511	3124
+c1.e34	1	card_1_the_calls.png	0  Microsoft	C.sender:Microsoft	count:sender:Microsoft	b	72	211	3166	600	3220
+c1.e35	1	card_1_the_calls.png	5  CISA or DHS	C.sender:CISA or DHS	count:sender:CISA or DHS	b	72	1591	2974	2079	3028
+c1.e36	1	card_1_the_calls.png	2  Center for Internet Security	C.sender:Center for Internet Security	count:sender:Center for Internet Security	b	72	1591	3070	2560	3138
+c1.e37	1	card_1_the_calls.png	3  not printed	C.sender:not printed	count:sender:not printed	b	72	1591	3166	2024	3234
+c1.e38	1	card_1_the_calls.png	One call: one invitation or calendar entry with its own date and title; copies counted once.		card.tsv:foot_source	r	70	135	3337	2826	3403
+c1.e39	1	card_1_the_calls.png	One of them was canceled the day before (Oct. 26, 2022). Senator Rand Paul's release of		card.tsv:foot_source	r	70	135	3423	2834	3495
+c1.e40	1	card_1_the_calls.png	Homeland Security records, Dec. 18, 2026; every mark has its file and page in calls.tsv.		card.tsv:foot_source	r	70	135	3521	2741	3587
+c2.e1	2	card_2_the_standing_call.png	HOMELAND SECURITY RECORDS  ·  THE STANDING CALL		card.tsv:kicker	b	70	135	127	1998	179
+c2.e2	2	card_2_the_standing_call.png	2 / 4		label:n_of	b	70	2722.671875	125	2864.671875	186
+c2.e3	2	card_2_the_standing_call.png	Set by a Facebook address: "Prep Mtg – occurs the		card.tsv:headline	h	112	135	292	2568	404
+c2.e4	2	card_2_the_standing_call.png	second Wednesday of every 2 months".		card.tsv:headline	h	112	135	412	2025	522
+c2.e5	2	card_2_the_standing_call.png	Last item on the agenda: "Meeting Topics (Facilitator: Facebook/Industry)".		card.tsv:sub	b	76	135	566	2695	644
+c2.e6	2	card_2_the_standing_call.png	THE PREP CALL'S INVITATION, FROM A FACEBOOK ADDRESS (SENT OCT. 8, 2021)		card.tsv:label_1	b	70	135	702	2777	770
+c2.e7	2	card_2_the_standing_call.png	[here: the When line, Jan. 12, 2022, 2:00 PM-2:30 PM, and a caution notice]		label:gap	r	62	185	1395	2214	1452
+c2.e8	2	card_2_the_standing_call.png	THE AGENDA FOR JAN. 19, 2022, SENT JAN. 12 BY A CISA WRITER WHOSE NAME IS		card.tsv:label_2	b	70	135	1734	2829	1795
+c2.e9	2	card_2_the_standing_call.png	BLANKED (MDM TEAM) TO THREE FACEBOOK ADDRESSES AND CISA STAFF		card.tsv:label_2	b	70	135	1814	2623	1878
+c2.e10	2	card_2_the_standing_call.png	DHS_Part_04, page 183 of the file (printed Page 001889, "CISA to Sen. Paul 1/26/23		card.tsv:foot_source	r	70	135	3367	2668	3435
+c2.e11	2	card_2_the_standing_call.png	Letter"). The yellow highlight is the page's own; the underline beneath it and the other		card.tsv:foot_source	r	70	135	3459	2710	3527
+c2.e12	2	card_2_the_standing_call.png	marks are ours. Senator Rand Paul's release of Homeland Security records, Dec. 18, 2026.		card.tsv:foot_source	r	70	135	3553	2847	3619
+c3.e1	3	card_3_february_2020.png	HOMELAND SECURITY RECORDS  ·  FEBRUARY 2020		card.tsv:kicker	b	70	135	127	1852	180
+c3.e2	3	card_3_february_2020.png	3 / 4		label:n_of	b	70	2720.796875	125	2864.796875	186
+c3.e3	3	card_3_february_2020.png	Jan. 30, 2020: a Facebook address sends CISA's Snell,		card.tsv:headline	h	112	135	292	2744	394
+c3.e4	3	card_3_february_2020.png	Scully, Masterson and Hale a call for Feb. 7, 2020.		card.tsv:headline	h	112	135	412	2577	522
+c3.e5	3	card_3_february_2020.png	Its title: "CALL: Facebook + DHS re: 2020 Election".		card.tsv:sub	b	76	135	572	1884	629
+c3.e6	3	card_3_february_2020.png	THE INVITATION AS PRINTED		card.tsv:label_1	b	70	135	709	1079	761
+c3.e7	3	card_3_february_2020.png	DHS_Part_19, page 61 of the file (printed Page 001007). Senator Rand Paul's release of		card.tsv:foot_source	r	70	135	2919	2735	2991
+c3.e8	3	card_3_february_2020.png	Homeland Security records, Dec. 18, 2026.		card.tsv:foot_source	r	70	135	3017	1426	3083
+c4.e1	4	card_4_september_2022.png	HOMELAND SECURITY RECORDS  ·  SEPTEMBER 2022		card.tsv:kicker	b	70	135	127	1901	180
+c4.e2	4	card_4_september_2022.png	4 / 4		label:n_of	b	70	2718.609375	125	2864.609375	186
+c4.e3	4	card_4_september_2022.png	For Sept. 21, 2022, a Facebook address invited eight		card.tsv:headline	h	112	135	292	2697	404
+c4.e4	4	card_4_september_2022.png	other platforms to the standing call.		card.tsv:headline	h	112	135	412	1886	524
+c4.e5	4	card_4_september_2022.png	Its title: "USG | Industry Call (Monthly)".		card.tsv:sub	b	76	135	555	1482	646
+c4.e6	4	card_4_september_2022.png	THE INVITATION, FROM A FACEBOOK ADDRESS (SENT AUG. 17, 2022)		card.tsv:label_1	b	70	135	702	2370	770
+c4.e7	4	card_4_september_2022.png	[the addresses run on for eight more printed lines; below, one address of each other platform, cut		label:gap	r	62	185	1672	2772	1733
+c4.e8	4	card_4_september_2022.png	from those lines]		label:gap	r	62	185	1749	631	1806
+c4.e9	4	card_4_september_2022.png	[the Cc line stands here]		label:gap	r	62	185	2296	840	2353
+c4.e10	4	card_4_september_2022.png	ITS TIME, ON THE NEXT PAGE		card.tsv:label_2	b	70	135	2603	1100	2664
+c4.e11	4	card_4_september_2022.png	DHS_Part_28, pages 62 and 63 of the file (printed Pages 001130 and 001131); the blanked		card.tsv:foot_source	r	70	135	3105	2844	3177
+c4.e12	4	card_4_september_2022.png	addresses between the cuts and the Cc line are left out. Senator Rand Paul's release of		card.tsv:foot_source	r	70	135	3203	2759	3256
+c4.e13	4	card_4_september_2022.png	Homeland Security records, Dec. 18, 2026.		card.tsv:foot_source	r	70	135	3295	1426	3361

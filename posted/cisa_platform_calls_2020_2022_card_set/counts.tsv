@@ -1,0 +1,23 @@
+count	value	rests_on
+calls	25	calls.tsv: rows (one row a call; copies joined)
+first_date	2020-02-07	calls.tsv: earliest date
+last_date	2022-11-23	calls.tsv: latest date
+platform:Facebook or Meta	19	calls.tsv: rows whose platforms include Facebook or Meta
+platform:Twitter	7	calls.tsv: rows whose platforms include Twitter
+platform:Microsoft	2	calls.tsv: rows whose platforms include Microsoft
+platform:Google	5	calls.tsv: rows whose platforms include Google
+platform:others	1	calls.tsv: rows whose platforms include others
+year:2020	13	calls.tsv: rows dated 2020
+year:2021	3	calls.tsv: rows dated 2021
+year:2022	9	calls.tsv: rows dated 2022
+sender:Facebook or Meta	13	calls.tsv: invitation_from = Facebook or Meta
+sender:Twitter	2	calls.tsv: invitation_from = Twitter
+sender:Microsoft	0	calls.tsv: invitation_from = Microsoft
+sender:CISA or DHS	5	calls.tsv: invitation_from = CISA or DHS
+sender:Center for Internet Security	2	calls.tsv: invitation_from = Center for Internet Security
+sender:not printed	3	calls.tsv: invitation_from = not printed
+from_platforms	15	calls.tsv: invitation_from is a platform
+from_facebook	13	calls.tsv: invitation_from = Facebook or Meta
+series	10	calls.tsv: series USG | Industry call or prep call
+series_main	4	calls.tsv: series = USG | Industry call
+series_prep	6	calls.tsv: series = USG | Industry prep call

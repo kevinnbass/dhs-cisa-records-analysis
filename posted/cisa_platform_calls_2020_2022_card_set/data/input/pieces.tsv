@@ -1,0 +1,31 @@
+card	group	image	x0	y0	x1	y1	dx	split_near	gap_before
+2	appointment	DHS_Part_04_p-183.png	230	2078	1340	2335	0	0	
+2	appointment	DHS_Part_04_p-183.png	230	2628	1345	2700	0	0	here: the When line, Jan. 12, 2022, 2:00 PM-2:30 PM, and a caution notice
+2	agenda	DHS_Part_04_p-183.png	230	1032	1200	1372	0	0	
+2	agenda	DHS_Part_04_p-183.png	230	1372	1449	1428	0	0	
+2	agenda	DHS_Part_04_p-183.png	1449	1372	1762	1428	100	0	
+2	agenda	DHS_Part_04_p-183.png	230	1428	1522	1600	0	0	
+3	invitation	DHS_Part_19_p-061.png	246	343	1000	442	0	0	
+3	invitation	DHS_Part_19_p-061.png	246	440	1000	490	0	0	
+3	invitation	DHS_Part_19_p-061.png	1000	440	1706	490	200	0	
+3	invitation	DHS_Part_19_p-061.png	1706	440	2215	490	200	0	
+3	invitation	DHS_Part_19_p-061.png	484	487	1254	537	200	0	
+3	invitation	DHS_Part_19_p-061.png	1254	487	2032	537	200	0	
+3	invitation	DHS_Part_19_p-061.png	484	534	1296	584	200	0	
+3	invitation	DHS_Part_19_p-061.png	1296	534	1772	584	200	0	
+3	invitation	DHS_Part_19_p-061.png	246	622	1112	905	0	0	
+4	appointment	DHS_Part_28_p-062.png	236	2183	1060	2336	0	0	
+4	appointment	DHS_Part_28_p-062.png	236	2336	320	2390	0	0	
+4	appointment	DHS_Part_28_p-062.png	1745	2336	2272	2390	-1	0	
+4	appointment	DHS_Part_28_p-062.png	236	2386	1110	2440	60	0	
+4	appointment	DHS_Part_28_p-062.png	1110	2386	2050	2440	60	0	
+4	appointment	DHS_Part_28_p-062.png	1800	2437	2075	2491	60	0	the addresses run on for eight more printed lines; below, one address of each other platform, cut from those lines
+4	appointment	DHS_Part_28_p-062.png	1170	2486	1445	2540	-1	0	
+4	appointment	DHS_Part_28_p-062.png	1250	2538	1475	2592	-1	0	
+4	appointment	DHS_Part_28_p-062.png	1910	2588	2155	2642	60	0	
+4	appointment	DHS_Part_28_p-062.png	1850	2639	2070	2693	-1	0	
+4	appointment	DHS_Part_28_p-062.png	1635	2692	1935	2746	-1	0	
+4	appointment	DHS_Part_28_p-062.png	835	2741	1115	2795	60	0	
+4	appointment	DHS_Part_28_p-062.png	236	2946	920	2992	0	0	the Cc line stands here
+4	when	DHS_Part_28_p-063.png	236	288	1296	338	0	0	
+4	when	DHS_Part_28_p-063.png	1294	288	1992	338	136	0	

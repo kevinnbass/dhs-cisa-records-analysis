@@ -1,0 +1,4 @@
+rule.txt was changed after the copy (c6 round 2, at the records owner's ruling, change 12): in its SOURCES paragraph the path of the
+machine where the text layer was read is reworded to "the text layer of the 46 DHS files". Nothing else in it changed.
+SHA256_AT_COPY.txt keeps the hash at copy (f5e8fcdf...). The hash of rule.txt now:
+e3cbc9b5bf790a5f11eeba64bf56e35b56d3c98527547a9308b3bcdad9c4b130  rule.txt
