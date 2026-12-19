@@ -12,3 +12,4 @@ the repository and its line changes when its picture is posted.
 | `posted/cisa_reports_passed_march_2020_card_set/` | 4 | not posted when this line was written (2026-12-19, US Central) |
 | `posted/dhs_platform_mail_days_2020_2022_card_set/` | 4 | not posted when this line was written (2026-12-19, US Central) |
 | `posted/cisa_platform_calls_2020_2022_card_set/` | 4 | not posted when this line was written (2026-12-19, US Central) |
+| `posted/information_integrity_working_group_roster_card_set/` | 4 | not posted when this line was written (2026-12-19, US Central) |

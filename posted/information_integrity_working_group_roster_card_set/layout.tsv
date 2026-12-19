@@ -1,0 +1,495 @@
+card	kind	x0	y0	x1	y1	color	detail
+1	rule	135	220	2865	223	#e1dcd0	
+1	rule	135	654	2865	657	#e1dcd0	
+1	rule	783	980	1274	983	#e1dcd0	year 2021
+1	rule	1290	980	2627	983	#e1dcd0	year 2022
+1	mark	836	1180	882	1226	#c96442	OSTP H00 p. 298
+1	mark	1682	1180	1728	1226	#c96442	OSTP H05 p. 144
+1	mark	1851	1180	1897	1226	#c96442	OSTP H06 p. 135
+1	mark	2020	1180	2066	1226	#c96442	OSTP H07 p. 166
+1	mark	2189	1180	2235	1226	#c96442	OSTP H08 p. 164
+1	mark	2358	1180	2404	1226	#c96442	OSTP H09 p. 162
+1	mark	2527	1180	2573	1226	#c96442	OSTP H11 p. 160
+1	mark	836	1250	882	1296	#c96442	NSF H00 p. 298
+1	mark	1682	1250	1728	1296	#c96442	NSF H05 p. 144
+1	mark	1851	1250	1897	1296	#c96442	NSF H06 p. 135
+1	mark	2020	1250	2066	1296	#c96442	NSF H07 p. 166
+1	mark	2189	1250	2235	1296	#c96442	NSF H08 p. 164
+1	mark	2358	1250	2404	1296	#c96442	NSF H09 p. 162
+1	mark	2527	1250	2573	1296	#c96442	NSF H11 p. 160
+1	mark	836	1320	882	1366	#c96442	ODNI H00 p. 298
+1	mark	1682	1320	1728	1366	#c96442	ODNI H05 p. 144
+1	mark	1851	1320	1897	1366	#c96442	ODNI H06 p. 135
+1	mark	2020	1320	2066	1366	#c96442	ODNI H07 p. 166
+1	mark	2189	1320	2235	1366	#c96442	ODNI H08 p. 164
+1	mark	2358	1320	2404	1366	#c96442	ODNI H09 p. 162
+1	mark	2527	1320	2573	1366	#c96442	ODNI H11 p. 160
+1	rule	135	1386	2865	1389	#e1dcd0	below the co-chairs
+1	mark	836	1412	882	1458	#141413	NARA H00 p. 298
+1	mark	1682	1412	1728	1458	#141413	NARA H05 p. 144
+1	mark	1851	1412	1897	1458	#141413	NARA H06 p. 135
+1	mark	2020	1412	2066	1458	#141413	NARA H07 p. 166
+1	mark	2189	1412	2235	1458	#141413	NARA H08 p. 164
+1	mark	2358	1412	2404	1458	#141413	NARA H09 p. 162
+1	mark	2527	1412	2573	1458	#141413	NARA H11 p. 160
+1	mark	836	1482	882	1528	#141413	FBI H00 p. 298
+1	mark	1682	1482	1728	1528	#141413	FBI H05 p. 144
+1	mark	1851	1482	1897	1528	#141413	FBI H06 p. 135
+1	mark	2020	1482	2066	1528	#141413	FBI H07 p. 166
+1	mark	2189	1482	2235	1528	#141413	FBI H08 p. 164
+1	mark	2358	1482	2404	1528	#141413	FBI H09 p. 162
+1	mark	2527	1482	2573	1528	#141413	FBI H11 p. 160
+1	mark	836	1552	882	1598	#141413	USAID H00 p. 298
+1	mark	1682	1552	1728	1598	#141413	USAID H05 p. 144
+1	mark	1851	1552	1897	1598	#141413	USAID H06 p. 135
+1	mark	2020	1552	2066	1598	#141413	USAID H07 p. 166
+1	mark	2189	1552	2235	1598	#141413	USAID H08 p. 164
+1	mark	2358	1552	2404	1598	#141413	USAID H09 p. 162
+1	mark	2527	1552	2573	1598	#141413	USAID H11 p. 160
+1	mark	836	1622	882	1668	#141413	CISA H00 p. 298
+1	mark	1682	1622	1728	1668	#141413	CISA H05 p. 144
+1	mark	1851	1622	1897	1668	#141413	CISA H06 p. 135
+1	mark	2020	1622	2066	1668	#141413	CISA H07 p. 166
+1	mark	2189	1622	2235	1668	#141413	CISA H08 p. 164
+1	mark	2358	1622	2404	1668	#141413	CISA H09 p. 162
+1	mark	2527	1622	2573	1668	#141413	CISA H11 p. 160
+1	mark	836	1692	882	1738	#141413	DHS H00 p. 298
+1	mark	1682	1692	1728	1738	#141413	DHS H05 p. 144
+1	mark	1851	1692	1897	1738	#141413	DHS H06 p. 135
+1	mark	2020	1692	2066	1738	#141413	DHS H07 p. 166
+1	mark	2189	1692	2235	1738	#141413	DHS H08 p. 164
+1	mark	2358	1692	2404	1738	#141413	DHS H09 p. 162
+1	mark	2527	1692	2573	1738	#141413	DHS H11 p. 160
+1	mark	836	1762	882	1808	#141413	State H00 p. 298
+1	mark	1682	1762	1728	1808	#141413	State H05 p. 144
+1	mark	1851	1762	1897	1808	#141413	State H06 p. 135
+1	mark	2020	1762	2066	1808	#141413	State H07 p. 166
+1	mark	2189	1762	2235	1808	#141413	State H08 p. 164
+1	mark	2358	1762	2404	1808	#141413	State H09 p. 162
+1	mark	2527	1762	2573	1808	#141413	State H11 p. 160
+1	mark	836	1832	882	1878	#141413	NITRD H00 p. 298
+1	mark	1682	1832	1728	1878	#141413	NITRD H05 p. 144
+1	mark	1851	1832	1897	1878	#141413	NITRD H06 p. 135
+1	mark	2020	1832	2066	1878	#141413	NITRD H07 p. 166
+1	mark	2189	1832	2235	1878	#141413	NITRD H08 p. 164
+1	mark	2358	1832	2404	1878	#141413	NITRD H09 p. 162
+1	mark	2527	1832	2573	1878	#141413	NITRD H11 p. 160
+1	mark	836	1902	882	1948	#141413	NSC H00 p. 298
+1	mark	1682	1902	1728	1948	#141413	NSC H05 p. 144
+1	mark	1851	1902	1897	1948	#141413	NSC H06 p. 135
+1	mark	2020	1902	2066	1948	#141413	NSC H07 p. 166
+1	mark	2189	1902	2235	1948	#141413	NSC H08 p. 164
+1	mark	2358	1902	2404	1948	#141413	NSC H09 p. 162
+1	mark	2527	1902	2573	1948	#141413	NSC H11 p. 160
+1	mark	836	1972	882	2018	#141413	Ofc. of Science/DOE H00 p. 298
+1	mark	1682	1972	1728	2018	#141413	Ofc. of Science/DOE H05 p. 144
+1	mark	1851	1972	1897	2018	#141413	Ofc. of Science/DOE H06 p. 135
+1	mark	2020	1972	2066	2018	#141413	Ofc. of Science/DOE H07 p. 166
+1	mark	2189	1972	2235	2018	#141413	Ofc. of Science/DOE H08 p. 164
+1	mark	2358	1972	2404	2018	#141413	Ofc. of Science/DOE H09 p. 162
+1	mark	2527	1972	2573	2018	#141413	Ofc. of Science/DOE H11 p. 160
+1	mark	836	2042	882	2088	#141413	NNSA H00 p. 298
+1	mark	1682	2042	1728	2088	#141413	NNSA H05 p. 144
+1	mark	1851	2042	1897	2088	#141413	NNSA H06 p. 135
+1	mark	2020	2042	2066	2088	#141413	NNSA H07 p. 166
+1	mark	2189	2042	2235	2088	#141413	NNSA H08 p. 164
+1	mark	2358	2042	2404	2088	#141413	NNSA H09 p. 162
+1	mark	2527	2042	2573	2088	#141413	NNSA H11 p. 160
+1	dash	849	2133	869	2137	#e1dcd0	NIST not on H00
+1	mark	1682	2112	1728	2158	#141413	NIST H05 p. 144
+1	mark	1851	2112	1897	2158	#141413	NIST H06 p. 135
+1	mark	2020	2112	2066	2158	#141413	NIST H07 p. 166
+1	mark	2189	2112	2235	2158	#141413	NIST H08 p. 164
+1	mark	2358	2112	2404	2158	#141413	NIST H09 p. 162
+1	mark	2527	2112	2573	2158	#141413	NIST H11 p. 160
+1	mark	836	2182	882	2228	#141413	DOW H00 p. 298
+1	dash	1695	2203	1715	2207	#e1dcd0	DOW not on H05
+1	dash	1864	2203	1884	2207	#e1dcd0	DOW not on H06
+1	dash	2033	2203	2053	2207	#e1dcd0	DOW not on H07
+1	dash	2202	2203	2222	2207	#e1dcd0	DOW not on H08
+1	dash	2371	2203	2391	2207	#e1dcd0	DOW not on H09
+1	mark	2527	2182	2573	2228	#141413	DOW H11 p. 160
+1	dash	849	2273	869	2277	#e1dcd0	IMLS not on H00
+1	dash	1695	2273	1715	2277	#e1dcd0	IMLS not on H05
+1	mark	1851	2252	1897	2298	#141413	IMLS H06 p. 135
+1	dash	2033	2273	2053	2277	#e1dcd0	IMLS not on H07
+1	dash	2202	2273	2222	2277	#e1dcd0	IMLS not on H08
+1	dash	2371	2273	2391	2277	#e1dcd0	IMLS not on H09
+1	mark	2527	2252	2573	2298	#141413	IMLS H11 p. 160
+1	mark	836	2322	882	2368	#141413	NRC H00 p. 298
+1	dash	1695	2343	1715	2347	#e1dcd0	NRC not on H05
+1	dash	1864	2343	1884	2347	#e1dcd0	NRC not on H06
+1	dash	2033	2343	2053	2347	#e1dcd0	NRC not on H07
+1	dash	2202	2343	2222	2347	#e1dcd0	NRC not on H08
+1	dash	2371	2343	2391	2347	#e1dcd0	NRC not on H09
+1	dash	2540	2343	2560	2347	#e1dcd0	NRC not on H11
+1	mark	836	2392	882	2438	#141413	CIA H00 p. 298
+1	dash	1695	2413	1715	2417	#e1dcd0	CIA not on H05
+1	dash	1864	2413	1884	2417	#e1dcd0	CIA not on H06
+1	dash	2033	2413	2053	2417	#e1dcd0	CIA not on H07
+1	dash	2202	2413	2222	2417	#e1dcd0	CIA not on H08
+1	dash	2371	2413	2391	2417	#e1dcd0	CIA not on H09
+1	dash	2540	2413	2560	2417	#e1dcd0	CIA not on H11
+1	mark	836	2462	882	2508	#141413	DOJ H00 p. 298
+1	dash	1695	2483	1715	2487	#e1dcd0	DOJ not on H05
+1	dash	1864	2483	1884	2487	#e1dcd0	DOJ not on H06
+1	dash	2033	2483	2053	2487	#e1dcd0	DOJ not on H07
+1	dash	2202	2483	2222	2487	#e1dcd0	DOJ not on H08
+1	dash	2371	2483	2391	2487	#e1dcd0	DOJ not on H09
+1	dash	2540	2483	2560	2487	#e1dcd0	DOJ not on H11
+1	dash	849	2553	869	2557	#e1dcd0	HHS not on H00
+1	dash	1695	2553	1715	2557	#e1dcd0	HHS not on H05
+1	dash	1864	2553	1884	2557	#e1dcd0	HHS not on H06
+1	dash	2033	2553	2053	2557	#e1dcd0	HHS not on H07
+1	dash	2202	2553	2222	2557	#e1dcd0	HHS not on H08
+1	dash	2371	2553	2391	2557	#e1dcd0	HHS not on H09
+1	mark	2527	2532	2573	2578	#141413	HHS H11 p. 160
+1	dash	849	2623	869	2627	#e1dcd0	CDC not on H00
+1	dash	1695	2623	1715	2627	#e1dcd0	CDC not on H05
+1	dash	1864	2623	1884	2627	#e1dcd0	CDC not on H06
+1	dash	2033	2623	2053	2627	#e1dcd0	CDC not on H07
+1	dash	2202	2623	2222	2627	#e1dcd0	CDC not on H08
+1	dash	2371	2623	2391	2627	#e1dcd0	CDC not on H09
+1	mark	2527	2602	2573	2648	#141413	CDC H11 p. 160
+1	dash	849	2693	869	2697	#e1dcd0	NIH not on H00
+1	dash	1695	2693	1715	2697	#e1dcd0	NIH not on H05
+1	dash	1864	2693	1884	2697	#e1dcd0	NIH not on H06
+1	dash	2033	2693	2053	2697	#e1dcd0	NIH not on H07
+1	dash	2202	2693	2222	2697	#e1dcd0	NIH not on H08
+1	dash	2371	2693	2391	2697	#e1dcd0	NIH not on H09
+1	mark	2527	2672	2573	2718	#141413	NIH H11 p. 160
+1	dash	849	2763	869	2767	#e1dcd0	IARPA not on H00
+1	dash	1695	2763	1715	2767	#e1dcd0	IARPA not on H05
+1	dash	1864	2763	1884	2767	#e1dcd0	IARPA not on H06
+1	dash	2033	2763	2053	2767	#e1dcd0	IARPA not on H07
+1	dash	2202	2763	2222	2767	#e1dcd0	IARPA not on H08
+1	dash	2371	2763	2391	2767	#e1dcd0	IARPA not on H09
+1	mark	2527	2742	2573	2788	#141413	IARPA H11 p. 160
+1	dash	849	2833	869	2837	#e1dcd0	ARPA-H not on H00
+1	dash	1695	2833	1715	2837	#e1dcd0	ARPA-H not on H05
+1	dash	1864	2833	1884	2837	#e1dcd0	ARPA-H not on H06
+1	dash	2033	2833	2053	2837	#e1dcd0	ARPA-H not on H07
+1	dash	2202	2833	2222	2837	#e1dcd0	ARPA-H not on H08
+1	dash	2371	2833	2391	2837	#e1dcd0	ARPA-H not on H09
+1	mark	2527	2812	2573	2858	#141413	ARPA-H H11 p. 160
+1	band	954	1170	1103	2872	#eeebe2	H01: mailing lists only, p. 139
+1	band	1123	1170	1272	2872	#eeebe2	H02: mailing lists only, p. 140
+1	band	1292	1170	1441	2872	#eeebe2	H03: mailing lists only, p. 142
+1	band	1461	1170	1610	2872	#eeebe2	H04: mailing lists only, p. 137
+1	key	135	2906	187	2958	#eeebe2	band
+1	rule	135	3217	2865	3220	#e1dcd0	
+2	rule	135	220	2865	223	#e1dcd0	
+2	mat	135	772	2865	2790	#eeebe2	cut A
+2	sheet	145	782	2855	2780	#ffffff	cut A
+2	cut	145	782	2855	2780		cut A: lines.tsv rows A1, A2, A3, A6, A7, A8, A9, A10, A11, A12; words re-set in order; scale 2.000
+2	piece	175	812	363	890		cut A row A1: pages/DHS_Part_41_p-298.png 151,2368,245,2407
+2	piece	397	812	633	890		cut A row A1: pages/DHS_Part_41_p-298.png 262,2368,380,2407
+2	piece	661	812	801	890		cut A row A1: pages/DHS_Part_41_p-298.png 394,2368,464,2407
+2	piece	825	812	931	890		cut A row A1: pages/DHS_Part_41_p-298.png 476,2368,529,2407
+2	piece	963	812	1139	890		cut A row A1: pages/DHS_Part_41_p-298.png 545,2368,633,2407
+2	piece	1169	812	1325	890		cut A row A1: pages/DHS_Part_41_p-298.png 648,2368,726,2407
+2	piece	1357	812	1467	890		cut A row A1: pages/DHS_Part_41_p-298.png 742,2368,797,2407
+2	piece	175	920	401	1008		cut A row A2: pages/DHS_Part_41_p-298.png 224,2612,337,2656
+2	piece	431	920	603	1008		cut A row A2: pages/DHS_Part_41_p-298.png 352,2612,438,2656
+2	piece	631	920	761	1008		cut A row A2: pages/DHS_Part_41_p-298.png 452,2612,517,2656
+2	piece	789	920	929	1008		cut A row A2: pages/DHS_Part_41_p-298.png 531,2612,601,2656
+2	piece	959	920	1201	1008		cut A row A2: pages/DHS_Part_41_p-298.png 616,2612,737,2656
+2	piece	1229	920	1419	1008		cut A row A2: pages/DHS_Part_41_p-298.png 751,2612,846,2656
+2	piece	1447	920	1615	1008		cut A row A2: pages/DHS_Part_41_p-298.png 860,2612,944,2656
+2	piece	1645	920	1809	1008		cut A row A2: pages/DHS_Part_41_p-298.png 959,2612,1041,2656
+2	piece	1837	920	2033	1008		cut A row A2: pages/DHS_Part_41_p-298.png 1055,2612,1153,2656
+2	piece	2059	920	2253	1008		cut A row A2: pages/DHS_Part_41_p-298.png 1166,2612,1263,2656
+2	piece	2279	920	2497	1008		cut A row A2: pages/DHS_Part_41_p-298.png 1276,2612,1385,2656
+2	piece	2525	920	2687	1008		cut A row A2: pages/DHS_Part_41_p-298.png 1399,2612,1480,2656
+2	piece	175	1038	375	1126		cut A row A2: pages/DHS_Part_41_p-298.png 1493,2612,1593,2656
+2	piece	403	1038	641	1126		cut A row A2: pages/DHS_Part_41_p-298.png 1607,2612,1726,2656
+2	piece	671	1038	839	1126		cut A row A2: pages/DHS_Part_41_p-298.png 1741,2612,1825,2656
+2	piece	867	1038	1003	1126		cut A row A2: pages/DHS_Part_41_p-298.png 1839,2612,1907,2656
+2	piece	1031	1038	1099	1126		cut A row A2: pages/DHS_Part_41_p-298.png 1921,2612,1955,2656
+2	piece	1119	1038	1597	1126		cut A row A2: pages/DHS_Part_41_p-298.png 1965,2612,2204,2656
+2	piece	1627	1038	1831	1126		cut A row A2: pages/DHS_Part_41_p-298.png 2219,2612,2321,2656
+2	piece	175	1156	473	1256		cut A row A3: pages/DHS_Part_41_p-298.png 151,3040,300,3090
+2	piece	509	1156	939	1256		cut A row A3: pages/DHS_Part_41_p-298.png 318,3040,533,3090
+2	piece	973	1156	1279	1256		cut A row A3: pages/DHS_Part_41_p-298.png 550,3040,703,3090
+2	piece	1311	1156	1467	1256		cut A row A3: pages/DHS_Part_41_p-298.png 719,3040,797,3090
+2	piece	1499	1156	1649	1256		cut A row A3: pages/DHS_Part_41_p-298.png 813,3040,888,3090
+2	piece	1681	1156	1817	1256		cut A row A3: pages/DHS_Part_41_p-298.png 904,3040,972,3090
+2	piece	1843	1156	1945	1256		cut A row A3: pages/DHS_Part_41_p-298.png 985,3040,1036,3090
+2	piece	1969	1156	2269	1256		cut A row A3: pages/DHS_Part_41_p-298.png 1048,3040,1198,3090
+2	piece	175	1286	309	1384		cut A row A6: pages/DHS_Part_41_p-299.png 150,488,217,537
+2	piece	341	1286	481	1384		cut A row A6: pages/DHS_Part_41_p-299.png 233,488,303,537
+2	piece	515	1286	663	1384		cut A row A6: pages/DHS_Part_41_p-299.png 320,488,394,537
+2	piece	695	1286	815	1384		cut A row A6: pages/DHS_Part_41_p-299.png 410,488,470,537
+2	piece	845	1286	1021	1384		cut A row A6: pages/DHS_Part_41_p-299.png 485,488,573,537
+2	piece	1049	1286	1317	1384		cut A row A6: pages/DHS_Part_41_p-299.png 587,488,721,537
+2	piece	1345	1286	1635	1384		cut A row A6: pages/DHS_Part_41_p-299.png 735,488,880,537
+2	piece	1667	1286	2151	1384		cut A row A6: pages/DHS_Part_41_p-299.png 896,488,1138,537
+2	piece	2175	1286	2245	1384		cut A row A6: pages/DHS_Part_41_p-299.png 1150,488,1185,537
+2	piece	2269	1286	2391	1384		cut A row A6: pages/DHS_Part_41_p-299.png 1197,488,1258,537
+2	piece	2421	1286	2563	1384		cut A row A6: pages/DHS_Part_41_p-299.png 1273,488,1344,537
+2	piece	2587	1286	2719	1384		cut A row A6: pages/DHS_Part_41_p-299.png 1356,488,1422,537
+2	piece	175	1414	383	1512		cut A row A6: pages/DHS_Part_41_p-299.png 1437,488,1541,537
+2	piece	415	1414	487	1512		cut A row A6: pages/DHS_Part_41_p-299.png 1557,488,1593,537
+2	piece	515	1414	549	1512		cut A row A6: pages/DHS_Part_41_p-299.png 1607,488,1624,537
+2	piece	579	1414	1003	1512		cut A row A6: pages/DHS_Part_41_p-299.png 1639,488,1851,537
+2	piece	1029	1414	1105	1512		cut A row A6: pages/DHS_Part_41_p-299.png 1864,488,1902,537
+2	piece	1127	1414	1161	1512		cut A row A6: pages/DHS_Part_41_p-299.png 1913,488,1930,537
+2	piece	1193	1414	1689	1512		cut A row A6: pages/DHS_Part_41_p-299.png 1946,488,2194,537
+2	piece	1713	1414	2163	1514		cut A row A7: pages/DHS_Part_41_p-299.png 151,543,376,593
+2	piece	2193	1414	2523	1514		cut A row A7: pages/DHS_Part_41_p-299.png 391,543,556,593
+2	piece	2549	1414	2621	1514		cut A row A7: pages/DHS_Part_41_p-299.png 569,543,605,593
+2	piece	2649	1414	2767	1514		cut A row A7: pages/DHS_Part_41_p-299.png 619,543,678,593
+2	piece	175	1544	543	1644		cut A row A7: pages/DHS_Part_41_p-299.png 694,543,878,593
+2	piece	573	1544	821	1644		cut A row A7: pages/DHS_Part_41_p-299.png 893,543,1017,593
+2	piece	847	1544	923	1644		cut A row A7: pages/DHS_Part_41_p-299.png 1030,543,1068,593
+2	piece	943	1544	1485	1644		cut A row A7: pages/DHS_Part_41_p-299.png 1078,543,1349,593
+2	piece	1513	1544	1601	1644		cut A row A7: pages/DHS_Part_41_p-299.png 1363,543,1407,593
+2	piece	1629	1544	1755	1644		cut A row A7: pages/DHS_Part_41_p-299.png 1421,543,1484,593
+2	piece	1781	1544	2033	1644		cut A row A7: pages/DHS_Part_41_p-299.png 1497,543,1623,593
+2	piece	2061	1544	2195	1644		cut A row A7: pages/DHS_Part_41_p-299.png 1637,543,1704,593
+2	piece	2229	1544	2369	1644		cut A row A7: pages/DHS_Part_41_p-299.png 1721,543,1791,593
+2	piece	2403	1544	2551	1644		cut A row A7: pages/DHS_Part_41_p-299.png 1808,543,1882,593
+2	piece	2583	1544	2701	1644		cut A row A7: pages/DHS_Part_41_p-299.png 1898,543,1957,593
+2	piece	175	1674	351	1774		cut A row A7: pages/DHS_Part_41_p-299.png 1972,543,2060,593
+2	piece	383	1674	737	1774		cut A row A7: pages/DHS_Part_41_p-299.png 2076,543,2253,593
+2	piece	767	1674	839	1774		cut A row A7: pages/DHS_Part_41_p-299.png 2268,543,2304,593
+2	piece	867	1674	949	1774		cut A row A7: pages/DHS_Part_41_p-299.png 2318,543,2359,593
+2	piece	973	1674	1121	1774		cut A row A8: pages/DHS_Part_41_p-299.png 154,600,228,650
+2	piece	1149	1674	1375	1774		cut A row A8: pages/DHS_Part_41_p-299.png 242,600,355,650
+2	piece	1405	1674	1523	1774		cut A row A8: pages/DHS_Part_41_p-299.png 370,600,429,650
+2	piece	1557	1674	1819	1774		cut A row A8: pages/DHS_Part_41_p-299.png 446,600,577,650
+2	piece	1855	1674	2279	1774		cut A row A8: pages/DHS_Part_41_p-299.png 595,600,807,650
+2	piece	2307	1674	2439	1774		cut A row A8: pages/DHS_Part_41_p-299.png 821,600,887,650
+2	piece	2473	1674	2531	1774		cut A row A8: pages/DHS_Part_41_p-299.png 904,600,933,650
+2	piece	2561	1674	2717	1774		cut A row A8: pages/DHS_Part_41_p-299.png 948,600,1026,650
+2	piece	175	1804	505	1904		cut A row A8: pages/DHS_Part_41_p-299.png 1042,600,1207,650
+2	piece	175	1934	273	2016		cut A row A9: pages/DHS_Part_41_p-299.png 152,2845,201,2886
+2	piece	305	1934	537	2016		cut A row A9: pages/DHS_Part_41_p-299.png 217,2845,333,2886
+2	piece	559	1934	635	2016		cut A row A9: pages/DHS_Part_41_p-299.png 344,2845,382,2886
+2	piece	655	1934	773	2016		cut A row A9: pages/DHS_Part_41_p-299.png 392,2845,451,2886
+2	piece	805	1934	945	2016		cut A row A9: pages/DHS_Part_41_p-299.png 467,2845,537,2886
+2	piece	979	1934	1127	2016		cut A row A9: pages/DHS_Part_41_p-299.png 554,2845,628,2886
+2	piece	1157	1934	1529	2016		cut A row A9: pages/DHS_Part_41_p-299.png 643,2845,829,2886
+2	piece	175	2046	1293	2162		cut A row A10: pages/DHS_Part_41_p-299.png 131,2891,690,2949
+2	piece	1323	2046	1493	2162		cut A row A10: pages/DHS_Part_41_p-299.png 705,2891,790,2949
+2	piece	1527	2046	1823	2162		cut A row A10: pages/DHS_Part_41_p-299.png 807,2891,955,2949
+2	piece	1849	2046	1953	2162		cut A row A10: pages/DHS_Part_41_p-299.png 968,2891,1020,2949
+2	piece	1979	2046	2253	2162		cut A row A10: pages/DHS_Part_41_p-299.png 1033,2891,1170,2949
+2	piece	2279	2046	2411	2162		cut A row A10: pages/DHS_Part_41_p-299.png 1183,2891,1249,2949
+2	piece	2437	2046	2705	2162		cut A row A10: pages/DHS_Part_41_p-299.png 1262,2891,1396,2949
+2	piece	175	2192	365	2308		cut A row A10: pages/DHS_Part_41_p-299.png 1410,2891,1505,2949
+2	piece	175	2338	613	2438		cut A row A11: pages/DHS_Part_41_p-299.png 131,2950,350,3000
+2	piece	647	2338	953	2438		cut A row A11: pages/DHS_Part_41_p-299.png 367,2950,520,3000
+2	piece	989	2338	1301	2438		cut A row A11: pages/DHS_Part_41_p-299.png 538,2950,694,3000
+2	piece	1337	2338	1469	2438		cut A row A11: pages/DHS_Part_41_p-299.png 712,2950,778,3000
+2	piece	175	2468	1983	2594		cut A row A12: pages/DHS_Part_41_p-299.png 131,3000,1035,3063
+2	piece	2015	2468	2289	2594		cut A row A12: pages/DHS_Part_41_p-299.png 1051,3000,1188,3063
+2	piece	2315	2468	2447	2594		cut A row A12: pages/DHS_Part_41_p-299.png 1201,3000,1267,3063
+2	piece	175	2624	603	2750		cut A row A12: pages/DHS_Part_41_p-299.png 1280,3000,1494,3063
+2	piece	629	2624	855	2750		cut A row A12: pages/DHS_Part_41_p-299.png 1507,3000,1620,3063
+2	highlight	175	920	2687	1008	#f4d0bc	cut A, multiplied
+2	underline	175	1010	2687	1016	#c96442	cut A
+2	highlight	175	1038	1831	1126	#f4d0bc	cut A, multiplied
+2	underline	175	1128	1831	1134	#c96442	cut A
+2	highlight	175	1286	2719	1384	#f4d0bc	cut A, multiplied
+2	underline	175	1386	2719	1392	#c96442	cut A
+2	highlight	175	1414	2767	1512	#f4d0bc	cut A, multiplied
+2	underline	175	1514	2767	1520	#c96442	cut A
+2	highlight	175	1544	2033	1644	#f4d0bc	cut A, multiplied
+2	underline	175	1646	2033	1652	#c96442	cut A
+2	rule	135	3226	2865	3229	#e1dcd0	
+3	rule	135	220	2865	223	#e1dcd0	
+3	mat	135	664	2865	1854	#eeebe2	cut B
+3	sheet	145	674	2855	1844	#ffffff	cut B
+3	cut	145	674	2855	1844		cut B: lines.tsv rows B1, B2, B3, B4, B5, B6; words re-set in order; scale 2.000
+3	piece	175	704	445	792		cut B row B1: pages/DHS_Part_41_p-166.png 151,1216,286,1260
+3	piece	719	704	847	792		cut B row B1: pages/DHS_Part_41_p-166.png 423,1216,487,1260
+3	piece	875	704	1009	792		cut B row B1: pages/DHS_Part_41_p-166.png 501,1216,568,1260
+3	piece	1041	704	1321	792		cut B row B1: pages/DHS_Part_41_p-166.png 584,1216,724,1260
+3	piece	1347	704	1623	792		cut B row B1: pages/DHS_Part_41_p-166.png 737,1216,875,1260
+3	piece	175	822	357	910		cut B row B2: pages/DHS_Part_41_p-166.png 151,1291,242,1335
+3	piece	717	822	1067	910		cut B row B2: pages/DHS_Part_41_p-166.png 422,1291,597,1335
+3	piece	1095	822	1343	910		cut B row B2: pages/DHS_Part_41_p-166.png 611,1291,735,1335
+3	piece	1371	822	1471	910		cut B row B2: pages/DHS_Part_41_p-166.png 749,1291,799,1335
+3	piece	175	940	229	1038		cut B row B3: pages/DHS_Part_41_p-166.png 154,2163,181,2212
+3	piece	265	940	503	1038		cut B row B3: pages/DHS_Part_41_p-166.png 199,2163,318,2212
+3	piece	529	940	647	1038		cut B row B3: pages/DHS_Part_41_p-166.png 331,2163,390,2212
+3	piece	673	940	817	1038		cut B row B3: pages/DHS_Part_41_p-166.png 403,2163,475,2212
+3	piece	845	940	1033	1038		cut B row B3: pages/DHS_Part_41_p-166.png 489,2163,583,2212
+3	piece	1061	940	1167	1038		cut B row B3: pages/DHS_Part_41_p-166.png 597,2163,650,2212
+3	piece	1193	940	1313	1038		cut B row B3: pages/DHS_Part_41_p-166.png 663,2163,723,2212
+3	piece	1347	940	1517	1038		cut B row B3: pages/DHS_Part_41_p-166.png 740,2163,825,2212
+3	piece	1545	940	1583	1038		cut B row B3: pages/DHS_Part_41_p-166.png 839,2163,858,2212
+3	piece	1615	940	1927	1038		cut B row B3: pages/DHS_Part_41_p-166.png 874,2163,1030,2212
+3	piece	1955	940	2045	1038		cut B row B3: pages/DHS_Part_41_p-166.png 1044,2163,1089,2212
+3	piece	2073	940	2113	1038		cut B row B3: pages/DHS_Part_41_p-166.png 1103,2163,1123,2212
+3	piece	2143	940	2507	1038		cut B row B3: pages/DHS_Part_41_p-166.png 1138,2163,1320,2212
+3	piece	2539	940	2803	1038		cut B row B3: pages/DHS_Part_41_p-166.png 1336,2163,1468,2212
+3	piece	175	1070	235	1168		cut B row B3: pages/DHS_Part_41_p-166.png 1483,2163,1513,2212
+3	piece	267	1070	697	1168		cut B row B3: pages/DHS_Part_41_p-166.png 1529,2163,1744,2212
+3	piece	731	1070	1055	1168		cut B row B3: pages/DHS_Part_41_p-166.png 1761,2163,1923,2212
+3	piece	1081	1070	1217	1168		cut B row B3: pages/DHS_Part_41_p-166.png 1936,2163,2004,2212
+3	piece	1243	1070	1385	1168		cut B row B3: pages/DHS_Part_41_p-166.png 2017,2163,2088,2212
+3	piece	1411	1070	1549	1168		cut B row B3: pages/DHS_Part_41_p-166.png 2101,2163,2170,2212
+3	piece	1577	1070	1697	1168		cut B row B3: pages/DHS_Part_41_p-166.png 2184,2163,2244,2212
+3	piece	1729	1070	1813	1168		cut B row B3: pages/DHS_Part_41_p-166.png 2260,2163,2302,2212
+3	piece	1837	1068	2093	1168		cut B row B4: pages/DHS_Part_41_p-166.png 153,2218,281,2268
+3	piece	2127	1068	2209	1168		cut B row B4: pages/DHS_Part_41_p-166.png 298,2218,339,2268
+3	piece	2231	1068	2351	1168		cut B row B4: pages/DHS_Part_41_p-166.png 350,2218,410,2268
+3	piece	2381	1068	2609	1168		cut B row B4: pages/DHS_Part_41_p-166.png 425,2218,539,2268
+3	piece	175	1198	591	1298		cut B row B4: pages/DHS_Part_41_p-166.png 553,2218,761,2268
+3	piece	623	1198	953	1298		cut B row B4: pages/DHS_Part_41_p-166.png 777,2218,942,2268
+3	piece	977	1198	1097	1298		cut B row B4: pages/DHS_Part_41_p-166.png 954,2218,1014,2268
+3	piece	1123	1198	1379	1298		cut B row B4: pages/DHS_Part_41_p-166.png 1027,2218,1155,2268
+3	piece	1407	1198	1705	1298		cut B row B4: pages/DHS_Part_41_p-166.png 1169,2218,1318,2268
+3	piece	1729	1198	1805	1298		cut B row B4: pages/DHS_Part_41_p-166.png 1330,2218,1368,2268
+3	piece	1831	1198	2199	1298		cut B row B4: pages/DHS_Part_41_p-166.png 1381,2218,1565,2268
+3	piece	175	1328	209	1426		cut B row B5: pages/DHS_Part_41_p-166.png 227,2727,244,2776
+3	piece	329	1328	573	1426		cut B row B5: pages/DHS_Part_41_p-166.png 304,2727,426,2776
+3	piece	599	1328	675	1426		cut B row B5: pages/DHS_Part_41_p-166.png 439,2727,477,2776
+3	piece	695	1328	813	1426		cut B row B5: pages/DHS_Part_41_p-166.png 487,2727,546,2776
+3	piece	841	1328	1063	1426		cut B row B5: pages/DHS_Part_41_p-166.png 560,2727,671,2776
+3	piece	1097	1328	1459	1426		cut B row B5: pages/DHS_Part_41_p-166.png 688,2727,869,2776
+3	piece	1487	1328	1933	1426		cut B row B5: pages/DHS_Part_41_p-166.png 883,2727,1106,2776
+3	piece	1961	1328	2051	1426		cut B row B5: pages/DHS_Part_41_p-166.png 1120,2727,1165,2776
+3	piece	2083	1328	2515	1426		cut B row B5: pages/DHS_Part_41_p-166.png 1181,2727,1397,2776
+3	piece	175	1456	505	1554		cut B row B5: pages/DHS_Part_41_p-166.png 1413,2727,1578,2776
+3	piece	537	1456	715	1554		cut B row B5: pages/DHS_Part_41_p-166.png 1594,2727,1683,2776
+3	piece	747	1456	965	1554		cut B row B5: pages/DHS_Part_41_p-166.png 1699,2727,1808,2776
+3	piece	995	1456	1311	1554		cut B row B5: pages/DHS_Part_41_p-166.png 1823,2727,1981,2776
+3	piece	1337	1456	1413	1554		cut B row B5: pages/DHS_Part_41_p-166.png 1994,2727,2032,2776
+3	piece	1433	1456	1551	1554		cut B row B5: pages/DHS_Part_41_p-166.png 2042,2727,2101,2776
+3	piece	1581	1456	2023	1554		cut B row B5: pages/DHS_Part_41_p-166.png 2116,2727,2337,2776
+3	piece	175	1584	217	1684		cut B row B6: pages/DHS_Part_41_p-166.png 378,2782,399,2832
+3	piece	327	1584	589	1684		cut B row B6: pages/DHS_Part_41_p-166.png 454,2782,585,2832
+3	piece	621	1584	935	1684		cut B row B6: pages/DHS_Part_41_p-166.png 601,2782,758,2832
+3	piece	969	1584	1661	1684		cut B row B6: pages/DHS_Part_41_p-166.png 775,2782,1121,2832
+3	piece	1687	1584	1819	1684		cut B row B6: pages/DHS_Part_41_p-166.png 1134,2782,1200,2832
+3	piece	1851	1584	2359	1684		cut B row B6: pages/DHS_Part_41_p-166.png 1216,2782,1470,2832
+3	piece	2385	1584	2681	1684		cut B row B6: pages/DHS_Part_41_p-166.png 1483,2782,1631,2832
+3	piece	175	1714	441	1814		cut B row B6: pages/DHS_Part_41_p-166.png 1644,2782,1777,2832
+3	piece	469	1714	681	1814		cut B row B6: pages/DHS_Part_41_p-166.png 1791,2782,1897,2832
+3	highlight	1081	1070	2609	1168	#f4d0bc	cut B, multiplied
+3	underline	1081	1170	2609	1176	#c96442	cut B
+3	highlight	175	1198	2199	1298	#f4d0bc	cut B, multiplied
+3	underline	175	1300	2199	1306	#c96442	cut B
+3	highlight	175	1328	209	1426	#f4d0bc	cut B, multiplied
+3	underline	175	1428	209	1434	#c96442	cut B
+3	highlight	329	1328	2515	1426	#f4d0bc	cut B, multiplied
+3	underline	329	1428	2515	1434	#c96442	cut B
+3	highlight	175	1456	2023	1554	#f4d0bc	cut B, multiplied
+3	underline	175	1556	2023	1562	#c96442	cut B
+3	highlight	175	1584	217	1684	#f4d0bc	cut B, multiplied
+3	underline	175	1686	217	1692	#c96442	cut B
+3	highlight	327	1584	2681	1684	#f4d0bc	cut B, multiplied
+3	underline	327	1686	2681	1692	#c96442	cut B
+3	highlight	175	1714	681	1814	#f4d0bc	cut B, multiplied
+3	underline	175	1816	681	1822	#c96442	cut B
+3	rule	135	2199	2865	2202	#e1dcd0	
+4	rule	135	220	2865	223	#e1dcd0	
+4	mat	135	772	2865	2220	#eeebe2	cut C
+4	sheet	145	782	2855	2210	#ffffff	cut C
+4	cut	145	782	2855	2210		cut C: lines.tsv rows C1, C2, C3, C4, C5, C6, C7, C8, C9, C10; words re-set in order; scale 2.000
+4	piece	175	812	747	956		cut C row C1: pages/DHS_Part_41_p-251.png 153,488,439,560
+4	piece	773	812	961	956		cut C row C1: pages/DHS_Part_41_p-251.png 452,488,546,560
+4	piece	175	986	363	1062		cut C row C2: pages/DHS_Part_41_p-251.png 151,562,245,600
+4	piece	397	986	713	1062		cut C row C2: pages/DHS_Part_41_p-251.png 262,562,420,600
+4	piece	749	986	1133	1062		cut C row C2: pages/DHS_Part_41_p-251.png 438,562,630,600
+4	piece	1161	986	1265	1062		cut C row C2: pages/DHS_Part_41_p-251.png 644,562,696,600
+4	piece	1297	986	1473	1062		cut C row C2: pages/DHS_Part_41_p-251.png 712,562,800,600
+4	piece	1507	986	1703	1062		cut C row C2: pages/DHS_Part_41_p-251.png 817,562,915,600
+4	piece	1731	986	1853	1062		cut C row C2: pages/DHS_Part_41_p-251.png 929,562,990,600
+4	piece	175	1092	473	1188		cut C row C3: pages/DHS_Part_41_p-251.png 151,785,300,833
+4	piece	509	1092	627	1188		cut C row C3: pages/DHS_Part_41_p-251.png 318,785,377,833
+4	piece	663	1092	1153	1188		cut C row C3: pages/DHS_Part_41_p-251.png 395,785,640,833
+4	piece	1185	1092	1439	1188		cut C row C3: pages/DHS_Part_41_p-251.png 656,785,783,833
+4	piece	1473	1092	1669	1188		cut C row C3: pages/DHS_Part_41_p-251.png 800,785,898,833
+4	piece	175	1218	213	1312		cut C row C4: pages/DHS_Part_41_p-252.png 378,545,397,592
+4	piece	325	1218	685	1312		cut C row C4: pages/DHS_Part_41_p-252.png 453,545,633,592
+4	piece	719	1218	863	1312		cut C row C4: pages/DHS_Part_41_p-252.png 650,545,722,592
+4	piece	893	1218	1165	1312		cut C row C4: pages/DHS_Part_41_p-252.png 737,545,873,592
+4	piece	1193	1218	1323	1312		cut C row C4: pages/DHS_Part_41_p-252.png 887,545,952,592
+4	piece	1349	1218	1777	1312		cut C row C4: pages/DHS_Part_41_p-252.png 965,545,1179,592
+4	piece	1801	1218	2017	1312		cut C row C4: pages/DHS_Part_41_p-252.png 1191,545,1299,592
+4	piece	2045	1218	2177	1312		cut C row C4: pages/DHS_Part_41_p-252.png 1313,545,1379,592
+4	piece	2209	1218	2337	1312		cut C row C4: pages/DHS_Part_41_p-252.png 1395,545,1459,592
+4	piece	2367	1218	2565	1312		cut C row C4: pages/DHS_Part_41_p-252.png 1474,545,1573,592
+4	piece	175	1342	469	1436		cut C row C4: pages/DHS_Part_41_p-252.png 1590,545,1737,592
+4	piece	495	1342	577	1436		cut C row C4: pages/DHS_Part_41_p-252.png 1750,545,1791,592
+4	piece	611	1342	889	1436		cut C row C4: pages/DHS_Part_41_p-252.png 1808,545,1947,592
+4	piece	923	1342	1119	1436		cut C row C4: pages/DHS_Part_41_p-252.png 1964,545,2062,592
+4	piece	1157	1342	1483	1436		cut C row C4: pages/DHS_Part_41_p-252.png 2081,545,2244,592
+4	piece	1513	1342	1643	1436		cut C row C4: pages/DHS_Part_41_p-252.png 2259,545,2324,592
+4	piece	1667	1342	2161	1436		cut C row C5: pages/DHS_Part_41_p-252.png 454,601,701,648
+4	piece	2185	1342	2497	1436		cut C row C5: pages/DHS_Part_41_p-252.png 713,601,869,648
+4	piece	2523	1342	2769	1436		cut C row C5: pages/DHS_Part_41_p-252.png 882,601,1005,648
+4	piece	175	1466	213	1560		cut C row C6: pages/DHS_Part_41_p-252.png 378,713,397,760
+4	piece	327	1466	513	1560		cut C row C6: pages/DHS_Part_41_p-252.png 454,713,547,760
+4	piece	541	1466	995	1560		cut C row C6: pages/DHS_Part_41_p-252.png 561,713,788,760
+4	piece	1031	1466	1413	1560		cut C row C6: pages/DHS_Part_41_p-252.png 806,713,997,760
+4	piece	1443	1466	1527	1560		cut C row C6: pages/DHS_Part_41_p-252.png 1012,713,1054,760
+4	piece	1559	1466	1627	1560		cut C row C6: pages/DHS_Part_41_p-252.png 1070,713,1104,760
+4	piece	1657	1466	1933	1560		cut C row C6: pages/DHS_Part_41_p-252.png 1119,713,1257,760
+4	piece	175	1590	213	1684		cut C row C7: pages/DHS_Part_41_p-252.png 378,769,397,816
+4	piece	325	1590	659	1684		cut C row C7: pages/DHS_Part_41_p-252.png 453,769,620,816
+4	piece	689	1590	945	1684		cut C row C7: pages/DHS_Part_41_p-252.png 635,769,763,816
+4	piece	973	1590	1131	1684		cut C row C7: pages/DHS_Part_41_p-252.png 777,769,856,816
+4	piece	1161	1590	1347	1684		cut C row C7: pages/DHS_Part_41_p-252.png 871,769,964,816
+4	piece	1377	1590	1507	1684		cut C row C7: pages/DHS_Part_41_p-252.png 979,769,1044,816
+4	piece	1537	1590	1685	1684		cut C row C7: pages/DHS_Part_41_p-252.png 1059,769,1133,816
+4	piece	1707	1590	1797	1684		cut C row C7: pages/DHS_Part_41_p-252.png 1144,769,1189,816
+4	piece	1823	1590	1945	1684		cut C row C7: pages/DHS_Part_41_p-252.png 1202,769,1263,816
+4	piece	1975	1590	2157	1684		cut C row C7: pages/DHS_Part_41_p-252.png 1278,769,1369,816
+4	piece	2185	1590	2327	1684		cut C row C7: pages/DHS_Part_41_p-252.png 1383,769,1454,816
+4	piece	2357	1590	2605	1684		cut C row C7: pages/DHS_Part_41_p-252.png 1469,769,1593,816
+4	piece	175	1714	493	1808		cut C row C7: pages/DHS_Part_41_p-252.png 1611,769,1770,816
+4	piece	527	1714	749	1808		cut C row C7: pages/DHS_Part_41_p-252.png 1787,769,1898,816
+4	piece	779	1714	1033	1808		cut C row C7: pages/DHS_Part_41_p-252.png 1913,769,2040,816
+4	piece	1061	1714	1135	1808		cut C row C7: pages/DHS_Part_41_p-252.png 2054,769,2091,816
+4	piece	1163	1714	1277	1808		cut C row C7: pages/DHS_Part_41_p-252.png 2105,769,2162,816
+4	piece	1305	1714	1495	1808		cut C row C7: pages/DHS_Part_41_p-252.png 2176,769,2271,816
+4	piece	1519	1714	2055	1808		cut C row C8: pages/DHS_Part_41_p-252.png 453,825,721,872
+4	piece	2081	1714	2211	1808		cut C row C8: pages/DHS_Part_41_p-252.png 734,825,799,872
+4	piece	175	1838	953	1932		cut C row C8: pages/DHS_Part_41_p-252.png 814,825,1203,872
+4	piece	985	1838	1315	1932		cut C row C8: pages/DHS_Part_41_p-252.png 1219,825,1384,872
+4	piece	1343	1838	1481	1932		cut C row C8: pages/DHS_Part_41_p-252.png 1398,825,1467,872
+4	piece	1507	1838	1629	1932		cut C row C8: pages/DHS_Part_41_p-252.png 1480,825,1541,872
+4	piece	1659	1838	1905	1932		cut C row C8: pages/DHS_Part_41_p-252.png 1556,825,1679,872
+4	piece	1941	1838	2109	1932		cut C row C8: pages/DHS_Part_41_p-252.png 1697,825,1781,872
+4	piece	2133	1838	2205	1932		cut C row C8: pages/DHS_Part_41_p-252.png 1793,825,1829,872
+4	piece	2233	1838	2383	1932		cut C row C8: pages/DHS_Part_41_p-252.png 1843,825,1918,872
+4	piece	2411	1838	2639	1932		cut C row C8: pages/DHS_Part_41_p-252.png 1932,825,2046,872
+4	piece	2665	1838	2815	1932		cut C row C8: pages/DHS_Part_41_p-252.png 2059,825,2134,872
+4	piece	175	1962	243	2056		cut C row C8: pages/DHS_Part_41_p-252.png 2147,825,2181,872
+4	piece	269	1962	387	2056		cut C row C8: pages/DHS_Part_41_p-252.png 2194,825,2253,872
+4	piece	417	1962	573	2056		cut C row C8: pages/DHS_Part_41_p-252.png 2268,825,2346,872
+4	piece	597	1962	917	2056		cut C row C9: pages/DHS_Part_41_p-252.png 453,881,613,928
+4	piece	953	1962	1115	2056		cut C row C9: pages/DHS_Part_41_p-252.png 631,881,712,928
+4	piece	1149	1962	1371	2056		cut C row C9: pages/DHS_Part_41_p-252.png 729,881,840,928
+4	piece	1399	1962	1535	2056		cut C row C9: pages/DHS_Part_41_p-252.png 854,881,922,928
+4	piece	1565	1962	1705	2056		cut C row C9: pages/DHS_Part_41_p-252.png 937,881,1007,928
+4	piece	1733	1962	1817	2056		cut C row C9: pages/DHS_Part_41_p-252.png 1021,881,1063,928
+4	piece	1847	1962	1919	2056		cut C row C9: pages/DHS_Part_41_p-252.png 1078,881,1114,928
+4	piece	1947	1962	2161	2056		cut C row C9: pages/DHS_Part_41_p-252.png 1128,881,1235,928
+4	piece	2191	1962	2437	2056		cut C row C9: pages/DHS_Part_41_p-252.png 1250,881,1373,928
+4	piece	2465	1962	2591	2056		cut C row C9: pages/DHS_Part_41_p-252.png 1387,881,1450,928
+4	piece	175	2086	399	2180		cut C row C9: pages/DHS_Part_41_p-252.png 1463,881,1575,928
+4	piece	427	2086	499	2180		cut C row C9: pages/DHS_Part_41_p-252.png 1589,881,1625,928
+4	piece	527	2086	673	2180		cut C row C9: pages/DHS_Part_41_p-252.png 1639,881,1712,928
+4	piece	695	2086	801	2180		cut C row C9: pages/DHS_Part_41_p-252.png 1723,881,1776,928
+4	piece	829	2086	1035	2180		cut C row C9: pages/DHS_Part_41_p-252.png 1790,881,1893,928
+4	piece	1065	2086	1227	2180		cut C row C9: pages/DHS_Part_41_p-252.png 1908,881,1989,928
+4	piece	1251	2086	1371	2180		cut C row C9: pages/DHS_Part_41_p-252.png 2001,881,2061,928
+4	piece	1405	2086	1559	2180		cut C row C9: pages/DHS_Part_41_p-252.png 2078,881,2155,928
+4	piece	1587	2086	1875	2180		cut C row C9: pages/DHS_Part_41_p-252.png 2169,881,2313,928
+4	piece	1905	2086	1977	2180		cut C row C9: pages/DHS_Part_41_p-252.png 2328,881,2364,928
+4	piece	2001	2086	2119	2158		cut C row C10: pages/DHS_Part_41_p-252.png 451,937,510,973
+4	piece	2151	2086	2293	2158		cut C row C10: pages/DHS_Part_41_p-252.png 526,937,597,973
+4	piece	2321	2086	2473	2158		cut C row C10: pages/DHS_Part_41_p-252.png 611,937,687,973
+4	highlight	689	1590	2605	1684	#f4d0bc	cut C, multiplied
+4	underline	689	1686	2605	1692	#c96442	cut C
+4	highlight	953	1962	2591	2056	#f4d0bc	cut C, multiplied
+4	underline	953	2058	2591	2064	#c96442	cut C
+4	highlight	175	2086	2473	2180	#f4d0bc	cut C, multiplied
+4	underline	175	2182	2473	2188	#c96442	cut C
+4	rule	135	2656	2865	2659	#e1dcd0	

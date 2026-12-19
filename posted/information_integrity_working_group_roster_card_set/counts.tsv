@@ -1,0 +1,60 @@
+count	value	file	page	rests_on
+meetings	11	meetings.tsv		rows of meetings.tsv not printed as canceled: H00, H01, H02, H03, H04, H05, H06, H07, H08, H09, H11
+canceled	3	meetings.tsv		rows printed as canceled: H10 p. 158, H12 p. 156, H13 p. 154
+lists	7	meetings.tsv		meetings whose page prints an agency list: H00 p. 298, H05 p. 144, H06 p. 135, H07 p. 166, H08 p. 164, H09 p. 162, H11 p. 160
+no_list	4	meetings.tsv		meetings whose copy prints mailing lists only: H01 p. 139, H02 p. 140, H03 p. 142, H04 p. 137
+bodies	24	meetings.tsv		distinct agency labels on the lists not printed as canceled: NARA, NRC, FBI, CIA, USAID, CISA, DHS, DOJ, State, DOW, OSTP, NSF, ODNI, NITRD, NSC, Ofc. of Science/DOE, NNSA, NIST, IMLS, HHS, CDC, NIH, IARPA, ARPA-H
+on_every_list	13	meetings.tsv		labels on all agency lists not printed as canceled: NARA, FBI, USAID, CISA, DHS, State, OSTP, NSF, ODNI, NITRD, NSC, Ofc. of Science/DOE, NNSA
+labelled	10	meetings.tsv		dated entries whose page prints agency labels, canceled ones included: H00 p. 298, H05 p. 144, H06 p. 135, H07 p. 166, H08 p. 164, H09 p. 162, H10 p. 158, H11 p. 160, H12 p. 156, H13 p. 154
+on_every_labelled	13	meetings.tsv		labels on all ten labelled entries: NARA, FBI, USAID, CISA, DHS, State, OSTP, NSF, ODNI, NITRD, NSC, Ofc. of Science/DOE, NNSA
+canceled_list	14	meetings.tsv		labels on each canceled entry (the same on all three): the 13 labels on every list and NIST: NITRD, USAID, ODNI, OSTP, NSF, CISA, NARA, State, NIST, FBI, DHS, NSC, Ofc. of Science/DOE, NNSA
+first_list	17	DHS_Part_41_pp_18162-18615.pdf	298	agency labels the release prints over the blanked recipients of July 30, 2021
+last_list	21	DHS_Part_41_pp_18162-18615.pdf	160	distinct agency labels on the list of Oct. 28, 2022
+n_NARA	7	meetings.tsv		lists not canceled printing NARA: H00, H05, H06, H07, H08, H09, H11
+n_NRC	1	meetings.tsv		lists not canceled printing NRC: H00
+n_FBI	7	meetings.tsv		lists not canceled printing FBI: H00, H05, H06, H07, H08, H09, H11
+n_CIA	1	meetings.tsv		lists not canceled printing CIA: H00
+n_USAID	7	meetings.tsv		lists not canceled printing USAID: H00, H05, H06, H07, H08, H09, H11
+n_CISA	7	meetings.tsv		lists not canceled printing CISA: H00, H05, H06, H07, H08, H09, H11
+n_DHS	7	meetings.tsv		lists not canceled printing DHS: H00, H05, H06, H07, H08, H09, H11
+n_DOJ	1	meetings.tsv		lists not canceled printing DOJ: H00
+n_State	7	meetings.tsv		lists not canceled printing State: H00, H05, H06, H07, H08, H09, H11
+n_DOW	2	meetings.tsv		lists not canceled printing DOW: H00, H11
+n_OSTP	7	meetings.tsv		lists not canceled printing OSTP: H00, H05, H06, H07, H08, H09, H11
+n_NSF	7	meetings.tsv		lists not canceled printing NSF: H00, H05, H06, H07, H08, H09, H11
+n_ODNI	7	meetings.tsv		lists not canceled printing ODNI: H00, H05, H06, H07, H08, H09, H11
+n_NITRD	7	meetings.tsv		lists not canceled printing NITRD: H00, H05, H06, H07, H08, H09, H11
+n_NSC	7	meetings.tsv		lists not canceled printing NSC: H00, H05, H06, H07, H08, H09, H11
+n_Ofc_of_Science_DOE	7	meetings.tsv		lists not canceled printing Ofc. of Science/DOE: H00, H05, H06, H07, H08, H09, H11
+n_NNSA	7	meetings.tsv		lists not canceled printing NNSA: H00, H05, H06, H07, H08, H09, H11
+n_NIST	6	meetings.tsv		lists not canceled printing NIST: H05, H06, H07, H08, H09, H11
+n_IMLS	2	meetings.tsv		lists not canceled printing IMLS: H06, H11
+n_HHS	1	meetings.tsv		lists not canceled printing HHS: H11
+n_CDC	1	meetings.tsv		lists not canceled printing CDC: H11
+n_NIH	1	meetings.tsv		lists not canceled printing NIH: H11
+n_IARPA	1	meetings.tsv		lists not canceled printing IARPA: H11
+n_ARPA_H	1	meetings.tsv		lists not canceled printing ARPA-H: H11
+all_NARA	10	meetings.tsv		labelled entries printing NARA, canceled ones included: H00, H05, H06, H07, H08, H09, H10, H11, H12, H13
+all_NRC	1	meetings.tsv		labelled entries printing NRC, canceled ones included: H00
+all_FBI	10	meetings.tsv		labelled entries printing FBI, canceled ones included: H00, H05, H06, H07, H08, H09, H10, H11, H12, H13
+all_CIA	1	meetings.tsv		labelled entries printing CIA, canceled ones included: H00
+all_USAID	10	meetings.tsv		labelled entries printing USAID, canceled ones included: H00, H05, H06, H07, H08, H09, H10, H11, H12, H13
+all_CISA	10	meetings.tsv		labelled entries printing CISA, canceled ones included: H00, H05, H06, H07, H08, H09, H10, H11, H12, H13
+all_DHS	10	meetings.tsv		labelled entries printing DHS, canceled ones included: H00, H05, H06, H07, H08, H09, H10, H11, H12, H13
+all_DOJ	1	meetings.tsv		labelled entries printing DOJ, canceled ones included: H00
+all_State	10	meetings.tsv		labelled entries printing State, canceled ones included: H00, H05, H06, H07, H08, H09, H10, H11, H12, H13
+all_DOW	2	meetings.tsv		labelled entries printing DOW, canceled ones included: H00, H11
+all_OSTP	10	meetings.tsv		labelled entries printing OSTP, canceled ones included: H00, H05, H06, H07, H08, H09, H10, H11, H12, H13
+all_NSF	10	meetings.tsv		labelled entries printing NSF, canceled ones included: H00, H05, H06, H07, H08, H09, H10, H11, H12, H13
+all_ODNI	10	meetings.tsv		labelled entries printing ODNI, canceled ones included: H00, H05, H06, H07, H08, H09, H10, H11, H12, H13
+all_NITRD	10	meetings.tsv		labelled entries printing NITRD, canceled ones included: H00, H05, H06, H07, H08, H09, H10, H11, H12, H13
+all_NSC	10	meetings.tsv		labelled entries printing NSC, canceled ones included: H00, H05, H06, H07, H08, H09, H10, H11, H12, H13
+all_Ofc_of_Science_DOE	10	meetings.tsv		labelled entries printing Ofc. of Science/DOE, canceled ones included: H00, H05, H06, H07, H08, H09, H10, H11, H12, H13
+all_NNSA	10	meetings.tsv		labelled entries printing NNSA, canceled ones included: H00, H05, H06, H07, H08, H09, H10, H11, H12, H13
+all_NIST	9	meetings.tsv		labelled entries printing NIST, canceled ones included: H05, H06, H07, H08, H09, H10, H11, H12, H13
+all_IMLS	2	meetings.tsv		labelled entries printing IMLS, canceled ones included: H06, H11
+all_HHS	1	meetings.tsv		labelled entries printing HHS, canceled ones included: H11
+all_CDC	1	meetings.tsv		labelled entries printing CDC, canceled ones included: H11
+all_NIH	1	meetings.tsv		labelled entries printing NIH, canceled ones included: H11
+all_IARPA	1	meetings.tsv		labelled entries printing IARPA, canceled ones included: H11
+all_ARPA_H	1	meetings.tsv		labelled entries printing ARPA-H, canceled ones included: H11

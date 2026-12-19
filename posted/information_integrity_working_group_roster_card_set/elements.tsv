@@ -1,0 +1,132 @@
+element	card	picture	text	claims	source	font	size	x0	y0	x1	y1
+c1.e1	1	card_1_the_roster.png	HOMELAND SECURITY RECORDS  ·  THE R&D WORKING GROUP		card.tsv:kicker	b	70	135	127	2202	180
+c1.e2	1	card_1_the_roster.png	1 / 4		label:n_of	b	70	2737.0625	125	2865.0625	186
+c1.e3	1	card_1_the_roster.png	The release blanks the recipients and labels them by agency:	C.bodies	card.tsv:headline	h	100	135	292	2729	391
+c1.e4	1	card_1_the_roster.png	24 agencies and offices over the lists. The FBI, USAID, State,	C.bodies	card.tsv:headline	h	100	135	400	2750	499
+c1.e5	1	card_1_the_roster.png	DHS, CISA and the NSC are labelled on every list.	C.bodies	card.tsv:headline	h	100	135	508	2294	606
+c1.e6	1	card_1_the_roster.png	ONE MARK: THE RELEASE LABELS RECIPIENTS OF THAT MEETING'S INVITATION		card.tsv:panel	b	70	135	715	2753	767
+c1.e7	1	card_1_the_roster.png	WITH THE NAME		card.tsv:panel	b	70	135	802	685	853
+c1.e8	1	card_1_the_roster.png	2021		meetings.tsv:date:year	b	70	783.0	909	936.0	962
+c1.e9	1	card_1_the_roster.png	2022		meetings.tsv:date:year	b	70	1290.2727272727273	909	1458.2727272727273	962
+c1.e10	1	card_1_the_roster.png	Aug.		meetings.tsv:month_on_card:H00	b	70	786.4204545454545	1011	932.4204545454545	1076
+c1.e11	1	card_1_the_roster.png	13		meetings.tsv:day_on_card:H00	b	70	824.7876420454545	1095	894.7876420454545	1148
+c1.e12	1	card_1_the_roster.png	Oct.		meetings.tsv:month_on_card:H01	b	70	962.8941761363637	1011	1093.8941761363637	1063
+c1.e13	1	card_1_the_roster.png	22		meetings.tsv:day_on_card:H01	b	70	987.6207386363637	1095	1069.6207386363637	1147
+c1.e14	1	card_1_the_roster.png	Nov.		meetings.tsv:month_on_card:H02	b	70	1128.4460227272727	1011	1267.4460227272727	1063
+c1.e15	1	card_1_the_roster.png	19		meetings.tsv:day_on_card:H02	b	70	1163.2038352272727	1095	1232.2038352272727	1148
+c1.e16	1	card_1_the_roster.png	Jan.		meetings.tsv:month_on_card:H03	b	70	1300.2166193181818	1011	1433.2166193181818	1063
+c1.e17	1	card_1_the_roster.png	28		meetings.tsv:day_on_card:H03	b	70	1325.1853693181818	1095	1408.1853693181818	1148
+c1.e18	1	card_1_the_roster.png	Feb.		meetings.tsv:month_on_card:H04	b	70	1467.987215909091	1011	1603.987215909091	1063
+c1.e19	1	card_1_the_roster.png	25		meetings.tsv:day_on_card:H04	b	70	1494.674715909091	1095	1576.674715909091	1147
+c1.e20	1	card_1_the_roster.png	Mar.		meetings.tsv:month_on_card:H05	b	70	1636.6484375	1011	1773.6484375	1063
+c1.e21	1	card_1_the_roster.png	25		meetings.tsv:day_on_card:H05	b	70	1663.765625	1095	1745.765625	1147
+c1.e22	1	card_1_the_roster.png	Apr.		meetings.tsv:month_on_card:H06	b	70	1810.739346590909	1011	1937.739346590909	1076
+c1.e23	1	card_1_the_roster.png	22		meetings.tsv:day_on_card:H06	b	70	1833.075284090909	1095	1915.075284090909	1147
+c1.e24	1	card_1_the_roster.png	May		meetings.tsv:month_on_card:H07	b	70	1975.2755681818182	1011	2111.275568181818	1076
+c1.e25	1	card_1_the_roster.png	27		meetings.tsv:day_on_card:H07	b	70	2003.8224431818182	1095	2082.822443181818	1147
+c1.e26	1	card_1_the_roster.png	June		meetings.tsv:month_on_card:H08	b	70	2133.4758522727275	1011	2291.4758522727275	1063
+c1.e27	1	card_1_the_roster.png	24		meetings.tsv:day_on_card:H08	b	70	2169.7727272727275	1095	2254.7727272727275	1147
+c1.e28	1	card_1_the_roster.png	July		meetings.tsv:month_on_card:H09	b	70	2314.7073863636365	1011	2447.7073863636365	1076
+c1.e29	1	card_1_the_roster.png	22		meetings.tsv:day_on_card:H09	b	70	2340.3480113636365	1095	2422.3480113636365	1147
+c1.e30	1	card_1_the_roster.png	Oct.		meetings.tsv:month_on_card:H11	b	70	2484.7123579545455	1011	2615.7123579545455	1063
+c1.e31	1	card_1_the_roster.png	28		meetings.tsv:day_on_card:H11	b	70	2508.8217329545455	1095	2591.8217329545455	1148
+c1.e32	1	card_1_the_roster.png	LISTS		card.tsv:count_head	b	70	2677.09375	1011	2865.09375	1063
+c1.e33	1	card_1_the_roster.png	OSTP		list name:OSTP	b	70	135	1185	319	1237
+c1.e34	1	card_1_the_roster.png	7	C.n_OSTP	count:n_OSTP	x	70	2806.515625	1185	2844.515625	1236
+c1.e35	1	card_1_the_roster.png	NSF		list name:NSF	b	70	135	1255	270	1307
+c1.e36	1	card_1_the_roster.png	7	C.n_NSF	count:n_NSF	x	70	2806.515625	1255	2844.515625	1306
+c1.e37	1	card_1_the_roster.png	ODNI		list name:ODNI	b	70	135	1325	304	1377
+c1.e38	1	card_1_the_roster.png	7	C.n_ODNI	count:n_ODNI	x	70	2806.515625	1325	2844.515625	1376
+c1.e39	1	card_1_the_roster.png	NARA		list name:NARA	r	70	135	1417	320	1468
+c1.e40	1	card_1_the_roster.png	7	C.n_NARA	count:n_NARA	x	70	2806.515625	1417	2844.515625	1468
+c1.e41	1	card_1_the_roster.png	FBI		list name:FBI	r	70	135	1487	235	1538
+c1.e42	1	card_1_the_roster.png	7	C.n_FBI	count:n_FBI	x	70	2806.515625	1487	2844.515625	1538
+c1.e43	1	card_1_the_roster.png	USAID		list name:USAID	r	70	135	1556	337	1609
+c1.e44	1	card_1_the_roster.png	7	C.n_USAID	count:n_USAID	x	70	2806.515625	1557	2844.515625	1608
+c1.e45	1	card_1_the_roster.png	CISA		list name:CISA	r	70	135	1626	291	1679
+c1.e46	1	card_1_the_roster.png	7	C.n_CISA	count:n_CISA	x	70	2806.515625	1627	2844.515625	1678
+c1.e47	1	card_1_the_roster.png	DHS		list name:DHS	r	70	135	1696	276	1749
+c1.e48	1	card_1_the_roster.png	7	C.n_DHS	count:n_DHS	x	70	2806.515625	1697	2844.515625	1748
+c1.e49	1	card_1_the_roster.png	State		list name:State	r	70	135	1766	296	1819
+c1.e50	1	card_1_the_roster.png	7	C.n_State	count:n_State	x	70	2806.515625	1767	2844.515625	1818
+c1.e51	1	card_1_the_roster.png	NITRD		list name:NITRD	r	70	135	1837	336	1888
+c1.e52	1	card_1_the_roster.png	7	C.n_NITRD	count:n_NITRD	x	70	2806.515625	1837	2844.515625	1888
+c1.e53	1	card_1_the_roster.png	NSC		list name:NSC	r	70	135	1906	278	1959
+c1.e54	1	card_1_the_roster.png	7	C.n_NSC	count:n_NSC	x	70	2806.515625	1907	2844.515625	1958
+c1.e55	1	card_1_the_roster.png	Ofc. of Science/DOE		list name:Ofc. of Science/DOE	r	70	135	1975	763	2036
+c1.e56	1	card_1_the_roster.png	7	C.n_Ofc_of_Science_DOE	count:n_Ofc_of_Science_DOE	x	70	2806.515625	1977	2844.515625	2028
+c1.e57	1	card_1_the_roster.png	NNSA		list name:NNSA	r	70	135	2046	323	2099
+c1.e58	1	card_1_the_roster.png	7	C.n_NNSA	count:n_NNSA	x	70	2806.515625	2047	2844.515625	2098
+c1.e59	1	card_1_the_roster.png	NIST		list name:NIST	r	70	135	2116	286	2169
+c1.e60	1	card_1_the_roster.png	6	C.n_NIST	count:n_NIST	x	70	2801.796875	2117	2844.796875	2170
+c1.e61	1	card_1_the_roster.png	DOW		list name:DOW	r	70	135	2186	301	2239
+c1.e62	1	card_1_the_roster.png	2	C.n_DOW	count:n_DOW	x	70	2803.09375	2187	2845.09375	2239
+c1.e63	1	card_1_the_roster.png	IMLS		list name:IMLS	r	70	135	2256	292	2309
+c1.e64	1	card_1_the_roster.png	2	C.n_IMLS	count:n_IMLS	x	70	2803.09375	2257	2845.09375	2309
+c1.e65	1	card_1_the_roster.png	NRC		list name:NRC	r	70	135	2326	280	2379
+c1.e66	1	card_1_the_roster.png	1	C.n_NRC	count:n_NRC	x	70	2817.71875	2327	2844.71875	2378
+c1.e67	1	card_1_the_roster.png	CIA		list name:CIA	r	70	135	2396	248	2449
+c1.e68	1	card_1_the_roster.png	1	C.n_CIA	count:n_CIA	x	70	2817.71875	2397	2844.71875	2448
+c1.e69	1	card_1_the_roster.png	DOJ		list name:DOJ	r	70	135	2466	273	2519
+c1.e70	1	card_1_the_roster.png	1	C.n_DOJ	count:n_DOJ	x	70	2817.71875	2467	2844.71875	2518
+c1.e71	1	card_1_the_roster.png	HHS		list name:HHS	r	70	135	2536	277	2589
+c1.e72	1	card_1_the_roster.png	1	C.n_HHS	count:n_HHS	x	70	2817.71875	2537	2844.71875	2588
+c1.e73	1	card_1_the_roster.png	CDC		list name:CDC	r	70	135	2606	284	2659
+c1.e74	1	card_1_the_roster.png	1	C.n_CDC	count:n_CDC	x	70	2817.71875	2607	2844.71875	2658
+c1.e75	1	card_1_the_roster.png	NIH		list name:NIH	r	70	135	2677	251	2728
+c1.e76	1	card_1_the_roster.png	1	C.n_NIH	count:n_NIH	x	70	2817.71875	2677	2844.71875	2728
+c1.e77	1	card_1_the_roster.png	IARPA		list name:IARPA	r	70	135	2747	325	2798
+c1.e78	1	card_1_the_roster.png	1	C.n_IARPA	count:n_IARPA	x	70	2817.71875	2747	2844.71875	2798
+c1.e79	1	card_1_the_roster.png	ARPA-H		list name:ARPA-H	r	70	135	2817	386	2868
+c1.e80	1	card_1_the_roster.png	1	C.n_ARPA_H	count:n_ARPA_H	x	70	2817.71875	2817	2844.71875	2868
+c1.e81	1	card_1_the_roster.png	Oct. 2021 to Feb. 2022: 4 copies print no agency labels.	C.no_list	card.tsv:legend_band	r	70	225	2910	1909	2976
+c1.e82	1	card_1_the_roster.png	The 3 entries printed as canceled (Aug. 26, Nov. 25, Dec. 23, 2022) are not drawn; they	C.canceled C.on_every_list	card.tsv:legend_canceled	r	70	225	3005	2855	3077
+c1.e83	1	card_1_the_roster.png	print the same 13 names and NIST.	C.canceled C.on_every_list	card.tsv:legend_canceled	r	70	225	3102	1279	3168
+c1.e84	1	card_1_the_roster.png	One mark: the name stands in the dotted box the release prints over the blanked		card.tsv:foot_principle	b	70	135	3270	2652	3335
+c1.e85	1	card_1_the_roster.png	recipients of that meeting's calendar entry.		card.tsv:foot_principle	b	70	135	3361	1484	3426
+c1.e86	1	card_1_the_roster.png	Department of Homeland Security records released by Senator Rand Paul, Dec. 18, 2026:		card.tsv:foot_source	r	70	135	3457	2831	3523
+c1.e87	1	card_1_the_roster.png	DHS_Part_41_pp_18162-18615.pdf, file pages 135 to 166 and 296 to 299.		card.tsv:foot_source	r	70	135	3548	2294	3614
+c2.e1	2	card_2_the_founding_page.png	HOMELAND SECURITY RECORDS  ·  THE INVITATION OF JULY 30, 2021		card.tsv:kicker	b	70	135	127	2410	188
+c2.e2	2	card_2_the_founding_page.png	2 / 4		label:n_of	b	70	2722.671875	125	2864.671875	186
+c2.e3	2	card_2_the_founding_page.png	July 30, 2021: an invitation to the first meeting of the	C.first_list	card.tsv:headline	h	100	135	292	2485	391
+c2.e4	2	card_2_the_founding_page.png	Information Integrity R&D Interagency Working Group. The	C.first_list	card.tsv:headline	h	100	135	400	2792	499
+c2.e5	2	card_2_the_founding_page.png	release labels the blanked recipients of that invitation with the	C.first_list	card.tsv:headline	h	100	135	508	2843	605
+c2.e6	2	card_2_the_founding_page.png	agency's name: 17 agencies and offices.	C.first_list	card.tsv:headline	h	100	135	616	1814	715
+c2.e7	2	card_2_the_founding_page.png	The invitation, its sender blanked: the date; the agency labels the release prints in a dotted		card.tsv:cut_label_A	r	70	135	2829	2852	2894
+c2.e8	2	card_2_the_founding_page.png	box over the blanked recipients (left out: the To label and two recipients printed beside the		card.tsv:cut_label_A	r	70	135	2917	2847	2985
+c2.e9	2	card_2_the_founding_page.png	box, a cisa.dhs.gov address and an official at HQ.DHS.GOV); the subject (file page 298);		card.tsv:cut_label_A	r	70	135	3004	2773	3076
+c2.e10	2	card_2_the_founding_page.png	how the group was formed, and the co-chairs' signature (file page 299).		card.tsv:cut_label_A	r	70	135	3095	2300	3167
+c2.e11	2	card_2_the_founding_page.png	Cut from the page images; no word changed; lines re-broken to fit; marked: the agency		card.tsv:foot_principle	b	70	135	3279	2863	3344
+c2.e12	2	card_2_the_founding_page.png	labels over the blanked recipients and the sentence on how the group was formed.		card.tsv:foot_principle	b	70	135	3370	2727	3435
+c2.e13	2	card_2_the_founding_page.png	Department of Homeland Security records released by Senator Rand Paul, Dec. 18, 2026:		card.tsv:foot_source	r	70	135	3466	2831	3532
+c2.e14	2	card_2_the_founding_page.png	DHS_Part_41_pp_18162-18615.pdf, file pages 298 and 299.		card.tsv:foot_source	r	70	135	3557	1890	3623
+c3.e1	3	card_3_the_agenda_of_may_27_2022.png	HOMELAND SECURITY RECORDS  ·  THE MEETING OF MAY 27, 2022		card.tsv:kicker	b	70	135	127	2327	188
+c3.e2	3	card_3_the_agenda_of_may_27_2022.png	3 / 4		label:n_of	b	70	2720.796875	125	2864.796875	186
+c3.e3	3	card_3_the_agenda_of_may_27_2022.png	May 27, 2022: the agenda lists three briefings on reports in		card.tsv:headline	h	100	135	292	2715	391
+c3.e4	3	card_3_the_agenda_of_may_27_2022.png	information integrity, the first two by their co-authors, among		card.tsv:headline	h	100	135	400	2828	499
+c3.e5	3	card_3_the_agenda_of_may_27_2022.png	them Chris Krebs, printed as the former Director of CISA.		card.tsv:headline	h	100	135	508	2661	605
+c3.e6	3	card_3_the_agenda_of_may_27_2022.png	The calendar entry for the meeting, sent 5/26/2022 from an IIRD address at nitrd.gov:		card.tsv:cut_label_B	r	70	135	1891	2719	1958
+c3.e7	3	card_3_the_agenda_of_may_27_2022.png	subject, start, and two items of its agenda. DHS Part 41, file page 166 (printed		card.tsv:cut_label_B	r	70	135	1981	2463	2049
+c3.e8	3	card_3_the_agenda_of_may_27_2022.png	Page0000032).		card.tsv:cut_label_B	r	70	135	2068	622	2140
+c3.e9	3	card_3_the_agenda_of_may_27_2022.png	Cut from the page image; no word changed; lines re-broken to fit; left out between		card.tsv:foot_principle	b	70	135	2252	2720	2317
+c3.e10	3	card_3_the_agenda_of_may_27_2022.png	them: the first briefing (Prof. Claire Wardle, Council of Europe report); marked: the		card.tsv:foot_principle	b	70	135	2336	2691	2408
+c3.e11	3	card_3_the_agenda_of_may_27_2022.png	sentence on the co-authors and the briefing by Chris Krebs.		card.tsv:foot_principle	b	70	135	2434	2019	2499
+c3.e12	3	card_3_the_agenda_of_may_27_2022.png	Department of Homeland Security records released by Senator Rand Paul, Dec. 18, 2026:		card.tsv:foot_source	r	70	135	2530	2831	2596
+c3.e13	3	card_3_the_agenda_of_may_27_2022.png	DHS_Part_41_pp_18162-18615.pdf, file page 166.		card.tsv:foot_source	r	70	135	2621	1573	2687
+c4.e1	4	card_4_the_draft_report.png	HOMELAND SECURITY RECORDS  ·  THE DRAFT REPORT, NOVEMBER 2022		card.tsv:kicker	b	70	135	127	2568	188
+c4.e2	4	card_4_the_draft_report.png	4 / 4		label:n_of	b	70	2718.609375	125	2864.609375	186
+c4.e3	4	card_4_the_draft_report.png	Nov. 2022: a roll-up sent to CISA addresses says its team		card.tsv:headline	h	100	135	292	2576	390
+c4.e4	4	card_4_the_draft_report.png	passed its inputs for the draft IIRD report to DHS Science and		card.tsv:headline	h	100	135	400	2829	497
+c4.e5	4	card_4_the_draft_report.png	Technology, which was to pass them on to the IIRD working		card.tsv:headline	h	100	135	508	2725	607
+c4.e6	4	card_4_the_draft_report.png	group.		card.tsv:headline	h	100	135	641	417	715
+c4.e7	4	card_4_the_draft_report.png	The e-mail's header, its sender's name blanked and marked (CTR) (DHS Part 41, file page		card.tsv:cut_label_C	r	70	135	2252	2827	2324
+c4.e8	4	card_4_the_draft_report.png	251, printed Page0000117), and a readout on the page that follows it in the file, under the		card.tsv:cut_label_C	r	70	135	2343	2802	2415
+c4.e9	4	card_4_the_draft_report.png	heading of the S&T MDM Research and Development Working Group (file page 252,		card.tsv:cut_label_C	r	70	135	2438	2680	2506
+c4.e10	4	card_4_the_draft_report.png	printed Page0000118).		card.tsv:cut_label_C	r	70	135	2525	820	2597
+c4.e11	4	card_4_the_draft_report.png	Cut from the page images; no word changed; lines re-broken to fit; left out: the To and		card.tsv:foot_principle	b	70	135	2709	2823	2774
+c4.e12	4	card_4_the_draft_report.png	Cc lines, the heading line with a staff member's name, the rest of the roll-up, and the		card.tsv:foot_principle	b	70	135	2800	2780	2865
+c4.e13	4	card_4_the_draft_report.png	Overview's second sentence (efforts paused over the last few months, the meeting		card.tsv:foot_principle	b	70	135	2888	2748	2956
+c4.e14	4	card_4_the_draft_report.png	likely canceled next week; LIMITS.md, f); shown unmarked: the two sentences		card.tsv:foot_principle	b	70	135	2979	2590	3047
+c4.e15	4	card_4_the_draft_report.png	between the marked ones; marked: the two sentences on the draft IIRD report.		card.tsv:foot_principle	b	70	135	3073	2598	3138
+c4.e16	4	card_4_the_draft_report.png	Department of Homeland Security records released by Senator Rand Paul, Dec. 18, 2026:		card.tsv:foot_source	r	70	135	3169	2831	3235
+c4.e17	4	card_4_the_draft_report.png	DHS_Part_41_pp_18162-18615.pdf, file pages 251 and 252.		card.tsv:foot_source	r	70	135	3260	1873	3326
