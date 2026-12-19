@@ -1,0 +1,52 @@
+element	card	picture	text	claims	source	font	size	x0	y0	x1	y1
+c1.e1	1	card_1_the_score.png	HOMELAND SECURITY RECORDS  ·  THE TITLE TEST		card.tsv:kicker	b	70	135	97	1834	149
+c1.e2	1	card_1_the_score.png	1 / 2		label:n_of	b	70	2741.125	95	2865.125	156
+c1.e3	1	card_1_the_score.png	"For context, Believability quantifies the likelihood of U.S.	Q01	card.tsv:headline	h	104	135	238	2766	340
+c1.e4	1	card_1_the_score.png	Adults or Essential workers finding the title believable,	Q01	card.tsv:headline	h	104	134	354	2612	457
+c1.e5	1	card_1_the_score.png	credible, and/or trustworthy."	Q01	card.tsv:headline	h	104	135	470	1470	572
+c1.e6	1	card_1_the_score.png	Zach Schwitzky (a yourtrustedpartners.net address) to Sophie Hart (an erlystage.com		card.tsv:sub	r	70	135	624	2720	692
+c1.e7	1	card_1_the_score.png	address), May 23, 2022, three CISA addresses in copy, on four possible titles for CISA's		card.tsv:sub	r	70	135	717	2768	785
+c1.e8	1	card_1_the_score.png	third graphic novel.		card.tsv:sub	r	70	135	813	709	878
+c1.e9	1	card_1_the_score.png	BELIEVABILITY OF EACH TITLE, AS THE E-MAIL'S TABLES PRINT IT, IN THE PAGE'S		card.tsv:panel	b	66	135	997	2638	1055
+c1.e10	1	card_1_the_score.png	ORDER		card.tsv:panel	b	66	135	1082	355	1132
+c1.e11	1	card_1_the_score.png	U.S. ADULTS		scores.tsv:table:U.S. Adults	x	74	135.0	1209	569.0	1264
+c1.e12	1	card_1_the_score.png	Big Bad Robot		scores.tsv:title:U.S. Adults:1	b	70	135.0	1324	582.0	1389
+c1.e13	1	card_1_the_score.png	103	C.u_s_adults_big_bad_robot_believability	count:u_s_adults_big_bad_robot_believability	x	78	1005.4485294117648	1405	1134.4485294117649	1464
+c1.e14	1	card_1_the_score.png	Loco Motive		scores.tsv:title:U.S. Adults:2	b	70	135.0	1536	525.0	1588
+c1.e15	1	card_1_the_score.png	102	C.u_s_adults_loco_motive_believability	count:u_s_adults_loco_motive_believability	x	78	997.25	1617	1125.25	1676
+c1.e16	1	card_1_the_score.png	Rage Against Machines		scores.tsv:title:U.S. Adults:3	b	70	135.0	1748	880.0	1813
+c1.e17	1	card_1_the_score.png	88	C.u_s_adults_rage_against_machines_believability	count:u_s_adults_rage_against_machines_believability	x	78	882.4705882352941	1829	978.4705882352941	1888
+c1.e18	1	card_1_the_score.png	Train Reaction		scores.tsv:title:U.S. Adults:4	b	70	135.0	1960	587.0	2012
+c1.e19	1	card_1_the_score.png	108	C.u_s_adults_train_reaction_believability	count:u_s_adults_train_reaction_believability	x	78	1046.4411764705883	2041	1175.4411764705883	2100
+c1.e20	1	card_1_the_score.png	ESSENTIAL WORKERS		scores.tsv:table:Essential Workers	x	74	1560.0	1209	2343.0	1265
+c1.e21	1	card_1_the_score.png	Big Bad Robot		scores.tsv:title:Essential Workers:1	b	70	1560.0	1324	2007.0	1389
+c1.e22	1	card_1_the_score.png	96	C.essential_workers_big_bad_robot_believability	count:essential_workers_big_bad_robot_believability	x	78	2373.0588235294117	1405	2469.0588235294117	1464
+c1.e23	1	card_1_the_score.png	Loco Motive		scores.tsv:title:Essential Workers:2	b	70	1560.0	1536	1950.0	1588
+c1.e24	1	card_1_the_score.png	131	C.essential_workers_loco_motive_believability	count:essential_workers_loco_motive_believability	x	78	2660.0073529411766	1617	2769.0073529411766	1676
+c1.e25	1	card_1_the_score.png	Rage Against Machines		scores.tsv:title:Essential Workers:3	b	70	1560.0	1748	2305.0	1813
+c1.e26	1	card_1_the_score.png	132	C.essential_workers_rage_against_machines_believability	count:essential_workers_rage_against_machines_believability	x	78	2668.2058823529414	1829	2793.2058823529414	1888
+c1.e27	1	card_1_the_score.png	Train Reaction		scores.tsv:title:Essential Workers:4	b	70	1560.0	1960	2012.0	2012
+c1.e28	1	card_1_the_score.png	136	C.essential_workers_train_reaction_believability	count:essential_workers_train_reaction_believability	x	78	2701.0	2041	2828.0	2100
+c1.e29	1	card_1_the_score.png	"Train Reaction": the highest Believability in both tables. The page shades those cells.	C.u_s_adults_highest_believability_title	card.tsv:legend	r	70	225	2176	2800	2241
+c1.e30	1	card_1_the_score.png	THE SENTENCE ON ITS PAGE		card.tsv:cut_title	b	66	135	2352	1032	2402
+c1.e31	1	card_1_the_score.png	The e-mail of Mon 5/23/2022 7:48:47 PM (UTC), its first two sentences, the second marked. DHS		card.tsv:cut_label_1	r	64	135	2981	2834	3043
+c1.e32	1	card_1_the_score.png	Part 44, file page 7 (printed Page 0001054).		card.tsv:cut_label_1	r	64	135	3065	1349	3131
+c1.e33	1	card_1_the_score.png	Bars on one scale from zero, each labelled with its score as the table prints it. Cut from the page		card.tsv:foot_principle	r	64	135	3207	2780	3267
+c1.e34	1	card_1_the_score.png	image; no word changed; lines re-broken to fit; marked: the second sentence.		card.tsv:foot_principle	r	64	135	3291	2269	3351
+c1.e35	1	card_1_the_score.png	Department of Homeland Security records released by Senator Rand Paul on Dec. 18, 2026:		card.tsv:foot_source	r	64	135	3380	2672	3441
+c1.e36	1	card_1_the_score.png	DHS_Part_44_pp_19524-19977.pdf and DHS_Part_42_pp_18616-19069.pdf.		card.tsv:foot_source	r	64	135	3464	2201	3525
+c2.e1	2	card_2_the_page.png	HOMELAND SECURITY RECORDS  ·  THE OUTCOME, ON ITS PAGES		card.tsv:kicker	b	70	135	97	2302	158
+c2.e2	2	card_2_the_page.png	2 / 2		label:n_of	b	70	2726.734375	95	2864.734375	156
+c2.e3	2	card_2_the_page.png	"As it stands currently, 'Train Reaction,' which obtained the	Q05	card.tsv:headline	h	104	135	238	2800	340
+c2.e4	2	card_2_the_page.png	highest Believability with U.S. Adults and Essential	Q05	card.tsv:headline	h	104	135	354	2449	457
+c2.e5	2	card_2_the_page.png	Workers, will be the title of the latest graphic novel."	Q05	card.tsv:headline	h	104	134	470	2495	573
+c2.e6	2	card_2_the_page.png	The contractor's monthly report to CISA for May 2022		card.tsv:sub	r	70	135	614	1770	680
+c2.e7	2	card_2_the_page.png	THE TWO TABLES ON THEIR PAGE		card.tsv:cut_title	b	66	135	761	1184	811
+c2.e8	2	card_2_the_page.png	The same e-mail, May 23, 2022. DHS Part 44, file page 7 (printed Page 0001054).		card.tsv:cut_label_1	r	64	135	2566	2405	2632
+c2.e9	2	card_2_the_page.png	THE SENTENCE IN THE CONTRACTOR'S MONTHLY REPORT		card.tsv:cut_title_2	b	66	135	2681	1971	2731
+c2.e10	2	card_2_the_page.png	Report No. 8 of Cybermedia Technologies (CTEC), 5/1/22 - 5/31/22, completed by Kannan Raj,		card.tsv:cut_label_2	r	64	135	3145	2747	3211
+c2.e11	2	card_2_the_page.png	PM. DHS Part 42, file page 417 (printed Page 000556).		card.tsv:cut_label_2	r	64	135	3229	1648	3295
+c2.e12	2	card_2_the_page.png	Cut from the page images; no word changed; the sentence's lines re-broken to fit. Marked by us:		card.tsv:foot_principle	r	64	135	3371	2795	3431
+c2.e13	2	card_2_the_page.png	the Believability column and the report's sentence. The grey cells are the page's own shading.		card.tsv:foot_principle	r	64	135	3455	2723	3515
+c2.e14	2	card_2_the_page.png	Department of Homeland Security records released by Senator Rand Paul on Dec. 18, 2026:		card.tsv:foot_source	r	64	135	3544	2672	3605
+c2.e15	2	card_2_the_page.png	DHS_Part_44_pp_19524-19977.pdf and DHS_Part_42_pp_18616-19069.pdf.		card.tsv:foot_source	r	64	135	3628	2201	3689

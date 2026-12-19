@@ -1,0 +1,59 @@
+id	kind	value	file	page	used_in	rests_on
+Q01	quote_whole	For context, Believability quantifies the likelihood of U.S. Adults or Essential workers finding the title believable, credible, and/or trustworthy.	DHS_Part_44_pp_19524-19977.pdf	7	card 1; c4_long_post.txt; c4_short_post.txt	read on the image pages/DHS_Part_44_p-007.png at 300 dpi; the page is a picture (its text layer holds the stamps only)
+Q02	quote_whole	Hey all, we evaluated the Believability, Virality, and PFI of each of the 4 titles.	DHS_Part_44_pp_19524-19977.pdf	7		read on the image pages/DHS_Part_44_p-007.png at 300 dpi
+Q03	quote_whole	During our last meeting, we discussed using the CTEC capability to test titles.	DHS_Part_44_pp_19524-19977.pdf	8	c4_long_post.txt	read on the image pages/DHS_Part_44_p-008.png at 300 dpi; the message of Fri, May 20, 2022 at 4:17 PM from a cisa.dhs.gov address, the name blanked
+Q04	quote_whole	While 'Loco Motive' garnered the highest PFI among U.S. Adults and Essential Workers, the MDM team decided against it.	DHS_Part_42_pp_18616-19069.pdf	417	c4_long_post.txt; c4_short_post.txt	read on the image pages/DHS_Part_42_p-417.png at 300 dpi; report No. 8, the contractor's words
+Q05	quote_whole	As it stands currently, 'Train Reaction,' which obtained the highest Believability with U.S. Adults and Essential Workers, will be the title of the latest graphic novel.	DHS_Part_42_pp_18616-19069.pdf	417	card 2	read on the image pages/DHS_Part_42_p-417.png at 300 dpi; report No. 8, the contractor's words
+Q06	quote_whole	To help inform this decision, we predictively evaluated the different story arcs across U.S. adults and a variety of audience segments.	DHS_Part_42_pp_18616-19069.pdf	388	c4_long_post.txt	read on the image pages/DHS_Part_42_p-388.png at 300 dpi; report No. 5, the contractor's words
+Q07	quote_whole	This analysis enabled us to understand if each story arc is likely to resonate and whether different segments will consider the story believable.	DHS_Part_42_pp_18616-19069.pdf	388		read on the image pages/DHS_Part_42_p-388.png at 300 dpi
+Q08	quote_term	Mis, Dis, and Mal-information (MDM) Team	DHS_Part_44_pp_19524-19977.pdf	8	c4_long_post.txt; c4_short_post.txt	the signature of the CISA writer of May 20, 2022, read on the image
+Q09	quote_name	Train Reaction	DHS_Part_44_pp_19524-19977.pdf	7	card 1; card 2; c4_long_post.txt; c4_short_post.txt	the title as the table prints it
+Q10	quote_name	CISA Train Reaction Script v2	DHS_Part_44_pp_19524-19977.pdf	7		the subject line of the e-mail of May 23, 2022
+Q11	quote_term	Potential for Impact (PFI)	DHS_Part_42_pp_18616-19069.pdf	417	c4_long_post.txt; c4_short_post.txt	report No. 8 spells out PFI
+Q12	quote_whole	The model predicted Believability with lower than 3 percent margin of error across the three test countries.	DHS_Part_42_pp_18616-19069.pdf	419		report No. 8, page 2, read on the image pages/DHS_Part_42_p-419.png
+Q13	quote_whole	Continued working on our Believability methodology for countries other than the U.S., where survey data from the U.S. and Canada, and a cultural effect methodology, are used to predict Believability for any country in the world.	DHS_Part_42_pp_18616-19069.pdf	390		report No. 5, page 3, read on the image pages/DHS_Part_42_p-390.png
+Q14	quote_name	Believability classification survey (new topics setup)	DHS_Part_42_pp_18616-19069.pdf	363		the file text; read on the image pages/DHS_Part_42_p-363.png (invoice CTEC 002-B of Trusted Partners to Cyber Media Technologies Inc. d/b/a CTEC Inc., 11/24/21)
+Q15	quote_name	Sent: Mon 5/23/2022 7:48:47 PM (UTC)	DHS_Part_44_pp_19524-19977.pdf	7		the header of the e-mail, read on the image
+Q16	quote_name	Reporting Period: 5/1/22 - 5/31/22	DHS_Part_42_pp_18616-19069.pdf	417		the header of report No. 8 (the page prints an en dash)
+Q17	quote_name	Report No: 8	DHS_Part_42_pp_18616-19069.pdf	417		the header of report No. 8
+Q18	quote_name	Loco Motive (from CISA)	DHS_Part_44_pp_19524-19977.pdf	8		the fourth title on the list of the message of May 20, 2022
+Q19	quote_name	CO-PRODUCER ZACH SCHWITZKY	DHS_Part_40_pp_17708-18161.pdf	131		the credits page of the comic Train Reaction, read on the image (the page sets the role above the name)
+Q20	quote_name	TRAIN REACTION	DHS_Part_40_pp_17708-18161.pdf	126		the cover of the comic, under RESILIENCE SERIES, read on the image
+Q21	quote_name	Account Name - Trusted Partners LLC	DHS_Part_42_pp_18616-19069.pdf	363		the payee of the invoice; its contact line is an address at yourtrustedpartners.net (the file text; the page prints an en dash)
+Q22	quote_name	Completed By: Kannan Raj, PM	DHS_Part_42_pp_18616-19069.pdf	417		the header of report No. 8
+Q23	quote_name	Big Bad Robot was selected	DHS_Part_42_pp_18616-19069.pdf	388	c4_long_post.txt	report No. 5
+F01	fact	Zach Schwitzky wrote from an address at yourtrustedpartners.net to Sophie Hart at an address at erlystage.com, with three cisa.dhs.gov addresses (names blanked) in copy	DHS_Part_44_pp_19524-19977.pdf	7		the header, read on the image
+F02	fact	the third graphic novel: report No. 5 speaks of "story arcs for the third graphic novel in the Resilience series"; the e-mail's subject names the script "CISA Train Reaction Script v2"	DHS_Part_42_pp_18616-19069.pdf	388		read on the image
+F03	fact	CTEC is Cybermedia Technologies: the invoice bills "Cyber Media Technologies Inc. d/b/a CTEC Inc."	DHS_Part_42_pp_18616-19069.pdf	363		the file text
+F04	fact	the records were released by Senator Rand Paul on Dec. 18, 2026	index	saved		the Senator's reading-room page as saved by the owner (index/) and his post of Dec. 18, 2026
+Q24	quote_whole	Look forward to seeing how these rank per scores.	DHS_Part_44_pp_19524-19977.pdf	215	c4_long_post.txt	read on the image pages/DHS_Part_44_p-215.png at 300 dpi; Farid Haque (signature: ERLY STAGE STUDIOS, FARID HAQUE, Founder), Fri 5/20/2022 3:30:24 PM (UTC), in reply to the CISA message of May 20, 2022
+Q25	quote_name	ERLY STAGE STUDIOS FARID HAQUE Founder	DHS_Part_44_pp_19524-19977.pdf	215		the signature, read on the image
+Q26	quote_name	EXCECUTIVE PRODUCER FARID HAQUE	DHS_Part_40_pp_17708-18161.pdf	131		the credits page of the comic, read on the image (the page spells EXCECUTIVE)
+C.u_s_adults_big_bad_robot_virality	count	99	DHS_Part_44_pp_19524-19977.pdf	7	card 1; card 2	counts.tsv: scores.tsv: table U.S. Adults, row 1 (Big Bad Robot), column virality, as printed
+C.u_s_adults_big_bad_robot_believability	count	103	DHS_Part_44_pp_19524-19977.pdf	7	card 1	counts.tsv: scores.tsv: table U.S. Adults, row 1 (Big Bad Robot), column believability, as printed
+C.u_s_adults_big_bad_robot_pfi	count	2.11	DHS_Part_44_pp_19524-19977.pdf	7		counts.tsv: scores.tsv: table U.S. Adults, row 1 (Big Bad Robot), column pfi, as printed
+C.u_s_adults_loco_motive_virality	count	116	DHS_Part_44_pp_19524-19977.pdf	7		counts.tsv: scores.tsv: table U.S. Adults, row 2 (Loco Motive), column virality, as printed
+C.u_s_adults_loco_motive_believability	count	102	DHS_Part_44_pp_19524-19977.pdf	7	card 1	counts.tsv: scores.tsv: table U.S. Adults, row 2 (Loco Motive), column believability, as printed
+C.u_s_adults_loco_motive_pfi	count	17.97	DHS_Part_44_pp_19524-19977.pdf	7		counts.tsv: scores.tsv: table U.S. Adults, row 2 (Loco Motive), column pfi, as printed
+C.u_s_adults_rage_against_machines_virality	count	75	DHS_Part_44_pp_19524-19977.pdf	7		counts.tsv: scores.tsv: table U.S. Adults, row 3 (Rage Against Machines), column virality, as printed
+C.u_s_adults_rage_against_machines_believability	count	88	DHS_Part_44_pp_19524-19977.pdf	7	card 1	counts.tsv: scores.tsv: table U.S. Adults, row 3 (Rage Against Machines), column believability, as printed
+C.u_s_adults_rage_against_machines_pfi	count	-37.06	DHS_Part_44_pp_19524-19977.pdf	7		counts.tsv: scores.tsv: table U.S. Adults, row 3 (Rage Against Machines), column pfi, as printed
+C.u_s_adults_train_reaction_virality	count	84	DHS_Part_44_pp_19524-19977.pdf	7		counts.tsv: scores.tsv: table U.S. Adults, row 4 (Train Reaction), column virality, as printed
+C.u_s_adults_train_reaction_believability	count	108	DHS_Part_44_pp_19524-19977.pdf	7	card 1; c4_long_post.txt; c4_short_post.txt	counts.tsv: scores.tsv: table U.S. Adults, row 4 (Train Reaction), column believability, as printed
+C.u_s_adults_train_reaction_pfi	count	-8.57	DHS_Part_44_pp_19524-19977.pdf	7		counts.tsv: scores.tsv: table U.S. Adults, row 4 (Train Reaction), column pfi, as printed
+C.essential_workers_big_bad_robot_virality	count	99	DHS_Part_44_pp_19524-19977.pdf	7	card 1; card 2	counts.tsv: scores.tsv: table Essential Workers, row 1 (Big Bad Robot), column virality, as printed
+C.essential_workers_big_bad_robot_believability	count	96	DHS_Part_44_pp_19524-19977.pdf	7	card 1	counts.tsv: scores.tsv: table Essential Workers, row 1 (Big Bad Robot), column believability, as printed
+C.essential_workers_big_bad_robot_pfi	count	-5.23	DHS_Part_44_pp_19524-19977.pdf	7		counts.tsv: scores.tsv: table Essential Workers, row 1 (Big Bad Robot), column pfi, as printed
+C.essential_workers_loco_motive_virality	count	116	DHS_Part_44_pp_19524-19977.pdf	7		counts.tsv: scores.tsv: table Essential Workers, row 2 (Loco Motive), column virality, as printed
+C.essential_workers_loco_motive_believability	count	131	DHS_Part_44_pp_19524-19977.pdf	7	card 1	counts.tsv: scores.tsv: table Essential Workers, row 2 (Loco Motive), column believability, as printed
+C.essential_workers_loco_motive_pfi	count	46.31	DHS_Part_44_pp_19524-19977.pdf	7		counts.tsv: scores.tsv: table Essential Workers, row 2 (Loco Motive), column pfi, as printed
+C.essential_workers_rage_against_machines_virality	count	75	DHS_Part_44_pp_19524-19977.pdf	7		counts.tsv: scores.tsv: table Essential Workers, row 3 (Rage Against Machines), column virality, as printed
+C.essential_workers_rage_against_machines_believability	count	132	DHS_Part_44_pp_19524-19977.pdf	7	card 1	counts.tsv: scores.tsv: table Essential Workers, row 3 (Rage Against Machines), column believability, as printed
+C.essential_workers_rage_against_machines_pfi	count	7.22	DHS_Part_44_pp_19524-19977.pdf	7		counts.tsv: scores.tsv: table Essential Workers, row 3 (Rage Against Machines), column pfi, as printed
+C.essential_workers_train_reaction_virality	count	84	DHS_Part_44_pp_19524-19977.pdf	7		counts.tsv: scores.tsv: table Essential Workers, row 4 (Train Reaction), column virality, as printed
+C.essential_workers_train_reaction_believability	count	136	DHS_Part_44_pp_19524-19977.pdf	7	card 1; c4_long_post.txt; c4_short_post.txt	counts.tsv: scores.tsv: table Essential Workers, row 4 (Train Reaction), column believability, as printed
+C.essential_workers_train_reaction_pfi	count	19.94	DHS_Part_44_pp_19524-19977.pdf	7		counts.tsv: scores.tsv: table Essential Workers, row 4 (Train Reaction), column pfi, as printed
+C.titles	count	4	DHS_Part_44_pp_19524-19977.pdf	7	card 1; card 2	counts.tsv: distinct titles of scores.tsv: Big Bad Robot, Loco Motive, Rage Against Machines, Train Reaction
+C.tables	count	2	DHS_Part_44_pp_19524-19977.pdf	7	card 1; card 2; c4_long_post.txt; c4_short_post.txt	counts.tsv: tables of scores.tsv: U.S. Adults, Essential Workers
+C.u_s_adults_highest_believability_title	count	Train Reaction	DHS_Part_44_pp_19524-19977.pdf	7	card 1; card 2; c4_long_post.txt; c4_short_post.txt	counts.tsv: the row of table U.S. Adults with the largest Believability (our reading of the printed numbers; the page shades that cell)
+C.essential_workers_highest_believability_title	count	Train Reaction	DHS_Part_44_pp_19524-19977.pdf	7	card 1; card 2; c4_long_post.txt; c4_short_post.txt	counts.tsv: the row of table Essential Workers with the largest Believability (our reading of the printed numbers; the page shades that cell)

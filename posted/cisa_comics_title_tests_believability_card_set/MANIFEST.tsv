@@ -1,0 +1,36 @@
+path	bytes	sha256	role
+CHECKS.md	749	902e6ed648b012b1397c0705499c03181344b73de7a9dfa0d676e79f9b5fcee8	table or note
+LIMITS.md	3044	81aa912ed7ab9a305e31957c43e9ee6c312ba8026819ead86f7a5fdd8b00deb9	table or note
+REPRODUCE.md	917	43089b8469c6b7e3af01ff5c48fafc208d3c0fc7a0cc88828c2b14191546d50e	table or note
+build/EXPECTED.sha256	482	1630b0bf231700c0b1637e3b3bd83ffe00953ce2028d6fd7c2dbd11036f38e27	build script
+build/build_cards.py	746	f4cadfa846a9be8b8a4b1ce423fa19d1b0ddf8aec2ca0af92399cf058c433e32	build script
+build/card.py	18497	057c2e8631beebd3034cafa88f9d4fe61b8f63c7d3d51c712c2c3d0bfdca70e7	build script
+build/fonts/inter-license.txt	4377	5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57	font and licence
+build/fonts/inter.woff2	350544	98b7ea567461651c00ba2b7f69a4e5d81f1dc64256b26e87cd2d8900eded670e	font and licence
+build/fonts/newsreader-i.woff2	239112	46acd015921824264b88f720adfa5b9a9492405fd5f25d44b4bae9c5f7d9e997	font and licence
+build/fonts/newsreader-license.txt	4394	fdfad38143ec470553cae82a1e45320bdd1b9ec70415d37bd0171051d8a4ded8	font and licence
+build/fonts/newsreader.woff2	214760	6e99f8355a8f455c267fef573ffa999f7179ec95f37a7ec0e0d640a025aa0078	font and licence
+card_1_the_score.png	1016152	247462eae215218d36245255db2a67d2b7b59eb230758dc049da44701eb1ef81	picture
+card_2_the_page.png	3663572	ad8fffbe9536479ccf465d9d6b1ecee9a5bcbdfc9fd7244e8824940ef14f45d6	picture
+cards.tsv	91	2d3ce99b7fdb0132bf39aee3a8add71d2e2fd46f82e84d8144eb30c71585daa9	table or note
+check_card.py	5978	ebebea50a88a3a6804ef9a720ed4fccaa8d91d97ba6d86ef65d31f6bb738632b	table or note
+claims.tsv	11682	ab6047749a8164dadd2cc7b73ade7291c6f437cd7bf6fff21d1722d5f352fbb8	table or note
+counts.tsv	4619	9fd634831185c883905d5f60b1a59db3190712d22e48d835e271af4f53438e90	table or note
+data/input/card.tsv	2133	dd685067f3ea594179642e132c2588a4ead9d66ccaed5dcf054f4594de9138de	input table
+data/input/cut_rows.tsv	190	37cfb554d5a6bebec3520c7372dd8b8cc9ecf4863c42e5137b8053264af56f00	input table
+data/input/flow.tsv	1111	2b264358e809d5d9a6446010d77632a824c9d8e7bb79f24d842a155828eb11c6	input table
+data/input/marks.tsv	266	9a6709fc92fdce42bd7bffcdb7a9a11895b06cefc7c48cb3c4bc157c2aff7b99	input table
+data/input/scores.tsv	710	9085f9eac11e755006fbfc2a21d9547cfdf5e39d44bf07b60e4313adafebe5ac	input table
+data/pages.tsv	15645	564369d5fe5101160d10c6dad10aaa3a25da197b8f24ab8145262bfe0f1deaaa	table of pages
+elements.tsv	6998	34b94bca4e4854a01aea64b6db6f9682b313e239e80e167888ff35e24dda0872	table or note
+layout.tsv	3508	d1972375b336834c14cd74739894ba1b518b7510159cec601ff9e6b7778c2de6	table or note
+pages/DHS_Part_40_p-126.png	5632637	6b92e44a7f661c76272f19203e223d6fac0957a1438a1771a7c180b9a5a68062	page image (pdftoppm, 300 dpi; DHS_Part_40 at 72 dpi)
+pages/DHS_Part_40_p-131.png	3895485	93205b40d9564b9d606841e9c6a72c7b737118301ea37a742997dd0d274edc77	page image (pdftoppm, 300 dpi; DHS_Part_40 at 72 dpi)
+pages/DHS_Part_42_p-363.png	521128	fc6889cc961a917014e837f7e738d3f9eb9fffe5b740c3ae67ce246e010888fe	page image (pdftoppm, 300 dpi; DHS_Part_40 at 72 dpi)
+pages/DHS_Part_42_p-388.png	5516229	d7c43a2039ded7db428db44f6b8257410af201f3f4cb39bde1ddf3c856b15b86	page image (pdftoppm, 300 dpi; DHS_Part_40 at 72 dpi)
+pages/DHS_Part_42_p-390.png	2499776	1b9929a354ad52a5009672553ee33ed1cca77c21bfda40bd27a38eaf5b07f8bd	page image (pdftoppm, 300 dpi; DHS_Part_40 at 72 dpi)
+pages/DHS_Part_42_p-417.png	5933459	33a472b35552b37834d84d22101fe097bddfd42f03f7ef5e9d729a0b260f1da3	page image (pdftoppm, 300 dpi; DHS_Part_40 at 72 dpi)
+pages/DHS_Part_42_p-419.png	2768548	468b29ff0b1c050c778244e1d2e5c12c43377357073d8ad6b29cb4cb13959eea	page image (pdftoppm, 300 dpi; DHS_Part_40 at 72 dpi)
+pages/DHS_Part_44_p-007.png	1286631	7a45c65eba8d434477255d1588485231b1757754f9d67e846670f59d66038b90	page image (pdftoppm, 300 dpi; DHS_Part_40 at 72 dpi)
+pages/DHS_Part_44_p-008.png	583280	0fb438260c4b2352392a9bbb9ecf30b4dcee482e7b2ef430753c2b42e42aef8a	page image (pdftoppm, 300 dpi; DHS_Part_40 at 72 dpi)
+pages/DHS_Part_44_p-215.png	630056	c8763d14e446e6d43b5c3d74e51d71c43a44decc8a20c4c8e268bb3a1a78c055	page image (pdftoppm, 300 dpi; DHS_Part_40 at 72 dpi)

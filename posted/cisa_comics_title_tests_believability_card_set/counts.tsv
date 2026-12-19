@@ -1,0 +1,29 @@
+count	value	file	page	rests_on
+u_s_adults_big_bad_robot_virality	99	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table U.S. Adults, row 1 (Big Bad Robot), column virality, as printed
+u_s_adults_big_bad_robot_believability	103	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table U.S. Adults, row 1 (Big Bad Robot), column believability, as printed
+u_s_adults_big_bad_robot_pfi	2.11	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table U.S. Adults, row 1 (Big Bad Robot), column pfi, as printed
+u_s_adults_loco_motive_virality	116	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table U.S. Adults, row 2 (Loco Motive), column virality, as printed
+u_s_adults_loco_motive_believability	102	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table U.S. Adults, row 2 (Loco Motive), column believability, as printed
+u_s_adults_loco_motive_pfi	17.97	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table U.S. Adults, row 2 (Loco Motive), column pfi, as printed
+u_s_adults_rage_against_machines_virality	75	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table U.S. Adults, row 3 (Rage Against Machines), column virality, as printed
+u_s_adults_rage_against_machines_believability	88	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table U.S. Adults, row 3 (Rage Against Machines), column believability, as printed
+u_s_adults_rage_against_machines_pfi	-37.06	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table U.S. Adults, row 3 (Rage Against Machines), column pfi, as printed
+u_s_adults_train_reaction_virality	84	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table U.S. Adults, row 4 (Train Reaction), column virality, as printed
+u_s_adults_train_reaction_believability	108	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table U.S. Adults, row 4 (Train Reaction), column believability, as printed
+u_s_adults_train_reaction_pfi	-8.57	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table U.S. Adults, row 4 (Train Reaction), column pfi, as printed
+essential_workers_big_bad_robot_virality	99	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table Essential Workers, row 1 (Big Bad Robot), column virality, as printed
+essential_workers_big_bad_robot_believability	96	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table Essential Workers, row 1 (Big Bad Robot), column believability, as printed
+essential_workers_big_bad_robot_pfi	-5.23	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table Essential Workers, row 1 (Big Bad Robot), column pfi, as printed
+essential_workers_loco_motive_virality	116	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table Essential Workers, row 2 (Loco Motive), column virality, as printed
+essential_workers_loco_motive_believability	131	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table Essential Workers, row 2 (Loco Motive), column believability, as printed
+essential_workers_loco_motive_pfi	46.31	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table Essential Workers, row 2 (Loco Motive), column pfi, as printed
+essential_workers_rage_against_machines_virality	75	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table Essential Workers, row 3 (Rage Against Machines), column virality, as printed
+essential_workers_rage_against_machines_believability	132	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table Essential Workers, row 3 (Rage Against Machines), column believability, as printed
+essential_workers_rage_against_machines_pfi	7.22	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table Essential Workers, row 3 (Rage Against Machines), column pfi, as printed
+essential_workers_train_reaction_virality	84	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table Essential Workers, row 4 (Train Reaction), column virality, as printed
+essential_workers_train_reaction_believability	136	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table Essential Workers, row 4 (Train Reaction), column believability, as printed
+essential_workers_train_reaction_pfi	19.94	DHS_Part_44_pp_19524-19977.pdf	7	scores.tsv: table Essential Workers, row 4 (Train Reaction), column pfi, as printed
+titles	4	DHS_Part_44_pp_19524-19977.pdf	7	distinct titles of scores.tsv: Big Bad Robot, Loco Motive, Rage Against Machines, Train Reaction
+tables	2	DHS_Part_44_pp_19524-19977.pdf	7	tables of scores.tsv: U.S. Adults, Essential Workers
+u_s_adults_highest_believability_title	Train Reaction	DHS_Part_44_pp_19524-19977.pdf	7	the row of table U.S. Adults with the largest Believability (our reading of the printed numbers; the page shades that cell)
+essential_workers_highest_believability_title	Train Reaction	DHS_Part_44_pp_19524-19977.pdf	7	the row of table Essential Workers with the largest Believability (our reading of the printed numbers; the page shades that cell)
