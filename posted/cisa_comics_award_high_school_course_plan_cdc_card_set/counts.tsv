@@ -1,0 +1,13 @@
+count	value	file	page	rests_on
+award_signing	$3,628,965.79	DHS_Part_42_pp_18616-19069.pdf	251	steps.tsv step 1: 26. TOTAL AWARD AMOUNT (For Govt. Use Only) $3,628,965.79
+award_signing_date	Sept. 22, 2021	DHS_Part_42_pp_18616-19069.pdf	251	steps.tsv step 1 date
+award_feb	$4,834,545.79	DHS_Part_42_pp_18616-19069.pdf	333	steps.tsv step 2: The total obligated amount is increased from $3,628,965.79 by $1,205,580.00 to $4,834,545.79.
+award_feb_date	Feb. 16, 2022	DHS_Part_42_pp_18616-19069.pdf	333	steps.tsv step 2 date
+award_aug	$9,149,216.67	DHS_Part_42_pp_18616-19069.pdf	341	steps.tsv step 3: The total obligated amount is increased from $4,834,545.79 by $4,314,670.88 to $9,149,216.67.
+award_aug_date	Aug. 5, 2022	DHS_Part_42_pp_18616-19069.pdf	341	steps.tsv step 3 date
+award_total	$15,732,398.66	DHS_Part_42_pp_18616-19069.pdf	261	steps.tsv step 4: The total amount of award: $15,732,398.66.
+award_total_date	Sept. 22, 2021	DHS_Part_42_pp_18616-19069.pdf	261	steps.tsv step 4 date
+reports	8	reports.tsv		rows of reports.tsv: reports No. 6, 7, 8, 9, 10, 11, 12, 13
+reports_naming	7	reports.tsv		rows of reports.tsv with names_the_comics = yes
+first_report_month	March	reports.tsv		month of the first row
+last_report_month	October 2022	reports.tsv		month of the last row

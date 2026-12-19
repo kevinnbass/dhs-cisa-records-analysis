@@ -1,0 +1,77 @@
+card	kind	x0	y0	x1	y1	color	detail
+1	rule	135	220	2865	223	#e1dcd0	
+1	rule	135	1155	2865	1158	#e1dcd0	
+1	track	135	1437	2865	1481	#e1dcd0	award_signing
+1	bar	135	1437	764	1481	#141413	award_signing 3628965.79
+1	track	135	1659	2865	1703	#e1dcd0	award_feb
+1	bar	135	1659	973	1703	#141413	award_feb 4834545.79
+1	track	135	1881	2865	1925	#e1dcd0	award_aug
+1	bar	135	1881	1722	1925	#141413	award_aug 9149216.67
+1	rule	135	1997	2865	2000	#e1dcd0	
+1	outline	135	2339	2865	2345	#77736a	award_total 15732398.66: printed total, not obligated
+1	outline	135	2377	2865	2383	#77736a	award_total 15732398.66: printed total, not obligated
+1	outline	135	2339	141	2383	#77736a	award_total 15732398.66: printed total, not obligated
+1	outline	2859	2339	2865	2383	#77736a	award_total 15732398.66: printed total, not obligated
+1	rule	135	2459	2865	2462	#e1dcd0	
+1	mat	135	2609	2865	2943	#eeebe2	cut A
+1	cut	163	2637	2837	2915		cut A: pages/DHS_Part_42_p-261.png 343,1790,1380,1898; scale 2.579
+1	underline	163	2771	2548	2776	#c96442	cut A
+1	highlight	163	2660	2548	2771	#f4d0bc	cut A, multiplied
+1	rule	135	3117	2865	3120	#e1dcd0	
+2	rule	135	220	2865	223	#e1dcd0	
+2	rule	135	950	2865	953	#e1dcd0	
+2	mark	135	1230	441	1430	#c96442	report 6 2022-03
+2	mark	481	1230	787	1430	#c96442	report 7 2022-04
+2	mark	827	1230	1133	1430	#c96442	report 8 2022-05
+2	mark	1173	1230	1480	1430	#c96442	report 9 2022-06
+2	mark	1520	1230	1826	1430	#c96442	report 10 2022-07
+2	mark	1866	1230	2172	1430	#c96442	report 11 2022-08
+2	mark	2212	1230	2518	1430	#c96442	report 12 2022-09
+2	mark	2558	1230	2865	1430	#141413	report 13 2022-10
+2	key	135	1584	185	1634	#c96442	legend_yes
+2	key	135	1695	185	1745	#141413	legend_no
+2	rule	135	1927	2865	1930	#e1dcd0	
+2	mat	135	2077	2865	2757	#eeebe2	cut D
+2	cut	163	2105	2837	2729		cut D: pages/DHS_Part_42_p-396.png 625,1845,2126,2195; scale 1.781
+2	underline	597	2427	2772	2432	#c96442	cut D
+2	highlight	597	2325	2772	2427	#f4d0bc	cut D, multiplied
+2	underline	163	2530	2837	2535	#c96442	cut D
+2	highlight	163	2425	2837	2530	#f4d0bc	cut D, multiplied
+2	underline	163	2634	2756	2639	#c96442	cut D
+2	highlight	163	2528	2756	2634	#f4d0bc	cut D, multiplied
+2	underline	163	2716	1491	2721	#c96442	cut D
+2	highlight	163	2630	1491	2716	#f4d0bc	cut D, multiplied
+2	rule	135	3023	2865	3026	#e1dcd0	
+3	rule	135	220	2865	223	#e1dcd0	
+3	mat	135	810	2865	1654	#eeebe2	cut B
+3	sheet	145	820	2855	1644	#ffffff	cut B
+3	cut	145	820	2855	1644		cut B: pieces.tsv, lines re-broken; scale 2.000
+3	piece	181	850	1421	1014		cut B line 1 piece 1: pages/DHS_Part_44_p-052.png
+3	piece	181	1024	2817	1188		cut B line 2 piece 1: pages/DHS_Part_44_p-052.png
+3	piece	217	1242	465	1342		cut B line 3 piece 1: pages/DHS_Part_44_p-052.png
+3	piece	217	1396	2121	1500		cut B line 4 piece 1: pages/DHS_Part_44_p-052.png
+3	highlight	217	1396	2121	1500	#f4d0bc	cut B, multiplied
+3	underline	217	1500	2121	1505	#c96442	cut B
+3	piece	217	1510	2137	1614		cut B line 5 piece 1: pages/DHS_Part_44_p-052.png
+3	highlight	217	1510	2137	1614	#f4d0bc	cut B, multiplied
+3	underline	217	1614	2137	1619	#c96442	cut B
+3	mat	135	2002	2865	2732	#eeebe2	cut C
+3	sheet	145	2012	2855	2722	#f0ede2	cut C
+3	cut	145	2012	2855	2722		cut C: pieces.tsv, lines re-broken; scale 2.000
+3	piece	181	2042	2833	2142		cut C line 1 piece 1: pages/DHS_Part_43_p-074.png
+3	piece	181	2152	637	2252		cut C line 2 piece 1: pages/DHS_Part_43_p-074.png
+3	piece	637	2152	2215	2252		cut C line 2 piece 2: pages/DHS_Part_43_p-074.png
+3	piece	181	2262	1579	2362		cut C line 3 piece 1: pages/DHS_Part_43_p-074.png
+3	highlight	181	2262	1579	2362	#f4d0bc	cut C, multiplied
+3	underline	181	2362	1579	2367	#c96442	cut C
+3	piece	1579	2262	2845	2362		cut C line 3 piece 2: pages/DHS_Part_43_p-074.png
+3	highlight	1579	2262	2845	2362	#f4d0bc	cut C, multiplied
+3	underline	1579	2362	2845	2367	#c96442	cut C
+3	piece	181	2372	1307	2472		cut C line 4 piece 1: pages/DHS_Part_43_p-074.png
+3	highlight	181	2372	1307	2472	#f4d0bc	cut C, multiplied
+3	underline	181	2472	1307	2477	#c96442	cut C
+3	piece	1307	2372	1921	2472		cut C line 4 piece 2: pages/DHS_Part_43_p-074.png
+3	piece	1921	2372	2659	2472		cut C line 4 piece 3: pages/DHS_Part_43_p-074.png
+3	piece	181	2482	2359	2582		cut C line 5 piece 1: pages/DHS_Part_43_p-074.png
+3	piece	181	2592	1069	2692		cut C line 6 piece 1: pages/DHS_Part_43_p-074.png
+3	rule	135	3090	2865	3093	#e1dcd0	

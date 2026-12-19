@@ -1,0 +1,83 @@
+element	card	picture	text	claims	source	font	size	x0	y0	x1	y1
+c1.e1	1	card_1_the_award.png	HOMELAND SECURITY RECORDS  ·  THE AWARD		card.tsv:kicker	b	70	135	127	1708	179
+c1.e2	1	card_1_the_award.png	1 / 3		label:n_of	b	70	2739.25	125	2865.25	186
+c1.e3	1	card_1_the_award.png	CISA's task order to Cybermedia Technologies	C.award_signing C.award_signing_date C.award_total	card.tsv:headline	h	112	135	292	2392	404
+c1.e4	1	card_1_the_award.png	obligated $3,628,965.79 at signing, Sept. 22, 2021.	C.award_signing C.award_signing_date C.award_total	card.tsv:headline	h	112	135	404	2697	524
+c1.e5	1	card_1_the_award.png	The order prints a total of $15,732,398.66 with all	C.award_signing C.award_signing_date C.award_total	card.tsv:headline	h	112	135	524	2659	642
+c1.e6	1	card_1_the_award.png	option periods.	C.award_signing C.award_signing_date C.award_total	card.tsv:headline	h	112	135	652	878	762
+c1.e7	1	card_1_the_award.png	The task order under which the third graphic novel was written. Its lines of work: "MDM		card.tsv:sub	r	72	135	822	2828	889
+c1.e8	1	card_1_the_award.png	/Identify and Analyze", "Content Development/Strategic Risk Engagement",		card.tsv:sub	r	72	135	916	2470	986
+c1.e9	1	card_1_the_award.png	"Production", "Knowledge Management (Optional)", other direct costs, travel and a fee.		card.tsv:sub	r	72	135	1009	2821	1083
+c1.e10	1	card_1_the_award.png	MONEY OBLIGATED, AS THE ORDER AND ITS CHANGES PRINT IT		card.tsv:panel	b	70	135	1222	2237	1283
+c1.e11	1	card_1_the_award.png	$3,628,965.79	C.award_signing	count:award_signing	x	80	135	1336	671	1415
+c1.e12	1	card_1_the_award.png	Sept. 22, 2021	C.award_signing_date	count:award_signing_date	b	70	711	1348	1157	1413
+c1.e13	1	card_1_the_award.png	obligated at signing (box 26)		steps.tsv:bar_label:1	r	70	1197	1345	2057	1413
+c1.e14	1	card_1_the_award.png	$4,834,545.79	C.award_feb	count:award_feb	x	80	135	1558	680	1637
+c1.e15	1	card_1_the_award.png	Feb. 16, 2022	C.award_feb_date	count:award_feb_date	b	70	720	1570	1136	1631
+c1.e16	1	card_1_the_award.png	obligated in total, after change P00002		steps.tsv:bar_label:2	r	70	1176	1569	2362	1635
+c1.e17	1	card_1_the_award.png	$9,149,216.67	C.award_aug	count:award_aug	x	80	135	1780	633	1859
+c1.e18	1	card_1_the_award.png	Aug. 5, 2022	C.award_aug_date	count:award_aug_date	b	70	673	1792	1072	1857
+c1.e19	1	card_1_the_award.png	obligated in total, after Option Period 1		steps.tsv:bar_label:3	r	70	1112	1791	2259	1857
+c1.e20	1	card_1_the_award.png	THE TOTAL THE ORDER PRINTS, WITH ALL OPTION PERIODS		label:total_title	b	70	135	2064	2101	2125
+c1.e21	1	card_1_the_award.png	$15,732,398.66	C.award_total	count:award_total	x	80	135	2162	703	2241
+c1.e22	1	card_1_the_award.png	"The total amount of award"	Q18	label:total_words	r	70	743	2174	1599	2226
+c1.e23	1	card_1_the_award.png	with all option periods, to Sept. 23, 2026; the order's last page	F02	steps.tsv:bar_label:4	r	70	135	2259	2007	2325
+c1.e24	1	card_1_the_award.png	THE TOTAL LINE ON ITS PAGE		card.tsv:cut_title	b	70	135	2526	1099	2578
+c1.e25	1	card_1_the_award.png	The order's last page, DHS Part 42, file page 261 (printed Page 000400).		card.tsv:cut_label_1	r	70	135	2975	2338	3047
+c1.e26	1	card_1_the_award.png	Every bar on one scale. Filled: money obligated, with its date and its page. Outline: the		card.tsv:foot_principle	b	70	135	3170	2823	3235
+c1.e27	1	card_1_the_award.png	total the order prints with all option periods, not money obligated or paid. Cut from the		card.tsv:foot_principle	b	70	135	3262	2833	3327
+c1.e28	1	card_1_the_award.png	page image; no word changed; marked: the total line.		card.tsv:foot_principle	b	70	135	3354	1796	3419
+c1.e29	1	card_1_the_award.png	Department of Homeland Security records released by Senator Rand Paul, Dec. 18, 2026:		card.tsv:foot_source	r	70	135	3451	2831	3517
+c1.e30	1	card_1_the_award.png	DHS_Part_42_pp_18616-19069.pdf, file pages 251 to 261, 332, 333, 341 and 396.		card.tsv:foot_source	r	70	135	3543	2566	3609
+c2.e1	2	card_2_the_schools.png	HOMELAND SECURITY RECORDS  ·  THE HIGH SCHOOL COURSE PLAN		card.tsv:kicker	b	70	135	127	2430	179
+c2.e2	2	card_2_the_schools.png	2 / 3		label:n_of	b	70	2724.859375	125	2864.859375	186
+c2.e3	2	card_2_the_schools.png	From March to October 2022, at least 8 monthly	C.first_report_month C.last_report_month C.reports C.reports_naming	card.tsv:headline	h	112	135	292	2536	402
+c2.e4	2	card_2_the_schools.png	reports in a row from CISA's contractor carry a high	C.first_report_month C.last_report_month C.reports C.reports_naming	card.tsv:headline	h	112	135	412	2666	524
+c2.e5	2	card_2_the_schools.png	school course: a plan in 7 of them, No. 6 to 12; in No.	C.first_report_month C.last_report_month C.reports C.reports_naming	card.tsv:headline	h	112	135	532	2705	642
+c2.e6	2	card_2_the_schools.png	13, "a discussion with high school teachers and	C.first_report_month C.last_report_month C.reports C.reports_naming	card.tsv:headline	h	112	135	652	2409	764
+c2.e7	2	card_2_the_schools.png	administrators".	C.first_report_month C.last_report_month C.reports C.reports_naming	card.tsv:headline	h	112	135	772	919	855
+c2.e8	2	card_2_the_schools.png	MONTHLY REPORTS OF CYBERMEDIA TECHNOLOGIES (CTEC), 2022		card.tsv:panel	b	70	135	1010	2369	1078
+c2.e9	2	card_2_the_schools.png	March		reports.tsv:month_on_card:6	x	80	135.0	1140	372.0	1199
+c2.e10	2	card_2_the_schools.png	No. 6		reports.tsv:report_no:6	r	70	135.0	1466	297.0	1519
+c2.e11	2	card_2_the_schools.png	April		reports.tsv:month_on_card:7	x	80	481.25	1139	655.25	1214
+c2.e12	2	card_2_the_schools.png	No. 7		reports.tsv:report_no:7	r	70	481.25	1467	638.25	1519
+c2.e13	2	card_2_the_schools.png	May		reports.tsv:month_on_card:8	x	80	827.5	1140	985.5	1214
+c2.e14	2	card_2_the_schools.png	No. 8		reports.tsv:report_no:8	r	70	827.5	1466	989.5	1519
+c2.e15	2	card_2_the_schools.png	June		reports.tsv:month_on_card:9	x	80	1173.75	1140	1357.75	1199
+c2.e16	2	card_2_the_schools.png	No. 9		reports.tsv:report_no:9	r	70	1173.75	1466	1335.75	1519
+c2.e17	2	card_2_the_schools.png	July		reports.tsv:month_on_card:10	x	80	1520.0	1140	1676.0	1214
+c2.e18	2	card_2_the_schools.png	No. 10		reports.tsv:report_no:10	r	70	1520.0	1466	1709.0	1519
+c2.e19	2	card_2_the_schools.png	Aug.		reports.tsv:month_on_card:11	x	80	1866.25	1140	2037.25	1215
+c2.e20	2	card_2_the_schools.png	No. 11		reports.tsv:report_no:11	r	70	1866.25	1467	2038.25	1519
+c2.e21	2	card_2_the_schools.png	Sept.		reports.tsv:month_on_card:12	x	80	2212.5	1139	2406.5	1214
+c2.e22	2	card_2_the_schools.png	No. 12		reports.tsv:report_no:12	r	70	2212.5	1466	2398.5	1519
+c2.e23	2	card_2_the_schools.png	Oct.		reports.tsv:month_on_card:13	x	80	2558.75	1139	2711.75	1200
+c2.e24	2	card_2_the_schools.png	No. 13		reports.tsv:report_no:13	r	70	2558.75	1466	2746.75	1519
+c2.e25	2	card_2_the_schools.png	the plan names the Resilience graphic novel series (reports No. 6 to 12)		card.tsv:legend_yes	r	72	215	1581	2413	1655
+c2.e26	2	card_2_the_schools.png	October: "On 10/1, CTEC convened a discussion with high school teachers and		card.tsv:legend_no	r	72	215	1696	2665	1766
+c2.e27	2	card_2_the_schools.png	administrators in Rhode Island."		card.tsv:legend_no	r	72	215	1794	1192	1847
+c2.e28	2	card_2_the_schools.png	MARCH 2022, THE FIRST OF THEM		card.tsv:cut_title	b	70	135	1994	1269	2055
+c2.e29	2	card_2_the_schools.png	The contractor's report for March 2022 (report No. 6). DHS Part 42, file page 396 (printed		card.tsv:cut_label_1	r	70	135	2789	2839	2861
+c2.e30	2	card_2_the_schools.png	Page 000535).		card.tsv:cut_label_1	r	70	135	2881	595	2953
+c2.e31	2	card_2_the_schools.png	Each square is one monthly report, numbered as printed. Cut from the page image; no		card.tsv:foot_principle	b	70	135	3076	2831	3141
+c2.e32	2	card_2_the_schools.png	word changed; marked: the sentence on the course.		card.tsv:foot_principle	b	70	135	3168	1769	3233
+c2.e33	2	card_2_the_schools.png	Department of Homeland Security records released by Senator Rand Paul, Dec. 18, 2026:		card.tsv:foot_source	r	70	135	3265	2831	3331
+c2.e34	2	card_2_the_schools.png	DHS_Part_42_pp_18616-19069.pdf, file pages 396 to 452;		card.tsv:foot_source	r	70	135	3357	1879	3423
+c2.e35	2	card_2_the_schools.png	DHS_Part_43_pp_19070-19523.pdf, file page 20.		card.tsv:foot_source	r	70	135	3449	1597	3515
+c3.e1	3	card_3_cdc.png	HOMELAND SECURITY RECORDS  ·  CISA'S COMICS AND CDC		card.tsv:kicker	b	70	135	127	2150	179
+c3.e2	3	card_3_cdc.png	3 / 3		label:n_of	b	70	2722.984375	125	2864.984375	186
+c3.e3	3	card_3_cdc.png	March 6, 2023, a CISA writer whose name is blanked:		card.tsv:headline	h	112	135	292	2770	394
+c3.e4	3	card_3_cdc.png	"CDC requested and received approval to create a		card.tsv:headline	h	112	135	412	2551	522
+c3.e5	3	card_3_cdc.png	graphic novel focused on the COVID vaccine." Below,		card.tsv:headline	h	112	135	532	2720	644
+c3.e6	3	card_3_cdc.png	the contractor's report for that month.		card.tsv:headline	h	112	135	652	2016	762
+c3.e7	3	card_3_cdc.png	Thread "Re: CDC Graphic Novel Chat": the message of March 6, 2023, 18:06, from a CISA		card.tsv:cut_label_1	r	70	135	1692	2858	1758
+c3.e8	3	card_3_cdc.png	address, the name blanked in the release; its next sentence left out. DHS Part 44, file page		card.tsv:cut_label_1	r	70	135	1784	2856	1850
+c3.e9	3	card_3_cdc.png	52 (printed Page 0001099).		card.tsv:cut_label_1	r	70	135	1874	971	1942
+c3.e10	3	card_3_cdc.png	The contractor's report for March 2023 (No. 18). Its next sentence: "CDC and CTEC will		card.tsv:cut_label_2	r	70	135	2764	2777	2836
+c3.e11	3	card_3_cdc.png	follow up once CDC makes the necessary contract amendments to fund its graphic novel		card.tsv:cut_label_2	r	70	135	2862	2832	2928
+c3.e12	3	card_3_cdc.png	initiative." DHS Part 43, file page 74 (printed Page 000667).		card.tsv:cut_label_2	r	70	135	2948	1929	3020
+c3.e13	3	card_3_cdc.png	Cut from the page images; no word changed; lines re-broken to fit; marked: the two		card.tsv:foot_principle	b	70	135	3143	2752	3208
+c3.e14	3	card_3_cdc.png	sentences on CDC.		card.tsv:foot_principle	b	70	135	3235	742	3287
+c3.e15	3	card_3_cdc.png	Department of Homeland Security records released by Senator Rand Paul, Dec. 18, 2026:		card.tsv:foot_source	r	70	135	3332	2831	3398
+c3.e16	3	card_3_cdc.png	DHS_Part_44_pp_19524-19977.pdf, file page 52; DHS_Part_43_pp_19070-19523.pdf, file		card.tsv:foot_source	r	70	135	3424	2780	3490
+c3.e17	3	card_3_cdc.png	page 74.		card.tsv:foot_source	r	70	135	3517	394	3582
