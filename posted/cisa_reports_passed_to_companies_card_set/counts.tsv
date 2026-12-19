@@ -1,0 +1,56 @@
+count	value	status
+emails	127	RULED
+span	June 12, 2020 to Feb. 1, 2021	RULED
+first_day	June 12, 2020	RULED
+last_day	Feb. 1, 2021	RULED
+company:Twitter	80	RULED
+company_span:Twitter	June 2020–Feb. 2021	RULED
+company:Facebook	27	RULED
+company_span:Facebook	Sept. 2020–Feb. 2021	RULED
+company:Google	10	RULED
+company_span:Google	Oct.–Dec. 2020	RULED
+company:Twilio	5	RULED
+company_span:Twilio	Nov. 2020	RULED
+company:Microsoft	3	RULED
+company_span:Microsoft	Oct. 2020	RULED
+company:more than one company	2	RULED
+company_span:more than one company	Oct. 2020	RULED
+reported_by:state or local election official	101	RULED
+reported_by_span:state or local election official	Aug.–Dec. 2020	RULED
+reported_by:voting-system or election company	7	RULED
+reported_by_span:voting-system or election company	Nov. 2020–Feb. 2021	RULED
+reported_by:other federal	2	RULED
+reported_by_span:other federal	Oct.–Nov. 2020	RULED
+reported_by:political party or campaign	1	RULED
+reported_by_span:political party or campaign	Nov. 2020	RULED
+reported_by:other	15	RULED
+reported_by_span:other	June–Dec. 2020	RULED
+reported_by:not shown	1	RULED
+reported_by_span:not shown	Nov. 2020	RULED
+answer:labeled or reduced	15	RULED
+answer_span:labeled or reduced	Oct.–Dec. 2020	RULED
+answer:action taken, kind not stated	9	RULED
+answer_span:action taken, kind not stated	Sept.–Oct. 2020	RULED
+answer:removed or suspended	6	RULED
+answer_span:removed or suspended	Aug.–Nov. 2020	RULED
+answer:actioned, then reinstated	1	RULED
+answer_span:actioned, then reinstated	Nov. 2020	RULED
+answer:received, reviewing or escalated	51	RULED
+answer_span:received, reviewing or escalated	June 2020–Feb. 2021	RULED
+answer:no reply on these pages	37	RULED
+answer_span:no reply on these pages	Sept.–Dec. 2020	RULED
+answer:no violation or no action	6	RULED
+answer_span:no violation or no action	Sept.–Nov. 2020	RULED
+answer:other	2	RULED
+answer_span:other	Oct.–Nov. 2020	RULED
+acted:together	31	RULED
+acted_span:together	Aug.–Dec. 2020	RULED
+month:2020-06	1	RULED
+month:2020-08	1	RULED
+month:2020-09	5	RULED
+month:2020-10	64	RULED
+month:2020-11	51	RULED
+month:2020-12	3	RULED
+month:2021-02	2	RULED
+first_month	June 2020	RULED
+last_month	Feb. 2021	RULED

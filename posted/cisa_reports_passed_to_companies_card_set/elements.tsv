@@ -1,0 +1,102 @@
+element	card	picture	text	claims	source	font	size	x0	y0	x1	y1
+c1.e1	1	card_1_the_count.png	HOMELAND SECURITY RECORDS  ·  WHAT CISA PASSED ON		card.tsv:kicker	b	70	135	127	2090	179
+c1.e2	1	card_1_the_count.png	1 / 3		label:n_of	b	70	2739.25	125	2865.25	186
+c1.e3	1	card_1_the_count.png	From June 2020 to Feb. 2021, CISA passed reports on	C.emails	card.tsv:headline	h	112	135	292	2793	402
+c1.e4	1	card_1_the_count.png	to companies in at least 127 e-mails. 64 were sent in	C.emails	card.tsv:headline	h	112	135	412	2673	522
+c1.e5	1	card_1_the_count.png	October 2020 and 51 in November.	C.emails	card.tsv:headline	h	112	135	532	1881	616
+c1.e6	1	card_1_the_count.png	E-mails on the pages whose text can be searched, each with CISA's notice to the		card.tsv:sub	r	72	135	687	2658	755
+c1.e7	1	card_1_the_count.png	companies; copies counted once.		card.tsv:sub	r	72	135	781	1181	848
+c1.e8	1	card_1_the_count.png	127	C.emails	count:emails	N	300	195	869	794	1105
+c1.e9	1	card_1_the_count.png	e-mails at least, each with CISA's notice, in which CISA		card.tsv:number_label	b	74	854	1003	2683	1069
+c1.e10	1	card_1_the_count.png	passes a report on to a company		card.tsv:number_label	b	74	854	1101	1941	1165
+c1.e11	1	card_1_the_count.png	OF THE AT LEAST 127: WHICH COMPANY		card.tsv:panel_company	b	70	135	1313	1465	1365
+c1.e12	1	card_1_the_count.png	Twitter		emails.tsv:company:Twitter	x	74	135	1414	375	1469
+c1.e13	1	card_1_the_count.png	June 2020–Feb. 2021		count:company_span:Twitter	r	70	776.65625	1416	1439.65625	1469
+c1.e14	1	card_1_the_count.png	80	C.company:Twitter	count:company:Twitter	x	74	1264	1492	1358	1548
+c1.e15	1	card_1_the_count.png	Facebook		emails.tsv:company:Facebook	x	74	135	1594	472	1649
+c1.e16	1	card_1_the_count.png	Sept. 2020–Feb. 2021		count:company_span:Facebook	r	70	770.921875	1596	1439.921875	1662
+c1.e17	1	card_1_the_count.png	27	C.company:Facebook	count:company:Facebook	x	74	1264	1672	1349	1726
+c1.e18	1	card_1_the_count.png	Google		emails.tsv:company:Google	x	74	135	1774	379	1844
+c1.e19	1	card_1_the_count.png	Oct.–Dec. 2020		count:company_span:Google	r	70	959.125	1776	1440.125	1829
+c1.e20	1	card_1_the_count.png	10	C.company:Google	count:company:Google	x	74	1264	1852	1341	1907
+c1.e21	1	card_1_the_count.png	Twilio		emails.tsv:company:Twilio	x	74	135	1954	334	2009
+c1.e22	1	card_1_the_count.png	Nov. 2020		count:company_span:Twilio	r	70	1124.5625	1956	1439.5625	2009
+c1.e23	1	card_1_the_count.png	5	C.company:Twilio	count:company:Twilio	x	74	1264	2032	1308	2086
+c1.e24	1	card_1_the_count.png	Microsoft		emails.tsv:company:Microsoft	x	74	135	2134	464	2189
+c1.e25	1	card_1_the_count.png	Oct. 2020		count:company_span:Microsoft	r	70	1131.90625	2136	1439.90625	2189
+c1.e26	1	card_1_the_count.png	3	C.company:Microsoft	count:company:Microsoft	x	74	1264	2212	1310	2268
+c1.e27	1	card_1_the_count.png	more than one company		emails.tsv:company:more than one company	x	74	135	2314	960	2383
+c1.e28	1	card_1_the_count.png	Oct. 2020		count:company_span:more than one company	r	70	1131.90625	2316	1439.90625	2369
+c1.e29	1	card_1_the_count.png	2	C.company:more than one company	count:company:more than one company	x	74	1264	2392	1308	2446
+c1.e30	1	card_1_the_count.png	WHO MADE THE REPORT		card.tsv:panel_reported	b	70	1560	1313	2386	1365
+c1.e31	1	card_1_the_count.png	state or local election official		emails.tsv:reported_by:state or local election official	x	74	1560	1414	2537	1469
+c1.e32	1	card_1_the_count.png	Aug.–Dec. 2020		count:reported_by_span:state or local election official	r	70	1560	1496	2054	1562
+c1.e33	1	card_1_the_count.png	101	C.reported_by:state or local election official	count:reported_by:state or local election official	x	74	2689	1576	2795	1631
+c1.e34	1	card_1_the_count.png	voting-system or election company		emails.tsv:reported_by:voting-system or election company	x	74	1560	1678	2769	1748
+c1.e35	1	card_1_the_count.png	Nov. 2020–Feb. 2021		count:reported_by_span:voting-system or election company	r	70	1560	1760	2205	1813
+c1.e36	1	card_1_the_count.png	7	C.reported_by:voting-system or election company	count:reported_by:voting-system or election company	x	74	2689	1840	2730	1894
+c1.e37	1	card_1_the_count.png	other federal		emails.tsv:reported_by:other federal	x	74	1560	1942	1999	1997
+c1.e38	1	card_1_the_count.png	Oct.–Nov. 2020		count:reported_by_span:other federal	r	70	2388.375	1944	2865.375	1997
+c1.e39	1	card_1_the_count.png	2	C.reported_by:other federal	count:reported_by:other federal	x	74	2689	2020	2733	2074
+c1.e40	1	card_1_the_count.png	political party or campaign		emails.tsv:reported_by:political party or campaign	x	74	1560	2122	2473	2192
+c1.e41	1	card_1_the_count.png	Nov. 2020		count:reported_by_span:political party or campaign	r	70	2549.5625	2124	2864.5625	2177
+c1.e42	1	card_1_the_count.png	1	C.reported_by:political party or campaign	count:reported_by:political party or campaign	x	74	2689	2200	2718	2254
+c1.e43	1	card_1_the_count.png	other		emails.tsv:reported_by:other	x	74	1560	2302	1743	2357
+c1.e44	1	card_1_the_count.png	June–Dec. 2020		count:reported_by_span:other	r	70	2358.796875	2304	2864.796875	2357
+c1.e45	1	card_1_the_count.png	15	C.reported_by:other	count:reported_by:other	x	74	2689	2380	2762	2434
+c1.e46	1	card_1_the_count.png	not shown		emails.tsv:reported_by:not shown	x	74	1560	2482	1917	2537
+c1.e47	1	card_1_the_count.png	Nov. 2020		count:reported_by_span:not shown	r	70	2549.5625	2484	2864.5625	2537
+c1.e48	1	card_1_the_count.png	1	C.reported_by:not shown	count:reported_by:not shown	x	74	2689	2560	2718	2614
+c1.e49	1	card_1_the_count.png	Every bar is drawn on the scale of the whole count, with its number and the months of		card.tsv:foot_principle	b	70	135	2727	2832	2792
+c1.e50	1	card_1_the_count.png	its first and last e-mail.		card.tsv:foot_principle	b	70	135	2819	851	2871
+c1.e51	1	card_1_the_count.png	Department of Homeland Security records released by Senator Rand Paul, Dec. 18, 2026		card.tsv:foot_source	r	70	135	2916	2816	2982
+c1.e52	1	card_1_the_count.png	(47 files, 19,955 pages). Every e-mail with its file and page: data/input/emails.tsv.		card.tsv:foot_source	r	70	135	3002	2558	3074
+c2.e1	2	card_2_what_the_companies_answered.png	HOMELAND SECURITY RECORDS  ·  WHAT THE COMPANIES ANSWERED		card.tsv:kicker	b	70	135	127	2492	179
+c2.e2	2	card_2_what_the_companies_answered.png	2 / 3		label:n_of	b	70	2724.859375	125	2864.859375	186
+c2.e3	2	card_2_what_the_companies_answered.png	In at least 31 e-mails, the company's answer says it	C.acted:together	card.tsv:headline	h	112	135	292	2586	402
+c2.e4	2	card_2_what_the_companies_answered.png	acted on the report. 37 have no reply on these pages.	C.acted:together	card.tsv:headline	h	112	135	412	2687	524
+c2.e5	2	card_2_what_the_companies_answered.png	51 answers say only that the report was received, is under review or was escalated.		card.tsv:sub	r	72	135	568	2706	635
+c2.e6	2	card_2_what_the_companies_answered.png	E-mails on the pages whose text can be searched.		card.tsv:sub	r	72	135	661	1707	728
+c2.e7	2	card_2_what_the_companies_answered.png	WHAT THE COMPANY ANSWERED, OF THE AT LEAST 127		card.tsv:panel_answer	b	70	135	853	1988	914
+c2.e8	2	card_2_what_the_companies_answered.png	the company acted		card.tsv:sum_label	x	74	135	954	791	1023
+c2.e9	2	card_2_what_the_companies_answered.png	Aug.–Dec. 2020		count:acted_span:together	r	70	946.34375	956	1440.34375	1022
+c2.e10	2	card_2_what_the_companies_answered.png	31	C.acted:together	count:acted:together	x	74	1264	1032	1339	1088
+c2.e11	2	card_2_what_the_companies_answered.png	its parts, left to right:		card.tsv:panel_answer_acted	r	70	135	1133	748	1198
+c2.e12	2	card_2_what_the_companies_answered.png	labeled or reduced		emails.tsv:answer:labeled or reduced	b	74	199	1226	821	1281
+c2.e13	2	card_2_what_the_companies_answered.png	15	C.answer:labeled or reduced	count:answer:labeled or reduced	x	74	1366.765625	1226	1439.765625	1280
+c2.e14	2	card_2_what_the_companies_answered.png	action taken, kind not stated		emails.tsv:answer:action taken, kind not stated	b	74	199	1322	1146	1387
+c2.e15	2	card_2_what_the_companies_answered.png	9	C.answer:action taken, kind not stated	count:answer:action taken, kind not stated	x	74	1394.328125	1322	1440.328125	1378
+c2.e16	2	card_2_what_the_companies_answered.png	removed or suspended		emails.tsv:answer:removed or suspended	b	74	199	1418	968	1487
+c2.e17	2	card_2_what_the_companies_answered.png	6	C.answer:removed or suspended	count:answer:removed or suspended	x	74	1394.328125	1418	1440.328125	1474
+c2.e18	2	card_2_what_the_companies_answered.png	actioned, then reinstated		emails.tsv:answer:actioned, then reinstated	b	74	199	1514	1033	1579
+c2.e19	2	card_2_what_the_companies_answered.png	1	C.answer:actioned, then reinstated	count:answer:actioned, then reinstated	x	74	1411.171875	1514	1440.171875	1568
+c2.e20	2	card_2_what_the_companies_answered.png	received, reviewing or escalated		emails.tsv:answer:received, reviewing or escalated	x	74	1560	954	2657	1024
+c2.e21	2	card_2_what_the_companies_answered.png	June 2020–Feb. 2021		count:answer_span:received, reviewing or escalated	r	70	1560	1036	2223	1089
+c2.e22	2	card_2_what_the_companies_answered.png	51	C.answer:received, reviewing or escalated	count:answer:received, reviewing or escalated	x	74	2689	1116	2761	1170
+c2.e23	2	card_2_what_the_companies_answered.png	no reply on these pages		emails.tsv:answer:no reply on these pages	x	74	1560	1218	2371	1288
+c2.e24	2	card_2_what_the_companies_answered.png	Sept.–Dec. 2020		count:answer_span:no reply on these pages	r	70	1560	1300	2072	1366
+c2.e25	2	card_2_what_the_companies_answered.png	37	C.answer:no reply on these pages	count:answer:no reply on these pages	x	74	2689	1380	2776	1436
+c2.e26	2	card_2_what_the_companies_answered.png	no violation or no action		emails.tsv:answer:no violation or no action	x	74	1560	1482	2373	1537
+c2.e27	2	card_2_what_the_companies_answered.png	Sept.–Nov. 2020		count:answer_span:no violation or no action	r	70	1560	1564	2068	1630
+c2.e28	2	card_2_what_the_companies_answered.png	6	C.answer:no violation or no action	count:answer:no violation or no action	x	74	2689	1644	2735	1700
+c2.e29	2	card_2_what_the_companies_answered.png	other		emails.tsv:answer:other	x	74	1560	1746	1743	1801
+c2.e30	2	card_2_what_the_companies_answered.png	Oct.–Nov. 2020		count:answer_span:other	r	70	2388.375	1748	2865.375	1801
+c2.e31	2	card_2_what_the_companies_answered.png	2	C.answer:other	count:answer:other	x	74	2689	1824	2733	1878
+c2.e32	2	card_2_what_the_companies_answered.png	Each e-mail is classed by the words of the company's answer in the same thread.		card.tsv:foot_principle	b	70	135	1991	2688	2056
+c2.e33	2	card_2_what_the_companies_answered.png	Department of Homeland Security records released by Senator Rand Paul, Dec. 18, 2026		card.tsv:foot_source	r	70	135	2088	2816	2154
+c2.e34	2	card_2_what_the_companies_answered.png	(47 files, 19,955 pages). Every e-mail with its file and page: data/input/emails.tsv.		card.tsv:foot_source	r	70	135	2174	2558	2246
+c3.e1	3	card_3_one_e-mail_on_its_page.png	HOMELAND SECURITY RECORDS  ·  ONE E-MAIL ON ITS PAGE		card.tsv:kicker	b	70	135	127	2141	179
+c3.e2	3	card_3_one_e-mail_on_its_page.png	3 / 3		label:n_of	b	70	2722.984375	125	2864.984375	186
+c3.e3	3	card_3_one_e-mail_on_its_page.png	Election night, Nov. 3, 2020. A DHS task-force mailbox	Q.answer Q.forward	card.tsv:headline	h	102	135	293	2586	392
+c3.e4	3	card_3_one_e-mail_on_its_page.png	"(CFITF) writes to Twitter: ""Please see the below report from"	Q.answer Q.forward	card.tsv:headline	h	102	135	402	2783	500
+c3.e5	3	card_3_one_e-mail_on_its_page.png	"GA."" Thirty-one minutes later Twitter answers: ""This tweet"	Q.answer Q.forward	card.tsv:headline	h	102	135	513	2744	611
+c3.e6	3	card_3_one_e-mail_on_its_page.png	"has been actioned for misinformation."""	Q.answer Q.forward	card.tsv:headline	h	102	135	623	1847	697
+c3.e7	3	card_3_one_e-mail_on_its_page.png	"Then Twitter wrote again: ""Quick update. This was a false positive, with accurate"	P.page	card.tsv:sub	r	70	135	764	2560	830
+c3.e8	3	card_3_one_e-mail_on_its_page.png	"information. The tweet and the account have been reinstated."" DHS Part 02, file page 52"	P.page	card.tsv:sub	r	70	135	855	2807	921
+c3.e9	3	card_3_one_e-mail_on_its_page.png	"(printed ""Page 000678""), notice to file page 53."	P.page	card.tsv:sub	r	70	135	944	1568	1012
+c3.e10	3	card_3_one_e-mail_on_its_page.png	Left out: To and CC lines, addresses, Twitter's signature and account, caution banners,	P.page	card.tsv:number_label	r	70	135	3051	2738	3117
+c3.e11	3	card_3_one_e-mail_on_its_page.png	CFITF's thanks, the reported post (file page 53).	P.page	card.tsv:number_label	r	70	135	3136	1583	3208
+c3.e12	3	card_3_one_e-mail_on_its_page.png	Cut from the page images; no word changed. Marked: the line that passes the report		card.tsv:foot_principle	b	70	135	3290	2784	3355
+c3.e13	3	card_3_one_e-mail_on_its_page.png	on, and Twitter's two answers.		card.tsv:foot_principle	b	70	135	3382	1088	3443
+c3.e14	3	card_3_one_e-mail_on_its_page.png	Department of Homeland Security records released by Senator Rand Paul, Dec. 18, 2026:		card.tsv:foot_source	r	70	135	3479	2831	3545
+c3.e15	3	card_3_one_e-mail_on_its_page.png	DHS_Part_02_pp_00456-00909.pdf, pages 52 and 53.		card.tsv:foot_source	r	70	135	3571	1804	3637

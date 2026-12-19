@@ -1,0 +1,82 @@
+card	kind	x0	y0	x1	y1	color	detail
+1	rule	135	220	2865	223	#e1dcd0	
+1	number_bar	135	936	151	1196	#c96442	
+1	rule	135	1246	2865	1249	#e1dcd0	
+1	track	135	1492	1240	1532	#e1dcd0	company:Twitter
+1	bar	135	1492	831	1532	#c96442	company:Twitter value=80
+1	track	135	1672	1240	1712	#e1dcd0	company:Facebook
+1	bar	135	1672	369	1712	#141413	company:Facebook value=27
+1	track	135	1852	1240	1892	#e1dcd0	company:Google
+1	bar	135	1852	222	1892	#141413	company:Google value=10
+1	track	135	2032	1240	2072	#e1dcd0	company:Twilio
+1	bar	135	2032	178	2072	#141413	company:Twilio value=5
+1	track	135	2212	1240	2252	#e1dcd0	company:Microsoft
+1	bar	135	2212	161	2252	#141413	company:Microsoft value=3
+1	track	135	2392	1240	2432	#e1dcd0	company:more than one company
+1	bar	135	2392	152	2432	#141413	company:more than one company value=2
+1	track	1560	1576	2665	1616	#e1dcd0	reported_by:state or local election official
+1	bar	1560	1576	2438	1616	#141413	reported_by:state or local election official value=101
+1	track	1560	1840	2665	1880	#e1dcd0	reported_by:voting-system or election company
+1	bar	1560	1840	1620	1880	#141413	reported_by:voting-system or election company value=7
+1	track	1560	2020	2665	2060	#e1dcd0	reported_by:other federal
+1	bar	1560	2020	1577	2060	#141413	reported_by:other federal value=2
+1	track	1560	2200	2665	2240	#e1dcd0	reported_by:political party or campaign
+1	bar	1560	2200	1568	2240	#141413	reported_by:political party or campaign value=1
+1	track	1560	2380	2665	2420	#e1dcd0	reported_by:other
+1	bar	1560	2380	1690	2420	#141413	reported_by:other value=15
+1	track	1560	2560	2665	2600	#e1dcd0	reported_by:not shown
+1	bar	1560	2560	1568	2600	#141413	reported_by:not shown value=1
+1	rule	135	2674	2865	2677	#e1dcd0	
+2	rule	135	220	2865	223	#e1dcd0	
+2	rule	135	786	2865	789	#e1dcd0	
+2	track	135	1032	1240	1072	#e1dcd0	acted:together
+2	bar	135	1032	265	1072	#c96442	answer:labeled or reduced value=15 part=1
+2	bar	269	1032	347	1072	#9a3e20	answer:action taken, kind not stated value=9 part=2
+2	bar	351	1032	403	1072	#c96442	answer:removed or suspended value=6 part=3
+2	bar	407	1032	415	1072	#9a3e20	answer:actioned, then reinstated value=1 part=4
+2	swatch	135	1230	175	1270	#c96442	answer:labeled or reduced
+2	swatch	135	1326	175	1366	#9a3e20	answer:action taken, kind not stated
+2	swatch	135	1422	175	1462	#c96442	answer:removed or suspended
+2	swatch	135	1518	175	1558	#9a3e20	answer:actioned, then reinstated
+2	track	1560	1116	2665	1156	#e1dcd0	answer:received, reviewing or escalated
+2	bar	1560	1116	2003	1156	#141413	answer:received, reviewing or escalated value=51
+2	track	1560	1380	2665	1420	#e1dcd0	answer:no reply on these pages
+2	bar	1560	1380	1881	1420	#141413	answer:no reply on these pages value=37
+2	track	1560	1644	2665	1684	#e1dcd0	answer:no violation or no action
+2	bar	1560	1644	1612	1684	#141413	answer:no violation or no action value=6
+2	track	1560	1824	2665	1864	#e1dcd0	answer:other
+2	bar	1560	1824	1577	1864	#141413	answer:other value=2
+2	rule	135	1938	2865	1941	#e1dcd0	
+3	rule	135	220	2865	223	#e1dcd0	
+3	piece	185	1111	1082	1176		pages/DHS_Part_02_p-052.png row=R01 part=1 box=139,212,940,270 scale=1.1200 mark=no
+3	piece	185	1178	933	1228		pages/DHS_Part_02_p-052.png row=R02 part=1 box=139,267,807,312 scale=1.1200 mark=no
+3	piece	185	1230	2145	1283		pages/DHS_Part_02_p-052.png row=R03 part=1 box=139,421,1889,468 scale=1.1200 mark=no
+3	piece	185	1331	2543	1397		pages/DHS_Part_02_p-052.png row=R04 part=1 box=139,739,2244,798 scale=1.1200 mark=yes
+3	underline	185	1395	2543	1403	#c96442	row=R04
+3	piece	185	1399	418	1454		pages/DHS_Part_02_p-052.png row=R05 part=1 box=139,796,347,845 scale=1.1200 mark=yes
+3	underline	185	1452	418	1460	#c96442	row=R05
+3	piece	185	1502	998	1574		pages/DHS_Part_02_p-052.png row=R06 part=1 box=159,1519,885,1583 scale=1.1200 mark=no
+3	piece	185	1576	1161	1634		pages/DHS_Part_02_p-052.png row=R07 part=1 box=157,1579,1028,1631 scale=1.1200 mark=no
+3	piece	185	1636	2203	1696		pages/DHS_Part_02_p-052.png row=R08 part=1 box=157,1802,1959,1856 scale=1.1200 mark=no
+3	piece	185	1744	1283	1799		pages/DHS_Part_02_p-052.png row=R09 part=1 box=158,2085,1138,2134 scale=1.1200 mark=yes
+3	underline	185	1797	1283	1805	#c96442	row=R09
+3	piece	185	1847	1729	1925		pages/DHS_Part_02_p-052.png row=R10 part=1 box=158,2576,1537,2646 scale=1.1200 mark=no
+3	piece	185	1927	379	1986		pages/DHS_Part_02_p-052.png row=R11 part=1 box=179,2644,352,2697 scale=1.1200 mark=no
+3	piece	185	2034	1050	2096		pages/DHS_Part_02_p-052.png row=R12 part=1 box=183,2764,955,2819 scale=1.1200 mark=yes
+3	underline	185	2094	1050	2102	#c96442	row=R12
+3	piece	185	2144	2627	2210		pages/DHS_Part_02_p-052.png row=R13 part=1 box=181,2883,2361,2942 scale=1.1200 mark=no
+3	piece	185	2212	2502	2279		pages/DHS_Part_02_p-052.png row=R14 part=1 box=181,2942,2250,3002 scale=1.1200 mark=no
+3	piece	185	2281	2574	2346		pages/DHS_Part_02_p-052.png row=R15 part=1 box=181,2998,2314,3056 scale=1.1200 mark=no
+3	piece	185	2348	1560	2414		pages/DHS_Part_02_p-052.png row=R16 part=1 box=181,3054,1409,3113 scale=1.1200 mark=no
+3	piece	185	2462	2639	2520		pages/DHS_Part_02_p-053.png row=R17 part=1 box=180,214,2371,266 scale=1.1200 mark=no
+3	piece	185	2522	2625	2582		pages/DHS_Part_02_p-053.png row=R18 part=1 box=180,270,2359,324 scale=1.1200 mark=no
+3	piece	185	2584	2483	2647		pages/DHS_Part_02_p-053.png row=R19 part=1 box=180,327,2232,383 scale=1.1200 mark=no
+3	piece	185	2649	2657	2714		pages/DHS_Part_02_p-053.png row=R20 part=1 box=180,387,2387,445 scale=1.1200 mark=no
+3	piece	185	2762	2506	2822		pages/DHS_Part_02_p-053.png row=R21 part=1 box=180,504,2252,558 scale=1.1200 mark=no
+3	piece	185	2824	2636	2886		pages/DHS_Part_02_p-053.png row=R22 part=1 box=180,560,2368,615 scale=1.1200 mark=no
+3	piece	185	2888	2269	2953		pages/DHS_Part_02_p-053.png row=R23 part=1 box=180,618,2041,676 scale=1.1200 mark=no
+3	frame	135	1061	2865	1064	#e1dcd0	
+3	frame	135	3002	2865	3005	#e1dcd0	
+3	frame	135	1061	138	3005	#e1dcd0	
+3	frame	2862	1061	2865	3005	#e1dcd0	
+3	rule	135	3237	2865	3240	#e1dcd0	

@@ -1,0 +1,24 @@
+row	block	what	page_image	x0	y0	x1	y1	mark
+R01	A	Twitter's answer of Nov. 4: From (the address after the name left out)	pages/DHS_Part_02_p-052.png	149	218	930	264	no
+R02	A	Twitter's answer of Nov. 4: Sent	pages/DHS_Part_02_p-052.png	149	273	797	306	no
+R03	A	Twitter's answer of Nov. 4: Subject (To and CC lines left out)	pages/DHS_Part_02_p-052.png	149	427	1879	462	no
+R04	B	Twitter's answer of Nov. 4: the words	pages/DHS_Part_02_p-052.png	149	745	2234	792	yes
+R05	B	Twitter's answer of Nov. 4: the words	pages/DHS_Part_02_p-052.png	149	802	337	839	yes
+R06	D	Twitter's answer of Nov. 3: From (the address left out)	pages/DHS_Part_02_p-052.png	169	1525	875	1577	no
+R07	D	Twitter's answer of Nov. 3: Sent	pages/DHS_Part_02_p-052.png	167	1585	1018	1625	no
+R08	D	Twitter's answer of Nov. 3: Subject (To and Cc lines left out)	pages/DHS_Part_02_p-052.png	167	1808	1949	1850	no
+R09	E	Twitter's answer of Nov. 3: the words	pages/DHS_Part_02_p-052.png	168	2091	1128	2128	yes
+R10	F	CFITF's forward of Nov. 3, 8:22 PM	pages/DHS_Part_02_p-052.png	168	2582	1527	2640	no
+R11	F	CFITF's forward of Nov. 3, 8:22 PM	pages/DHS_Part_02_p-052.png	189	2650	342	2691	no
+R12	G	the line that passes the report on	pages/DHS_Part_02_p-052.png	193	2770	945	2813	yes
+R13	H	CISA's notice, paragraph 1 (file page 52)	pages/DHS_Part_02_p-052.png	191	2889	2351	2936	no
+R14	H	CISA's notice, paragraph 1 (file page 52)	pages/DHS_Part_02_p-052.png	191	2948	2240	2996	no
+R15	H	CISA's notice, paragraph 1 (file page 52)	pages/DHS_Part_02_p-052.png	191	3004	2304	3050	no
+R16	H	CISA's notice, paragraph 1 (file page 52)	pages/DHS_Part_02_p-052.png	191	3060	1399	3107	no
+R17	I	CISA's notice, paragraph 2 (file page 53)	pages/DHS_Part_02_p-053.png	190	220	2361	260	no
+R18	I	CISA's notice, paragraph 2 (file page 53)	pages/DHS_Part_02_p-053.png	190	276	2349	318	no
+R19	I	CISA's notice, paragraph 2 (file page 53)	pages/DHS_Part_02_p-053.png	190	333	2222	377	no
+R20	I	CISA's notice, paragraph 2 (file page 53)	pages/DHS_Part_02_p-053.png	190	393	2377	439	no
+R21	J	CISA's notice, paragraph 3 (file page 53)	pages/DHS_Part_02_p-053.png	190	510	2242	552	no
+R22	J	CISA's notice, paragraph 3 (file page 53)	pages/DHS_Part_02_p-053.png	190	566	2358	609	no
+R23	J	CISA's notice, paragraph 3 (file page 53)	pages/DHS_Part_02_p-053.png	190	624	2031	670	no

@@ -1,0 +1,99 @@
+id	kind	value	file	page	used_in	rests_on
+Q01	quote_whole	This tweet has been actioned for misinformation.	DHS_Part_02_pp_00456-00909.pdf	52	card 3 headline and cut (marked); long post; short post	read on the page image pages/DHS_Part_02_p-052.png (Twitter message, Sent: Tuesday, November 3, 2020 8:53:42 PM)
+Q01.1	quote_piece	This tweet has been actioned for misinformation.	DHS_Part_02_pp_00456-00909.pdf	52		the file text of the page
+Q02	quote_whole	Quick update. This was a false positive, with accurate information. The tweet and the account have been reinstated.	DHS_Part_02_pp_00456-00909.pdf	52	card 3 sub and cut (marked); long post; short post (second sentence)	read on the page image pages/DHS_Part_02_p-052.png (Twitter message, Sent: 11/4/2020 5:06:53 AM)
+Q02.1	quote_piece	Quick update. This was a false positive, with accurate information. The tweet and the account have been reinstated.	DHS_Part_02_pp_00456-00909.pdf	52		the file text of the page
+Q03	quote_whole	Please see the below report from GA.	DHS_Part_02_pp_00456-00909.pdf	52	card 3 headline (its last words) and cut (marked)	read on the page image pages/DHS_Part_02_p-052.png (under "On Tue, Nov 3, 2020 at 8:22 PM CFITF ... wrote:")
+Q03.1	quote_piece	Please see the below report from GA.	DHS_Part_02_pp_00456-00909.pdf	52		the file text of the page
+Q04	quote_whole	CISA affirms that it neither has nor seeks the ability to remove or edit what information is made available on social media platforms.	DHS_Part_02_pp_00456-00909.pdf	53	long post; card 3 cut	read on the page image pages/DHS_Part_02_p-053.png (the notice of the 8:22 PM forward, run on from file page 52)
+Q04.1	quote_piece	CISA affirms that it neither has nor seeks the ability to remove or edit what information is made available on social media platforms.	DHS_Part_02_pp_00456-00909.pdf	53		the file text of the page
+Q05	quote_whole	As a reminder, I can't (and will not) ask you to take a specific actions related to this report.	DHS_Part_04_pp_01364-01817.pdf	51	long post	read on the page image pages/DHS_Part_04_p-051.png (Scully, "On Fri, Aug 21, 2020 at 12:29 PM"); the image prints "a specific actions"; the file text reads "action s"
+Q05.1	quote_piece	As a reminder, I can't (and will not) ask you to take a specific action	DHS_Part_04_pp_01364-01817.pdf	51		the file text of the page
+Q05.2	quote_piece	related to this report.	DHS_Part_04_pp_01364-01817.pdf	51		the file text of the page
+Q06	quote_whole	Oh sure. Yes, we removed the Tweet from the service.	DHS_Part_04_pp_01364-01817.pdf	50	long post	read on the page image pages/DHS_Part_04_p-050.png (Twitter, Sent: Friday, August 21, 2020 5:55 PM)
+Q06.1	quote_piece	Oh sure. Yes, we removed the Tweet from the service.	DHS_Part_04_pp_01364-01817.pdf	50		the file text of the page
+Q07	quote_whole	Our team concluded that the Tweet was not in violation of our Civic Integrity Policy.	DHS_Part_01_pp_00001-00455.pdf	342	long post	read on the page image pages/DHS_Part_01_p-342.png (Twitter, Sent: 10/27/2020 4:38:48 PM)
+Q07.1	quote_piece	Our team concluded that the Tweet was not in violation of our Civic Integrity Policy.	DHS_Part_01_pp_00001-00455.pdf	342		the file text of the page
+D01	fact	Election night, Nov. 3, 2020: the CFITF mailbox forwards the Georgia report to Twitter; Twitter's replies quote the forward as sent at 8:22 PM, which is Twitter's clock	DHS_Part_02_pp_00456-00909.pdf	52	card 3 headline; long post	read on pages/DHS_Part_02_p-052.png
+D01.1	quote_piece	On Tue, Nov 3, 2020 at 8:22 PM CFITF	DHS_Part_02_pp_00456-00909.pdf	52		the file text of the page
+D02	fact	Thirty-one minutes later Twitter answers: its Sent line prints 8:53:42 PM, between the forward (quoted as 8:22 PM) and the mailbox's thanks (quoted as 8:56 PM), all three printed by the same Twitter client, so on one clock	DHS_Part_02_pp_00456-00909.pdf	52	card 3 headline; long post	read on pages/DHS_Part_02_p-052.png
+D02.1	quote_piece	Sent: Tuesday, November 3, 2020 8:53:42 PM	DHS_Part_02_pp_00456-00909.pdf	52		the file text of the page
+D03	fact	Twitter writes again; its header prints 11/4/2020 5:06:53 AM on the mailbox's clock. Two other pages settle the clocks (the records owner's reading): DHS_Part_01_pp_00001-00455.pdf, file page 80, the mailbox's own copy, prints the forward as Sent Wednesday, November 4, 2020 4:22 AM and the mailbox's note one minute later as Tuesday, November 3, 2020 11:23 PM; DHS_Part_02_pp_00456-00909.pdf, file page 46, Twitter's first reply, prints Sent 11/4/2020 4:25:55 AM and quotes the forward as 8:22 PM. So the last message came 44 minutes after the forward and 13 minutes after the answer, the same night	DHS_Part_02_pp_00456-00909.pdf	52	card 3 sub ("Then Twitter wrote again"); long post and short post ("writes again")	read on pages/DHS_Part_02_p-052.png
+D03.1	quote_piece	11/4/2020 5:06:53 AM	DHS_Part_02_pp_00456-00909.pdf	52		the file text of the page
+D04	fact	CFITF thanks Twitter (Twitter's last message quotes the thanks as sent at 8:56 PM; left out of the cut, named in its label)	DHS_Part_02_pp_00456-00909.pdf	52	card 3 label	read on pages/DHS_Part_02_p-052.png
+D04.1	quote_piece	On Tue, Nov 3, 2020 at 8:56 PM CFITF	DHS_Part_02_pp_00456-00909.pdf	52		the file text of the page
+D04.2	quote_piece	Thank you for updating with your response.	DHS_Part_02_pp_00456-00909.pdf	52		the file text of the page
+D05	fact	the report: when polls close in Spalding County, Georgia, sent by the Georgia Secretary of State's office (sos.ga.gov)	DHS_Part_02_pp_00456-00909.pdf	52	long post	read on pages/DHS_Part_02_p-052.png (subject) and file page 53 (the sender's address ends sos.ga.gov)
+D05.1	quote_piece	inaccurate time when polls close in Spalding County, GA	DHS_Part_02_pp_00456-00909.pdf	52		the file text of the page
+D06	fact	printed page number of file page 52	DHS_Part_02_pp_00456-00909.pdf	52	card 3 sub	printed in the page foot of pages/DHS_Part_02_p-052.png
+D06.1	quote_piece	Page 000678	DHS_Part_02_pp_00456-00909.pdf	52		the file text of the page
+D07	fact	Aug. 21, 2020: Scully passes Twitter a report received from Colorado	DHS_Part_04_pp_01364-01817.pdf	51	long post	read on pages/DHS_Part_04_p-051.png
+D07.1	quote_piece	On Fri, Aug 21, 2020 at 12:29 PM	DHS_Part_04_pp_01364-01817.pdf	51		the file text of the page
+D07.2	quote_piece	received from Colorado.	DHS_Part_04_pp_01364-01817.pdf	51		the file text of the page
+D08	fact	4:17 PM: Twitter writes that the tweet has been actioned; 5:51 PM: Scully asks what action, if any; 5:55 PM: the answer	DHS_Part_04_pp_01364-01817.pdf	50	long post	read on pages/DHS_Part_04_p-050.png
+D08.1	quote_piece	On Fri, Aug 21, 2020 at 5:51 PM	DHS_Part_04_pp_01364-01817.pdf	50		the file text of the page
+D08.2	quote_piece	Is possible for you to let me know what action, if any, has been taken?	DHS_Part_04_pp_01364-01817.pdf	50		the file text of the page
+D08.3	quote_piece	That Tweet has been actioned.	DHS_Part_04_pp_01364-01817.pdf	50		the file text of the page
+D09	fact	Oct. 27, 2020, 4:09 PM: Scully passes Twitter a report from Washington; 4:38 PM: Twitter answers	DHS_Part_01_pp_00001-00455.pdf	342	long post	read on pages/DHS_Part_01_p-342.png
+D09.1	quote_piece	10/27/2020 4:38:48 PM	DHS_Part_01_pp_00001-00455.pdf	342		the file text of the page
+D09.2	quote_piece	On Tue, Oct 27, 2020 at 4:09 PM Scully, Brian	DHS_Part_01_pp_00001-00455.pdf	342		the file text of the page
+D10	fact	the Washington Secretary of State's office (sos.wa.gov) sent in a tweet from the President	DHS_Part_01_pp_00001-00455.pdf	343	long post	read on pages/DHS_Part_01_p-343.png (subject "Misinfo - tweet from President")
+D10.1	quote_piece	tweet from President	DHS_Part_01_pp_00001-00455.pdf	343		the file text of the page
+D10.2	quote_piece	In Washington, you cannot change your mind and re-vote.	DHS_Part_01_pp_00001-00455.pdf	343		the file text of the page
+N01	name_role	Brian Scully / DHS Countering Foreign Interference Task Force	DHS_Part_04_pp_01364-01817.pdf	51	long post ("Brian Scully of the task force")	the 2020 signature in the same production; the message is signed "Brian" and sent from "Scully, Brian"
+N01.1	quote_piece	Scul	DHS_Part_04_pp_01364-01817.pdf	51		the file text of the page
+C.emails	count	127			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, all rows; status RULED
+C.span	count	June 12, 2020 to Feb. 1, 2021			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, first and last sent date of all rows; status RULED
+C.first_day	count	June 12, 2020			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, first sent date; status RULED
+C.last_day	count	Feb. 1, 2021			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, last sent date; status RULED
+C.company:Twitter	count	80			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with company = "Twitter"; status RULED
+C.company_span:Twitter	count	June 2020–Feb. 2021			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with company_span = "Twitter" (first and last sent date); status RULED
+C.company:Facebook	count	27			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with company = "Facebook"; status RULED
+C.company_span:Facebook	count	Sept. 2020–Feb. 2021			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with company_span = "Facebook" (first and last sent date); status RULED
+C.company:Google	count	10			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with company = "Google"; status RULED
+C.company_span:Google	count	Oct.–Dec. 2020			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with company_span = "Google" (first and last sent date); status RULED
+C.company:Twilio	count	5			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with company = "Twilio"; status RULED
+C.company_span:Twilio	count	Nov. 2020			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with company_span = "Twilio" (first and last sent date); status RULED
+C.company:Microsoft	count	3			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with company = "Microsoft"; status RULED
+C.company_span:Microsoft	count	Oct. 2020			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with company_span = "Microsoft" (first and last sent date); status RULED
+C.company:more than one company	count	2			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with company = "more than one company"; status RULED
+C.company_span:more than one company	count	Oct. 2020			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with company_span = "more than one company" (first and last sent date); status RULED
+C.reported_by:state or local election official	count	101			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with reported_by = "state or local election official"; status RULED
+C.reported_by_span:state or local election official	count	Aug.–Dec. 2020			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with reported_by_span = "state or local election official" (first and last sent date); status RULED
+C.reported_by:voting-system or election company	count	7			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with reported_by = "voting-system or election company"; status RULED
+C.reported_by_span:voting-system or election company	count	Nov. 2020–Feb. 2021			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with reported_by_span = "voting-system or election company" (first and last sent date); status RULED
+C.reported_by:other federal	count	2			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with reported_by = "other federal"; status RULED
+C.reported_by_span:other federal	count	Oct.–Nov. 2020			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with reported_by_span = "other federal" (first and last sent date); status RULED
+C.reported_by:political party or campaign	count	1			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with reported_by = "political party or campaign"; status RULED
+C.reported_by_span:political party or campaign	count	Nov. 2020			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with reported_by_span = "political party or campaign" (first and last sent date); status RULED
+C.reported_by:other	count	15			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with reported_by = "other"; status RULED
+C.reported_by_span:other	count	June–Dec. 2020			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with reported_by_span = "other" (first and last sent date); status RULED
+C.reported_by:not shown	count	1			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with reported_by = "not shown"; status RULED
+C.reported_by_span:not shown	count	Nov. 2020			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with reported_by_span = "not shown" (first and last sent date); status RULED
+C.answer:labeled or reduced	count	15			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with answer = "labeled or reduced"; status RULED
+C.answer_span:labeled or reduced	count	Oct.–Dec. 2020			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with answer_span = "labeled or reduced" (first and last sent date); status RULED
+C.answer:action taken, kind not stated	count	9			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with answer = "action taken, kind not stated"; status RULED
+C.answer_span:action taken, kind not stated	count	Sept.–Oct. 2020			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with answer_span = "action taken, kind not stated" (first and last sent date); status RULED
+C.answer:removed or suspended	count	6			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with answer = "removed or suspended"; status RULED
+C.answer_span:removed or suspended	count	Aug.–Nov. 2020			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with answer_span = "removed or suspended" (first and last sent date); status RULED
+C.answer:actioned, then reinstated	count	1			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with answer = "actioned, then reinstated"; status RULED
+C.answer_span:actioned, then reinstated	count	Nov. 2020			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with answer_span = "actioned, then reinstated" (first and last sent date); status RULED
+C.answer:received, reviewing or escalated	count	51			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with answer = "received, reviewing or escalated"; status RULED
+C.answer_span:received, reviewing or escalated	count	June 2020–Feb. 2021			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with answer_span = "received, reviewing or escalated" (first and last sent date); status RULED
+C.answer:no reply on these pages	count	37			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with answer = "no reply on these pages"; status RULED
+C.answer_span:no reply on these pages	count	Sept.–Dec. 2020			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with answer_span = "no reply on these pages" (first and last sent date); status RULED
+C.answer:no violation or no action	count	6			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with answer = "no violation or no action"; status RULED
+C.answer_span:no violation or no action	count	Sept.–Nov. 2020			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with answer_span = "no violation or no action" (first and last sent date); status RULED
+C.answer:other	count	2			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with answer = "other"; status RULED
+C.answer_span:other	count	Oct.–Nov. 2020			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with answer_span = "other" (first and last sent date); status RULED
+C.acted:together	count	31			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows whose answer is one of card.ANSWER_ACTED; status RULED
+C.acted_span:together	count	Aug.–Dec. 2020			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, first and last sent month of those rows; status RULED
+C.month:2020-06	count	1			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with month = "2020-06"; status RULED
+C.month:2020-08	count	1			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with month = "2020-08"; status RULED
+C.month:2020-09	count	5			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with month = "2020-09"; status RULED
+C.month:2020-10	count	64			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with month = "2020-10"; status RULED
+C.month:2020-11	count	51			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with month = "2020-11"; status RULED
+C.month:2020-12	count	3			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with month = "2020-12"; status RULED
+C.month:2021-02	count	2			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, rows with month = "2021-02"; status RULED
+C.first_month	count	June 2020			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, month of the first sent date; status RULED
+C.last_month	count	Feb. 2021			cards 1 and 2; texts where the slot stands (texts/NUMBERS_IN_TEXTS.tsv)	data/input/emails.tsv, month of the last sent date; status RULED

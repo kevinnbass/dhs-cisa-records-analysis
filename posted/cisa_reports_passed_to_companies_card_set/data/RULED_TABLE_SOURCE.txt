@@ -1,0 +1,2 @@
+data/RULED_TABLE.tsv: the records owner's ruled table of e-mails (EMAILS_ruled.tsv, 127 rows, sha256 29c2ed3f3c301efb44938309724b087652cb00544cfd5a19ae3c86d3467e016a), columns key, sent_as_printed, day, company, from_name, from_role, subject, case_number, reported_by, reported_by_class, company_answer, company_answer_words, company_answer_date, places; addresses of posts masked.
+data/input/emails.tsv is made from it by the swap, one row per e-mail.
