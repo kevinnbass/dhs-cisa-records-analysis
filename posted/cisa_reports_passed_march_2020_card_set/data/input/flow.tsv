@@ -1,0 +1,8 @@
+event	time_printed	time_label	label	who	who_short	words	side	align	accent	claims	page	width
+E1	10:33 AM	10:33 AM	yes	Masterson to Brian Scully	Masterson	"See below. Please pass to socials"	above	left	no	Q10	DHS_Part_09:277-278	950
+E2	10:41:04 AM	10:41:04 to 10:45:39 AM	yes	Scully passes it on to Twitter (10:41:04), Facebook (10:41:51), Google (10:44:43) and Microsoft (10:45:39 AM)	Twitter	Subject: "FW: Disinfo"	below	left	yes	T01 T02 T03 T04	DHS_Part_09:282	1080
+E2	10:41:51 AM		no		Facebook		below	left	yes	T02	DHS_Part_09:281	1080
+E2	10:44:43 AM		no		Google		below	left	yes	T03	DHS_Part_09:280	1080
+E2	10:45:39 AM		no		Microsoft		below	left	yes	T04	DHS_Part_09:279	1080
+E3	11:03 AM	11:03 AM	yes	Twitter to Scully	Twitter	"It appears to be bounced already. Is that what you are seeing as well?"	above	right	no	Q11	DHS_Part_09:277	1200
+E4	11:10:08 AM	11:10:08 AM	yes	Scully to Twitter	Scully	"I checked right before I sent you and it wasn't down yet, but it appears to be now."	below	right	no	Q12	DHS_Part_09:277	1000

@@ -1,0 +1,117 @@
+card	kind	x0	y0	x1	y1	color	detail
+1	rule	135	220	2865	223	#e1dcd0	
+1	number_bar	135	936	151	1196	#c96442	
+1	rule	135	1246	2865	1249	#e1dcd0	
+1	election_line	1966	1476	1970	2116	#77736a	2020-11-03
+1	column	169	2043	328	2116	#c96442	month:2020-03 value=9
+1	column	850	2106	1009	2116	#141413	month:2020-06 value=1
+1	column	1304	2106	1463	2116	#141413	month:2020-08 value=1
+1	column	1531	2075	1690	2116	#141413	month:2020-09 value=5
+1	column	1758	1596	1917	2116	#141413	month:2020-10 value=64
+1	column	1985	1702	2144	2116	#141413	month:2020-11 value=51
+1	column	2212	2092	2371	2116	#141413	month:2020-12 value=3
+1	column	2666	2100	2825	2116	#141413	month:2021-02 value=2
+1	axis	135	2116	2865	2120	#e1dcd0	
+1	year_rule	169	2236	2371	2239	#e1dcd0	2020
+1	year_rule	2439	2236	2825	2239	#e1dcd0	2021
+1	rule	135	2366	2865	2369	#e1dcd0	
+1	track	135	2612	1240	2652	#e1dcd0	company:Twitter
+1	bar	135	2612	809	2652	#141413	company:Twitter value=83
+1	track	135	2792	1240	2832	#e1dcd0	company:Facebook
+1	bar	135	2792	378	2832	#141413	company:Facebook value=30
+1	track	135	2972	1240	3012	#e1dcd0	company:Google
+1	bar	135	2972	232	3012	#141413	company:Google value=12
+1	track	1560	2612	2665	2652	#e1dcd0	company:Twilio
+1	bar	1560	2612	1600	2652	#141413	company:Twilio value=5
+1	track	1560	2792	2665	2832	#e1dcd0	company:Microsoft
+1	bar	1560	2792	1592	2832	#141413	company:Microsoft value=4
+1	track	1560	2972	2665	3012	#e1dcd0	company:more than one company
+1	bar	1560	2972	1576	3012	#141413	company:more than one company value=2
+1	rule	135	3086	2865	3089	#e1dcd0	
+2	rule	135	220	2865	223	#e1dcd0	
+2	rule	135	653	2865	656	#e1dcd0	
+2	leader	173	1196	178	1232	#77736a	E1
+2	leader	2313	1196	2318	1232	#77736a	E3
+2	line	175	1235	2825	1241	#141413	10:33 AM to 11:10:08 AM
+2	tick	166	1208	184	1268	#141413	E1 10:33 AM Masterson
+2	tick	741	1208	759	1268	#c96442	E2 10:41:04 AM Twitter
+2	tick	797	1208	815	1268	#c96442	E2 10:41:51 AM Facebook
+2	tick	1002	1208	1020	1268	#c96442	E2 10:44:43 AM Google
+2	tick	1068	1208	1086	1268	#c96442	E2 10:45:39 AM Microsoft
+2	tick	2306	1208	2324	1268	#141413	E3 11:03 AM Twitter
+2	tick	2816	1208	2834	1268	#141413	E4 11:10:08 AM Scully
+2	leader	748	1272	753	1308	#77736a	E2
+2	leader	2823	1272	2828	1308	#77736a	E4
+2	piece	181	1913	1178	2037		pages/DHS_Part_09_p-277.png row=M01 part=1 box=292,2625,760,2683 scale=2.1300 mark=no
+2	piece	181	2041	1587	2141		pages/DHS_Part_09_p-277.png row=M02 part=1 box=291,2676,951,2723 scale=2.1300 mark=no
+2	piece	181	2145	1335	2258		pages/DHS_Part_09_p-278.png row=M03 part=1 box=292,518,834,571 scale=2.1300 mark=yes
+2	underline	181	2256	1335	2264	#c96442	row=M03
+2	piece	181	2298	1836	2422		pages/DHS_Part_09_p-277.png row=M04 part=1 box=275,916,1052,974 scale=2.1300 mark=no
+2	piece	181	2426	1585	2526		pages/DHS_Part_09_p-277.png row=M05 part=1 box=274,967,933,1014 scale=2.1300 mark=no
+2	piece	181	2530	2658	2630		pages/DHS_Part_09_p-277.png row=M06 part=1 box=276,1311,1439,1358 scale=2.1300 mark=yes
+2	underline	181	2628	2658	2636	#c96442	row=M06
+2	piece	181	2742	2305	2857		pages/DHS_Part_09_p-277.png row=M09 part=1 box=276,647,1273,701 scale=2.1300 mark=yes
+2	underline	181	2855	2305	2863	#c96442	row=M09
+2	piece	181	2861	2205	2976		pages/DHS_Part_09_p-277.png row=M09 part=2 box=1274,647,2224,701 scale=2.1300 mark=yes
+2	underline	181	2974	2205	2982	#c96442	row=M09
+2	piece	2205	2861	2439	2976		pages/DHS_Part_09_p-277.png row=M10 part=1 box=274,702,384,756 scale=2.1300 mark=yes
+2	underline	2205	2974	2439	2982	#c96442	row=M10
+2	frame	135	1875	2865	1878	#e1dcd0	
+2	frame	135	3011	2865	3014	#e1dcd0	
+2	frame	135	1875	138	3014	#e1dcd0	
+2	frame	2862	1875	2865	3014	#e1dcd0	
+2	rule	135	3246	2865	3249	#e1dcd0	
+3	rule	135	220	2865	223	#e1dcd0	
+3	piece	181	892	2739	1029		pages/DHS_Part_09_p-284.png row=F01 part=1 box=275,1092,1319,1148 scale=2.4500 mark=no
+3	piece	181	1035	1906	1150		pages/DHS_Part_09_p-284.png row=F02 part=1 box=274,1171,978,1218 scale=2.4500 mark=no
+3	piece	181	1156	2406	1271		pages/DHS_Part_09_p-284.png row=F03 part=1 box=274,1393,1182,1440 scale=2.4500 mark=no
+3	piece	181	1277	2413	1397		pages/DHS_Part_09_p-284.png row=F04 part=1 box=275,1699,1186,1748 scale=2.4500 mark=yes
+3	underline	181	1395	2413	1403	#c96442	row=F04
+3	piece	181	1403	1925	1523		pages/DHS_Part_09_p-284.png row=F04 part=2 box=1186,1699,1898,1748 scale=2.4500 mark=yes
+3	underline	181	1521	1925	1529	#c96442	row=F04
+3	piece	181	1529	1024	1649		pages/DHS_Part_09_p-284.png row=F04 part=3 box=1898,1699,2242,1748 scale=2.4500 mark=yes
+3	underline	181	1647	1024	1655	#c96442	row=F04
+3	piece	1024	1529	1355	1649		pages/DHS_Part_09_p-284.png row=F05 part=1 box=275,1776,410,1825 scale=2.4500 mark=yes
+3	underline	1024	1647	1355	1655	#c96442	row=F05
+3	piece	181	1691	1340	1799		pages/DHS_Part_09_p-283.png row=F06 part=1 box=275,2671,748,2715 scale=2.4500 mark=no
+3	piece	181	1805	1776	1918		pages/DHS_Part_09_p-283.png row=F07 part=1 box=274,2721,925,2767 scale=2.4500 mark=no
+3	piece	181	1924	2366	2044		pages/DHS_Part_09_p-284.png row=F08 part=1 box=275,468,1167,517 scale=2.4500 mark=yes
+3	underline	181	2042	2366	2050	#c96442	row=F08
+3	piece	181	2086	2063	2228		pages/DHS_Part_09_p-283.png row=F20 part=1 box=275,1006,1043,1064 scale=2.4500 mark=no
+3	piece	181	2234	1955	2347		pages/DHS_Part_09_p-283.png row=F21 part=1 box=274,1062,998,1108 scale=2.4500 mark=no
+3	piece	181	2353	2641	2483		pages/DHS_Part_09_p-283.png row=F22 part=1 box=275,1407,1279,1460 scale=2.4500 mark=yes
+3	underline	181	2481	2641	2489	#c96442	row=F22
+3	frame	135	854	2865	857	#e1dcd0	
+3	frame	135	2518	2865	2521	#e1dcd0	
+3	frame	135	854	138	2521	#e1dcd0	
+3	frame	2862	854	2865	2521	#e1dcd0	
+3	rule	135	2844	2865	2847	#e1dcd0	
+4	rule	135	220	2865	223	#e1dcd0	
+4	piece	181	801	1879	908		pages/DHS_Part_12_p-244.png row=H02 part=1 box=240,1512,1019,1561 scale=2.1800 mark=no
+4	piece	181	908	2647	1026		pages/DHS_Part_12_p-244.png row=H03 part=1 box=243,1816,1374,1870 scale=2.1800 mark=yes
+4	underline	181	1024	2647	1032	#c96442	row=H03
+4	piece	181	1026	2169	1144		pages/DHS_Part_12_p-244.png row=H03 part=2 box=1374,1816,2286,1870 scale=2.1800 mark=yes
+4	underline	181	1142	2169	1150	#c96442	row=H03
+4	piece	181	1144	2126	1262		pages/DHS_Part_12_p-244.png row=H04 part=1 box=241,1869,1133,1923 scale=2.1800 mark=yes
+4	underline	181	1260	2126	1268	#c96442	row=H04
+4	piece	181	1262	2793	1397		pages/DHS_Part_12_p-244.png row=H05 part=1 box=246,2142,1444,2204 scale=2.1800 mark=no
+4	piece	181	1397	2001	1532		pages/DHS_Part_12_p-244.png row=H05 part=2 box=1445,2142,2280,2204 scale=2.1800 mark=no
+4	piece	2001	1397	2738	1532		pages/DHS_Part_12_p-244.png row=H06 part=1 box=240,2193,578,2255 scale=2.1800 mark=no
+4	piece	181	1532	2455	1667		pages/DHS_Part_12_p-244.png row=H06 part=2 box=578,2193,1621,2255 scale=2.1800 mark=no
+4	piece	181	1667	1668	1802		pages/DHS_Part_12_p-244.png row=H06 part=3 box=1622,2193,2304,2255 scale=2.1800 mark=no
+4	piece	1668	1667	2704	1802		pages/DHS_Part_12_p-244.png row=H07 part=1 box=251,2246,726,2308 scale=2.1800 mark=no
+4	piece	181	1802	2812	1937		pages/DHS_Part_12_p-244.png row=H07 part=2 box=726,2246,1933,2308 scale=2.1800 mark=no
+4	piece	181	1937	959	2072		pages/DHS_Part_12_p-244.png row=H07 part=3 box=1933,2246,2290,2308 scale=2.1800 mark=no
+4	piece	959	1937	2470	2072		pages/DHS_Part_12_p-244.png row=H08 part=1 box=241,2298,934,2360 scale=2.1800 mark=no
+4	piece	181	2072	2248	2205		pages/DHS_Part_12_p-244.png row=H09 part=1 box=240,2368,1188,2429 scale=2.1800 mark=no
+4	piece	181	2205	2596	2338		pages/DHS_Part_12_p-244.png row=H09 part=2 box=1189,2368,2297,2429 scale=2.1800 mark=no
+4	piece	181	2338	2167	2471		pages/DHS_Part_12_p-244.png row=H10 part=1 box=240,2423,1151,2484 scale=2.1800 mark=no
+4	piece	181	2471	2211	2604		pages/DHS_Part_12_p-244.png row=H10 part=2 box=1151,2423,2082,2484 scale=2.1800 mark=no
+4	piece	181	2604	569	2737		pages/DHS_Part_12_p-244.png row=H10 part=3 box=2083,2423,2261,2484 scale=2.1800 mark=no
+4	piece	569	2604	1934	2737		pages/DHS_Part_12_p-244.png row=H11 part=1 box=240,2472,866,2533 scale=2.1800 mark=no
+4	piece	181	2737	2174	2870		pages/DHS_Part_12_p-244.png row=H11 part=2 box=867,2472,1781,2533 scale=2.1800 mark=no
+4	frame	135	763	2865	766	#e1dcd0	
+4	frame	135	2905	2865	2908	#e1dcd0	
+4	frame	135	763	138	2908	#e1dcd0	
+4	frame	2862	763	2865	2908	#e1dcd0	
+4	rule	135	3140	2865	3143	#e1dcd0	

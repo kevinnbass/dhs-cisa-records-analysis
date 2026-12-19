@@ -1,0 +1,30 @@
+card	row	block	what	page_image	x0	y0	x1	y1	baseline	word_gap	runs_on	mark
+2	M01	A	Masterson to Scully: From (the address after the name, blanked by the release, left out)	pages/DHS_Part_09_p-277.png	278	2629	750	2679	2662	12	no	no
+2	M02	A	Masterson to Scully: Sent	pages/DHS_Part_09_p-277.png	278	2680	950	2719	2710	12	no	no
+2	M03	A	Masterson to Scully: the words (the address of the reported post, on the next line, left out)	pages/DHS_Part_09_p-278.png	290	522	835	567	555	14	no	yes
+2	M04	B	Twitter to Scully: From	pages/DHS_Part_09_p-277.png	278	920	1050	970	954	12	no	no
+2	M05	B	Twitter to Scully: Sent	pages/DHS_Part_09_p-277.png	278	971	1050	1010	1001	12	no	no
+2	M06	B	Twitter to Scully: the words	pages/DHS_Part_09_p-277.png	278	1315	1440	1354	1344	12	no	yes
+2	M09	C	Scully to Twitter: the words, first line	pages/DHS_Part_09_p-277.png	278	657	2220	697	687	12	no	yes
+2	M10	C	Scully to Twitter: the words, to the end of the sentence ("work.")	pages/DHS_Part_09_p-277.png	278	706	380	751	742	12	yes	yes
+3	F01	A	Colorado to Masterson, Hale and Snell: From (name blanked by the release)	pages/DHS_Part_09_p-284.png	278	1096	1315	1144	1130	12	no	no
+3	F02	A	Colorado: Sent	pages/DHS_Part_09_p-284.png	278	1175	975	1214	1205	12	no	no
+3	F03	A	Colorado: Subject	pages/DHS_Part_09_p-284.png	278	1397	1180	1436	1427	12	no	no
+3	F04	A	Colorado: the words, first line	pages/DHS_Part_09_p-284.png	278	1705	2240	1744	1734	12	no	yes
+3	F05	A	Colorado: the words, second line (the reported account and post below it left out)	pages/DHS_Part_09_p-284.png	278	1780	410	1813	1811	12	yes	yes
+3	F06	B	Masterson to Scully: From	pages/DHS_Part_09_p-283.png	278	2675	745	2711	2704	12	no	no
+3	F07	B	Masterson to Scully: Sent	pages/DHS_Part_09_p-283.png	278	2725	925	2763	2754	12	no	no
+3	F08	B	Masterson to Scully: the words	pages/DHS_Part_09_p-284.png	278	472	1165	513	502	12	no	yes
+3	F20	D	Facebook to Scully: From	pages/DHS_Part_09_p-283.png	278	1010	1040	1060	1045	12	no	no
+3	F21	D	Facebook to Scully: Sent	pages/DHS_Part_09_p-283.png	278	1066	1000	1104	1095	12	no	no
+3	F22	D	Facebook to Scully: the words	pages/DHS_Part_09_p-283.png	278	1411	1275	1456	1445	12	no	yes
+4	H02	A	Scully to Facebook: Sent	pages/DHS_Part_12_p-244.png	245	1516	1015	1557	1547	12	no	no
+4	H03	A	Scully to Facebook: the words, line 1	pages/DHS_Part_12_p-244.png	245	1823	2282	1866	1854	12	no	yes
+4	H04	A	Scully to Facebook: the words, line 2	pages/DHS_Part_12_p-244.png	245	1873	1130	1918	1907	12	yes	yes
+4	H05	A	the notice, first paragraph, line 1	pages/DHS_Part_12_p-244.png	245	2146	2275	2197	2182	12	no	no
+4	H06	A	the notice, first paragraph, line 2	pages/DHS_Part_12_p-244.png	245	2199	2299	2251	2233	12	yes	no
+4	H07	A	the notice, first paragraph, line 3	pages/DHS_Part_12_p-244.png	245	2252	2285	2302	2286	12	yes	no
+4	H08	A	the notice, first paragraph, line 4	pages/DHS_Part_12_p-244.png	245	2304	930	2352	2338	12	yes	no
+4	H09	A	the notice, second paragraph, line 1	pages/DHS_Part_12_p-244.png	245	2373	2292	2425	2410	12	no	no
+4	H10	A	the notice, second paragraph, line 2	pages/DHS_Part_12_p-244.png	245	2427	2256	2478	2465	12	yes	no
+4	H11	A	the notice, second paragraph, line 3	pages/DHS_Part_12_p-244.png	245	2479	1776	2528	2514	12	yes	no

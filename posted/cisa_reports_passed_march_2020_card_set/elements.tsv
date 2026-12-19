@@ -1,0 +1,117 @@
+element	card	picture	text	claims	source	font	size	x0	y0	x1	y1
+c1.e1	1	card_1_when_it_started.png	HOMELAND SECURITY RECORDS  ·  THE EARLIEST E-MAILS		card.tsv:kicker	b	70	135	127	2080	179
+c1.e2	1	card_1_when_it_started.png	1 / 4		label:n_of	b	70	2737.0625	125	2865.0625	186
+c1.e3	1	card_1_when_it_started.png	CISA passed reports on to companies in at least 136	C.emails C.first_day C.months_before_election	card.tsv:headline	h	112	135	292	2671	402
+c1.e4	1	card_1_when_it_started.png	e-mails. The first is of March 3, 2020, eight months	C.emails C.first_day C.months_before_election	card.tsv:headline	h	112	135	412	2650	524
+c1.e5	1	card_1_when_it_started.png	before the election.	C.emails C.first_day C.months_before_election	card.tsv:headline	h	112	133	532	1075	616
+c1.e6	1	card_1_when_it_started.png	E-mails each with CISA's notice to the companies, March 2020 to Feb. 2021; copies		card.tsv:sub	r	72	135	687	2741	755
+c1.e7	1	card_1_when_it_started.png	counted once.		card.tsv:sub	r	72	135	781	581	834
+c1.e8	1	card_1_when_it_started.png	136	C.emails	count:emails	N	300	195	873	794	1101
+c1.e9	1	card_1_when_it_started.png	e-mails at least, each with CISA's notice, in which CISA		card.tsv:number_label	b	74	854	1003	2683	1069
+c1.e10	1	card_1_when_it_started.png	passes a report on to a company		card.tsv:number_label	b	74	854	1101	1941	1165
+c1.e11	1	card_1_when_it_started.png	OF THE AT LEAST 136: BY MONTH SENT		card.tsv:panel_month	b	70	135	1313	1435	1366
+c1.e12	1	card_1_when_it_started.png	election, Nov. 3, 2020		label:election	b	70	1988	1463	2668	1524
+c1.e13	1	card_1_when_it_started.png	9	C.month:2020-03	count:month:2020-03	x	74	225.6640625	1961	271.6640625	2017
+c1.e14	1	card_1_when_it_started.png	March		month:2020-03	b	70	147.3515625	2157	349.3515625	2209
+c1.e15	1	card_1_when_it_started.png	April		month:2020-04	b	70	401.84375	2157	548.84375	2222
+c1.e16	1	card_1_when_it_started.png	May		month:2020-05	b	70	634.59375	2157	770.59375	2222
+c1.e17	1	card_1_when_it_started.png	1	C.month:2020-06	count:month:2020-06	x	74	915.0859375	2024	944.0859375	2078
+c1.e18	1	card_1_when_it_started.png	June		month:2020-06	b	70	850.703125	2157	1008.703125	2209
+c1.e19	1	card_1_when_it_started.png	July		month:2020-07	b	70	1089.84375	2157	1222.84375	2222
+c1.e20	1	card_1_when_it_started.png	1	C.month:2020-08	count:month:2020-08	x	74	1369.0859375	2024	1398.0859375	2078
+c1.e21	1	card_1_when_it_started.png	Aug.		month:2020-08	b	70	1310.375	2157	1456.375	2222
+c1.e22	1	card_1_when_it_started.png	5	C.month:2020-09	count:month:2020-09	x	74	1588.296875	1993	1632.296875	2047
+c1.e23	1	card_1_when_it_started.png	Sept.		month:2020-09	b	70	1527.703125	2157	1693.703125	2222
+c1.e24	1	card_1_when_it_started.png	64	C.month:2020-10	count:month:2020-10	x	74	1790.3671875	1514	1884.3671875	1570
+c1.e25	1	card_1_when_it_started.png	Oct.		month:2020-10	b	70	1771.7578125	2157	1902.7578125	2209
+c1.e26	1	card_1_when_it_started.png	51	C.month:2020-11	count:month:2020-11	x	74	2028.6015625	1620	2100.6015625	1674
+c1.e27	1	card_1_when_it_started.png	Nov.		month:2020-11	b	70	1995.21875	2157	2134.21875	2209
+c1.e28	1	card_1_when_it_started.png	3	C.month:2020-12	count:month:2020-12	x	74	2268.5703125	2010	2314.5703125	2066
+c1.e29	1	card_1_when_it_started.png	Dec.		month:2020-12	b	70	2220.40625	2157	2362.40625	2209
+c1.e30	1	card_1_when_it_started.png	Jan.		month:2021-01	b	70	2451.8984375	2157	2584.8984375	2209
+c1.e31	1	card_1_when_it_started.png	2	C.month:2021-02	count:month:2021-02	x	74	2723.3515625	2018	2767.3515625	2072
+c1.e32	1	card_1_when_it_started.png	Feb.		month:2021-02	b	70	2677.578125	2157	2813.578125	2209
+c1.e33	1	card_1_when_it_started.png	2020		year:2020	r	70	169	2268	333	2321
+c1.e34	1	card_1_when_it_started.png	2021		year:2021	r	70	2439	2268	2586	2321
+c1.e35	1	card_1_when_it_started.png	the first: March 3, 2020	C.first_day C.month:2020-03	card.tsv:first_label	x	70	372	1920	1126	1982
+c1.e36	1	card_1_when_it_started.png	OF THE AT LEAST 136: TO WHICH COMPANY		card.tsv:panel_company	b	70	135	2433	1583	2486
+c1.e37	1	card_1_when_it_started.png	Twitter		emails.tsv:company:Twitter	x	74	135	2534	375	2589
+c1.e38	1	card_1_when_it_started.png	March 2020–Feb. 2021		count:company_span:Twitter	r	70	735.140625	2536	1440.140625	2589
+c1.e39	1	card_1_when_it_started.png	83	C.company:Twitter	count:company:Twitter	x	74	1264	2612	1355	2668
+c1.e40	1	card_1_when_it_started.png	Facebook		emails.tsv:company:Facebook	x	74	135	2714	472	2769
+c1.e41	1	card_1_when_it_started.png	March 2020–Feb. 2021		count:company_span:Facebook	r	70	735.140625	2716	1440.140625	2769
+c1.e42	1	card_1_when_it_started.png	30	C.company:Facebook	count:company:Facebook	x	74	1264	2792	1358	2848
+c1.e43	1	card_1_when_it_started.png	Google		emails.tsv:company:Google	x	74	135	2894	379	2964
+c1.e44	1	card_1_when_it_started.png	March–Dec. 2020		count:company_span:Google	r	70	892.28125	2896	1440.28125	2949
+c1.e45	1	card_1_when_it_started.png	12	C.company:Google	count:company:Google	x	74	1264	2972	1337	3026
+c1.e46	1	card_1_when_it_started.png	Twilio		emails.tsv:company:Twilio	x	74	1560	2534	1759	2589
+c1.e47	1	card_1_when_it_started.png	Nov. 2020		count:company_span:Twilio	r	70	2549.5625	2536	2864.5625	2589
+c1.e48	1	card_1_when_it_started.png	5	C.company:Twilio	count:company:Twilio	x	74	2689	2612	2733	2666
+c1.e49	1	card_1_when_it_started.png	Microsoft		emails.tsv:company:Microsoft	x	74	1560	2714	1889	2769
+c1.e50	1	card_1_when_it_started.png	March–Oct. 2020		count:company_span:Microsoft	r	70	2328.875	2716	2864.875	2769
+c1.e51	1	card_1_when_it_started.png	4	C.company:Microsoft	count:company:Microsoft	x	74	2689	2792	2738	2846
+c1.e52	1	card_1_when_it_started.png	more than one company		emails.tsv:company:more than one company	x	74	1560	2894	2385	2963
+c1.e53	1	card_1_when_it_started.png	Oct. 2020		count:company_span:more than one company	r	70	2556.90625	2896	2864.90625	2949
+c1.e54	1	card_1_when_it_started.png	2	C.company:more than one company	count:company:more than one company	x	74	2689	2972	2733	3026
+c1.e55	1	card_1_when_it_started.png	Every column and bar is drawn from the records owner's table of e-mails, with its		card.tsv:foot_principle	b	70	135	3139	2680	3204
+c1.e56	1	card_1_when_it_started.png	number; a month with none in the table has no column.		card.tsv:foot_principle	b	70	135	3231	1859	3292
+c1.e57	1	card_1_when_it_started.png	Department of Homeland Security records released by Senator Rand Paul, Dec. 18, 2026		card.tsv:foot_source	r	70	135	3328	2816	3394
+c1.e58	1	card_1_when_it_started.png	(47 files, 19,955 pages). Every e-mail with its file and page: data/input/emails.tsv.		card.tsv:foot_source	r	70	135	3414	2558	3486
+c2.e1	2	card_2_one_morning_march_13_2020.png	HOMELAND SECURITY RECORDS  ·  ONE MORNING, MARCH 13, 2020		card.tsv:kicker	b	70	135	127	2371	188
+c2.e2	2	card_2_one_morning_march_13_2020.png	2 / 4		label:n_of	b	70	2722.671875	125	2864.671875	186
+c2.e3	2	card_2_one_morning_march_13_2020.png	One morning, March 13, 2020: CISA's Brian Scully passes a	Q10 Q11 Q12 Q13	card.tsv:headline	h	102	135	293	2788	392
+c2.e4	2	card_2_one_morning_march_13_2020.png	tweet on to four companies, and Twitter writes back.	Q10 Q11 Q12 Q13	card.tsv:headline	h	102	135	403	2455	500
+c2.e5	2	card_2_one_morning_march_13_2020.png	"DHS Part 09, file pages 277 to 282 (printed ""Page 001401"" to ""Page 001406"")."	Q10 Q11 Q12 Q13	card.tsv:sub	r	70	135	542	2502	610
+c2.e6	2	card_2_one_morning_march_13_2020.png	MARCH 13, 2020, BY THE PRINTED TIMES (NO ZONE IS PRINTED)		card.tsv:panel_month	b	70	135	713	2234	781
+c2.e7	2	card_2_one_morning_march_13_2020.png	10:33 AM	Q10	flow.tsv:E1:time_label	x	74	135	851	457	907
+c2.e8	2	card_2_one_morning_march_13_2020.png	Masterson to Brian Scully	Q10	flow.tsv:E1:who	b	70	135	942	943	1007
+c2.e9	2	card_2_one_morning_march_13_2020.png	"""See below. Please pass to"	Q10	flow.tsv:E1:words	h	76	135	1020	960	1093
+c2.e10	2	card_2_one_morning_march_13_2020.png	"socials"""	Q10	flow.tsv:E1:words	h	76	135	1105	375	1161
+c2.e11	2	card_2_one_morning_march_13_2020.png	11:03 AM	Q11	flow.tsv:E3:time_label	x	74	1155.933572710952	851	1460.933572710952	907
+c2.e12	2	card_2_one_morning_march_13_2020.png	Twitter to Scully	Q11	flow.tsv:E3:who	b	70	1155.933572710952	942	1664.933572710952	1007
+c2.e13	2	card_2_one_morning_march_13_2020.png	"""It appears to be bounced already. Is"	Q11	flow.tsv:E3:words	h	76	1155.933572710952	1020	2321.933572710952	1094
+c2.e14	2	card_2_one_morning_march_13_2020.png	"that what you are seeing as well?"""	Q11	flow.tsv:E3:words	h	76	1155.933572710952	1105	2235.933572710952	1179
+c2.e15	2	card_2_one_morning_march_13_2020.png	10:41:04 to 10:45:39 AM	T01 T02 T03 T04	flow.tsv:E2:time_label	x	74	710.6732495511708	1332	1527.6732495511708	1388
+c2.e16	2	card_2_one_morning_march_13_2020.png	Scully passes it on to Twitter	T01 T02 T03 T04	flow.tsv:E2:who	b	70	710.6732495511708	1423	1612.6732495511708	1488
+c2.e17	2	card_2_one_morning_march_13_2020.png	(10:41:04), Facebook (10:41:51),	T01 T02 T03 T04	flow.tsv:E2:who	b	70	710.6732495511708	1503	1677.6732495511708	1571
+c2.e18	2	card_2_one_morning_march_13_2020.png	Google (10:44:43) and Microsoft	T01 T02 T03 T04	flow.tsv:E2:who	b	70	710.6732495511708	1590	1733.6732495511708	1662
+c2.e19	2	card_2_one_morning_march_13_2020.png	(10:45:39 AM)	T01 T02 T03 T04	flow.tsv:E2:who	b	70	710.6732495511708	1677	1157.6732495511708	1741
+c2.e20	2	card_2_one_morning_march_13_2020.png	"Subject: ""FW: Disinfo"""	T01 T02 T03 T04	flow.tsv:E2:words	h	76	710.6732495511708	1762	1442.6732495511708	1837
+c2.e21	2	card_2_one_morning_march_13_2020.png	11:10:08 AM	Q12	flow.tsv:E4:time_label	x	74	1865.0	1332	2264.0	1388
+c2.e22	2	card_2_one_morning_march_13_2020.png	Scully to Twitter	Q12	flow.tsv:E4:who	b	70	1865.0	1423	2374.0	1488
+c2.e23	2	card_2_one_morning_march_13_2020.png	"""I checked right before I sent"	Q12	flow.tsv:E4:words	h	76	1865.0	1501	2802.0	1575
+c2.e24	2	card_2_one_morning_march_13_2020.png	you and it wasn't down yet,	Q12	flow.tsv:E4:words	h	76	1865.0	1586	2744.0	1660
+c2.e25	2	card_2_one_morning_march_13_2020.png	"but it appears to be now."""	Q12	flow.tsv:E4:words	h	76	1864.0	1671	2680.0	1744
+c2.e26	2	card_2_one_morning_march_13_2020.png	Scully, 11:10:08 AM:		label:cut_M09	b	70	181	2681	788	2746
+c2.e27	2	card_2_one_morning_march_13_2020.png	Left out: To and CC lines, addresses, signatures, banners, the reported post's address, the	P.page	card.tsv:number_label	r	70	135	3060	2845	3126
+c2.e28	2	card_2_one_morning_march_13_2020.png	header of Scully's 11:10:08 AM reply, Scully's forwards and their notice.	P.page	card.tsv:number_label	r	70	135	3151	2261	3217
+c2.e29	2	card_2_one_morning_march_13_2020.png	Cut from the page images; lines re-broken to fit; no word changed. Marked: the words		card.tsv:foot_principle	b	70	135	3299	2826	3364
+c2.e30	2	card_2_one_morning_march_13_2020.png	of each message. The label before Scully's words is ours.		card.tsv:foot_principle	b	70	135	3391	1929	3456
+c2.e31	2	card_2_one_morning_march_13_2020.png	Department of Homeland Security records released by Senator Rand Paul, Dec. 18, 2026:		card.tsv:foot_source	r	70	135	3488	2831	3554
+c2.e32	2	card_2_one_morning_march_13_2020.png	DHS_Part_09_pp_03634-04087.pdf, pages 277 to 282.		card.tsv:foot_source	r	70	135	3580	1808	3646
+c3.e1	3	card_3_the_first_march_3_2020.png	HOMELAND SECURITY RECORDS  ·  THE FIRST, MARCH 3, 2020		card.tsv:kicker	b	70	135	127	2194	188
+c3.e2	3	card_3_the_first_march_3_2020.png	3 / 4		label:n_of	b	70	2720.796875	125	2864.796875	186
+c3.e3	3	card_3_the_first_march_3_2020.png	The first, March 3, 2020. A Colorado Secretary of State	Q01 Q02 Q03 Q04	card.tsv:headline	h	102	135	293	2604	391
+c3.e4	3	card_3_the_first_march_3_2020.png	"address writes to CISA staff: ""Anything we can reach out to"	Q01 Q02 Q03 Q04	card.tsv:headline	h	102	135	403	2732	502
+c3.e5	3	card_3_the_first_march_3_2020.png	"Twitter about?"" Brian Scully passes it on to Facebook."	Q01 Q02 Q03 Q04	card.tsv:headline	h	102	135	513	2501	611
+c3.e6	3	card_3_the_first_march_3_2020.png	"DHS Part 09, file pages 283 and 284 (printed ""Page 001407"" and ""Page 001408""), in the"	Q01 Q02 Q03 Q04	card.tsv:sub	r	70	135	652	2819	720
+c3.e7	3	card_3_the_first_march_3_2020.png	order sent.	Q01 Q02 Q03 Q04	card.tsv:sub	r	70	135	746	459	798
+c3.e8	3	card_3_the_first_march_3_2020.png	Left out: To and CC lines, addresses, signatures, banners, the reported account and post	P.page	card.tsv:number_label	r	70	135	2567	2803	2633
+c3.e9	3	card_3_the_first_march_3_2020.png	with the lines about them; Scully's forward of 9:43:11 PM and its notice (file page 283; a	P.page	card.tsv:number_label	r	70	135	2656	2765	2724
+c3.e10	3	card_3_the_first_march_3_2020.png	forward with its notice whole is on card 4).	P.page	card.tsv:number_label	r	70	135	2743	1411	2807
+c3.e11	3	card_3_the_first_march_3_2020.png	Cut from the page images; lines re-broken to fit; no word changed. Marked: the words		card.tsv:foot_principle	b	70	135	2897	2826	2962
+c3.e12	3	card_3_the_first_march_3_2020.png	of each message.		card.tsv:foot_principle	b	70	135	2989	691	3054
+c3.e13	3	card_3_the_first_march_3_2020.png	Department of Homeland Security records released by Senator Rand Paul, Dec. 18, 2026:		card.tsv:foot_source	r	70	135	3086	2831	3152
+c3.e14	3	card_3_the_first_march_3_2020.png	DHS_Part_09_pp_03634-04087.pdf, pages 283 and 284.		card.tsv:foot_source	r	70	135	3178	1873	3244
+c4.e1	4	card_4_march_25_2020_the_state_department_report.png	HOMELAND SECURITY RECORDS  ·  MARCH 25, 2020		card.tsv:kicker	b	70	135	127	1863	188
+c4.e2	4	card_4_march_25_2020_the_state_department_report.png	4 / 4		label:n_of	b	70	2718.609375	125	2864.609375	186
+c4.e3	4	card_4_march_25_2020_the_state_department_report.png	March 25, 2020: Brian Scully passes a State Department	Q24 T17	card.tsv:headline	h	102	135	293	2658	391
+c4.e4	4	card_4_march_25_2020_the_state_department_report.png	Global Engagement Center report on to Google, Twitter and	Q24 T17	card.tsv:headline	h	102	135	403	2795	502
+c4.e5	4	card_4_march_25_2020_the_state_department_report.png	Facebook.	Q24 T17	card.tsv:headline	h	102	135	513	582	587
+c4.e6	4	card_4_march_25_2020_the_state_department_report.png	The forward to Facebook, with its notice whole.	Q24 T17	card.tsv:sub	r	70	135	655	1564	716
+c4.e7	4	card_4_march_25_2020_the_state_department_report.png	Left out: the From line, the To and Subject lines, the greeting and sign-off, banners,	P.page	card.tsv:number_label	r	70	135	2954	2623	3020
+c4.e8	4	card_4_march_25_2020_the_state_department_report.png	Facebook's answer, and the State Department message below the notice.	P.page	card.tsv:number_label	r	70	135	3045	2365	3111
+c4.e9	4	card_4_march_25_2020_the_state_department_report.png	Cut from the page images; lines re-broken to fit; no word changed. Marked: the words		card.tsv:foot_principle	b	70	135	3193	2826	3258
+c4.e10	4	card_4_march_25_2020_the_state_department_report.png	passed on.		card.tsv:foot_principle	b	70	135	3285	477	3350
+c4.e11	4	card_4_march_25_2020_the_state_department_report.png	Department of Homeland Security records released by Senator Rand Paul, Dec. 18, 2026:		card.tsv:foot_source	r	70	135	3382	2831	3448
+c4.e12	4	card_4_march_25_2020_the_state_department_report.png	DHS_Part_12_pp_04996-05449.pdf, page 244 (printed 002521).		card.tsv:foot_source	r	70	135	3468	2082	3540

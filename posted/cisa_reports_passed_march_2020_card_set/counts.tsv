@@ -1,0 +1,41 @@
+count	value	status
+emails	136	RULED
+first_day	March 3, 2020	RULED
+last_day	Feb. 1, 2021	RULED
+first_month	March 2020	RULED
+last_month	Feb. 2021	RULED
+months_before_election	eight	RULED
+month:2020-03	9	RULED
+month:2020-04	0	RULED
+month:2020-05	0	RULED
+month:2020-06	1	RULED
+month:2020-07	0	RULED
+month:2020-08	1	RULED
+month:2020-09	5	RULED
+month:2020-10	64	RULED
+month:2020-11	51	RULED
+month:2020-12	3	RULED
+month:2021-01	0	RULED
+month:2021-02	2	RULED
+first_month_senders	1	RULED
+first_month_sender	Scully, Brian	RULED
+first_month_answer:no reply on these pages	4	RULED
+first_month_answer:no violation or no action	1	RULED
+first_month_answer:other	1	RULED
+first_month_answer:received, reviewing or escalated	3	RULED
+company:Twitter	83	RULED
+company_span:Twitter	March 2020–Feb. 2021	RULED
+company:Facebook	30	RULED
+company_span:Facebook	March 2020–Feb. 2021	RULED
+company:Google	12	RULED
+company_span:Google	March–Dec. 2020	RULED
+company:Twilio	5	RULED
+company_span:Twilio	Nov. 2020	RULED
+company:Microsoft	4	RULED
+company_span:Microsoft	March–Oct. 2020	RULED
+company:more than one company	2	RULED
+company_span:more than one company	Oct. 2020	RULED
+first_month_day:2020-03-03	1	RULED
+first_month_day:2020-03-13	4	RULED
+first_month_day:2020-03-17	1	RULED
+first_month_day:2020-03-25	3	RULED

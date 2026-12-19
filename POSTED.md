@@ -9,3 +9,4 @@ the repository and its line changes when its picture is posted.
 | `posted/cisa_comics_award_high_school_course_plan_cdc_card_set/` | 3 | not posted when this line was written (2026-12-18, US Central) |
 | `posted/cisa_comics_title_tests_believability_card_set/` | 2 | not posted when this line was written (2026-12-18, US Central) |
 | `posted/cisa_comics_disclaimer_foreign_government_card_set/` | 2 | not posted when this line was written (2026-12-19, US Central) |
+| `posted/cisa_reports_passed_march_2020_card_set/` | 4 | not posted when this line was written (2026-12-19, US Central) |
