@@ -32,8 +32,8 @@ search of the files' text sees the words on these pages. Each folder says under 
 CORRECTED 2026-12-18 (US Central): that count is too low. 463 more pages, all in DHS_Part_41 to DHS_Part_44 (49, 199, 145 and 70
 pages), hold in their text layer only the marks and a handling banner ("Not for Further Distribution // May Contain Personally
 Identifiable, Procurement Sensitive, ..."): they are pictures too, so at least 7,610 pages are pictures, and every page of
-DHS_Part_44 is one. Transcribed by machine so far: the first 7,147 (4,958 of their 4,975 distinct pictures; the service declined
-17) and the 70 of DHS_Part_44; 393 pages of DHS_Part_41, 42 and 43 are not transcribed. A transcription is a lead: a line stands
+DHS_Part_44 is one. Transcribed by machine: the first 7,147 (4,958 of their 4,975 distinct pictures; the service declined
+17) and 454 of the 463; nine pages are not transcribed (DHS_Part_43, file pages 446 to 454). Where a folder here says "393 picture pages of DHS_Part_41 to 43 are not transcribed", that was so when it was written; 384 of them were transcribed later the same night, and a search of them for the words of CISA's notice, for "CDC", and for "high school", "curriculum", "student" and "classroom" found none. A transcription is a lead: a line stands
 on a card only after it was read on the image of its page. A statement in a folder here that "no page" shows something holds for
 the pages read and the pages transcribed.
 
