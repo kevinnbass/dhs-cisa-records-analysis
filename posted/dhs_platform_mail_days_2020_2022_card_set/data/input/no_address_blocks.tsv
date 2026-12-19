@@ -1,0 +1,15 @@
+platform	what	header_blocks
+Facebook or Meta	platform to agency: no recipient with a federal address	94
+Facebook or Meta	to platform: sender field empty or blanked	141
+Facebook or Meta	to platform: sender printed without an address domain	510
+Google or YouTube	platform to agency: no recipient with a federal address	2
+Google or YouTube	to platform: sender field empty or blanked	33
+Google or YouTube	to platform: sender printed without an address domain	98
+Microsoft or LinkedIn	platform to agency: no recipient with a federal address	10
+Microsoft or LinkedIn	to platform: sender field empty or blanked	57
+Microsoft or LinkedIn	to platform: sender printed without an address domain	94
+Nextdoor	to platform: sender printed without an address domain	3
+Twitter	platform to agency: no recipient with a federal address	62
+Twitter	to platform: sender field empty or blanked	91
+Twitter	to platform: sender printed without an address domain	512
+Wikimedia	to platform: sender printed without an address domain	2

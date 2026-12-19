@@ -1,0 +1,231 @@
+id	kind	value	file	page	used_in	rests_on
+Q01	quote_name	Industry/Gov Meeting at Twitter	DHS_Part_03_pp_00910-01363.pdf	376	c7_long_post.txt	the Subject line of the header sent Tuesday, January 21, 2020 10:13:19 AM; the file text; read on the image pages/DHS_Part_03_p-376.png (card 3, cut A)
+Q02	quote_name	Re: Threat Intel	DHS_Part_19_pp_08174-08627.pdf	142	c7_long_post.txt	the Subject line of the header sent 9/28/2020 3:40:01 PM; the file text; read on the image pages/DHS_Part_19_p-142.png
+Q03	quote_name	Re: FW: Case #CIS-MIS000100: misinformation regarding counting of provisional ballots	DHS_Part_01_pp_00001-00455.pdf	119	c7_long_post.txt	the Subject line of the header sent Saturday, October 31, 2020 2:13 PM; the file text; read on the image pages/DHS_Part_01_p-119.png (a forwarded-report thread: header and subject only; the thread is the owner's to read)
+Q04	quote_name	FW: Case #CIS-MIS000124: False claim voting in Ohio and PA and receiving payment	DHS_Part_01_pp_00001-00455.pdf	63	c7_long_post.txt	the Subject line of the header sent Tuesday, November 3, 2020 12:34 PM; the file text; read on the image pages/DHS_Part_01_p-063.png (card 3, cut B; header and subject only)
+Q05	quote_name	AP tweets	DHS_Part_01_pp_00001-00455.pdf	9	c7_long_post.txt	the Subject line of the header sent Wednesday, November 4, 2020 3:18:40 PM; read on the image pages/DHS_Part_01_p-009.png (the text layer prints "AP t weets")
+Q06	quote_name	Meeting Request: Industry and Sector Risk Management Partners	DHS_Part_24_pp_10444-10897.pdf	353	c7_long_post.txt	the Subject line of the header sent 2/18/2022 10:45:34 PM; the file text; read on the image pages/DHS_Part_24_p-353.png (card 4, cut C)
+N01	name	Brian Scully	DHS_Part_03_pp_00910-01363.pdf	376	card 3; c7_long_post.txt	printed "Scully, Brian" with a cisa.dhs.gov address in the To line of the Jan. 21, 2020 header; the same page's signature block prints "Brian Scully / DHS Countering Foreign Interference Task Force"
+N02	name	Matthew Masterson	DHS_Part_03_pp_00910-01363.pdf	376	card 3; c7_long_post.txt	printed "Masterson, Matthew" in the To line of the Jan. 21, 2020 header (his address runs past the cut; on DHS_Part_01 file page 9 the From line prints "Masterson, Matthew" with a cisa.dhs.gov address)
+N03	name	Yoel Roth	DHS_Part_01_pp_00001-00455.pdf	9	c7_long_post.txt	printed "Yoel Roth" with a twitter.com address in the To line of the Nov. 4, 2020 header
+F01	fact	a Twitter address writes to Brian Scully and Matthew Masterson at CISA	DHS_Part_03_pp_00910-01363.pdf	376		From: a twitter.com address; To: Scully, Brian (cisa.dhs.gov); Masterson, Matthew; Sent Tuesday, January 21, 2020
+F02	fact	A Facebook address writes to Scully	DHS_Part_19_pp_08174-08627.pdf	142	c7_long_post.txt	From: an fb.com address; To: Scully, Brian (cisa.dhs.gov); Sent 9/28/2020, the first day of Facebook's longest run (counts.tsv facebook_run_from)
+F03	fact	a Saturday, a Twitter address writes to the agency and its task force list	DHS_Part_01_pp_00001-00455.pdf	119	c7_long_post.txt	From: a twitter.com address; To: a cisa.dhs.gov address; Cc: "CFITF All" at hq.dhs.gov; Sent Saturday, October 31, 2020, the last day of Twitter's longest run (counts.tsv twitter_run_to)
+F04	fact	the task force mailbox at a Homeland Security address writes to three Twitter addresses	DHS_Part_01_pp_00001-00455.pdf	63		From: CFITF at hq.dhs.gov; To: three twitter.com addresses; Sent Tuesday, November 3, 2020 12:34 PM (card 3 shows the printed time; the texts give none)
+F05	fact	Masterson writes from CISA to Yoel Roth at Twitter	DHS_Part_01_pp_00001-00455.pdf	9	c7_long_post.txt	From: Masterson, Matthew (cisa.dhs.gov); To: Yoel Roth (twitter.com); Sent Wednesday, November 4, 2020
+F06	fact	A CISA writer whose name is blanked addresses Facebook, Twitter, Google and Microsoft in one header	DHS_Part_24_pp_10444-10897.pdf	353	c7_long_post.txt	From: a blanked name at cisa.dhs.gov; To: fb.com, twitter.com, google.com and microsoft.com addresses; Sent 2/18/2022 10:45:34 PM
+F07	fact	CFITF	DHS_Part_01_pp_00001-00455.pdf	63	card 3	the name printed in the From line at an hq.dhs.gov address
+F08	fact	DHS_Part_01 to Part_44	record/MANIFEST.tsv		card 1; card 2	the released files are named DHS_Part_01 to DHS_Part_44 (Parts 5 and 6 in two files each) in the set's record/MANIFEST.tsv
+F09	fact	Dec. 18, 2026	record/MANIFEST.tsv		card 1; card 2; card 3; card 4	the release's files were fetched from the Senator's site on 2026-12-18 (MANIFEST.tsv last_modified "Fri, 18 Dec 2026")
+F10	axis	Oct. 1, Oct. 15, Nov. 1, Nov. 15, Nov. 30	calendar			the days marked on the axis of card 2: calendar days of 2020 between Oct. 1 and Nov. 30
+Q07	quote_name	Canceled: [Prep] USG | Industry Call (Monthly)	DHS_Part_28_pp_12260-12713.pdf	74	c7_long_post.txt	the Subject line of the header sent 10/25/2022 4:57:24 PM from a meta.com address (Facebook's last day, counts.tsv facebook_last); read on the image pages/DHS_Part_28_p-074.png at 300 dpi (the text layer prints "USG I Industry"; the image prints a vertical bar); a calendar cancellation (Start 10/26/2022 6:00:00 PM)
+F11	fact	The last, in late October, comes from a Meta address	DHS_Part_28_pp_12260-12713.pdf	74	c7_long_post.txt	From: a blanked name at a meta.com address; Sent 10/25/2022 4:57:24 PM; To: cisa.dhs.gov addresses (Scully, Brian among them); Facebook's last day in days.tsv (counts.tsv facebook_last 2022-10-25); read on the image
+F12	fact	The message opens on Russian-Ukrainian tensions and is signed by CISA's Mis, Dis, and Mal-information (MDM) Team	DHS_Part_24_pp_10444-10897.pdf	353	c7_long_post.txt	the body's first sentence: "As Russian-Ukrainian geopolitical tensions escalate, CISA is looking to convene our industry partners and our critical infrastructure Sector Risk Management Agencies (IT, telecommunications, finance, energy, etc.) to discuss potential risks, response postures, and opportunities for coordination."; the signature: a blanked name, "Mis, Dis, and Mal-information (MDM) Team / Election Security Initiative / National Risk Management Center / Cybersecurity and Infrastructure Security Agency"; read on the image pages/DHS_Part_24_p-353.png at 300 dpi (the whole message stands on that page; file page 354 is another message)
+F13	fact	a meeting request as Russian-Ukrainian tensions escalate, signed by the MDM Team	DHS_Part_24_pp_10444-10897.pdf	353	card 4	card 4's caption (the records owner's words, round 1 check, change 5): the Subject line "Meeting Request: Industry and Sector Risk Management Partners", the first sentence and the signature as in F12; read on the image
+F14	term	Calendar invitations and cancellations between the addresses count as mail.	data/input/rule.txt		card 1; card 2; card 3; card 4	the rule counts every header block with a sender at one side and a recipient at the other, calendar items among them; nine days rest only on a calendar invitation, update or cancellation (LIMITS.md; the records owner's recount, point 4b)
+C.twitter_days	count	92	days.tsv		card 1; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: distinct days, DHS side, either direction, blocks_not_list_mailing > 0
+C.twitter_days_with_lists	count	96	days.tsv			counts.tsv: days.tsv: distinct days, DHS side, either direction, list mailings included
+C.twitter_2020	count	82	days.tsv			counts.tsv: days.tsv: as twitter_days, year 2020
+C.twitter_2021	count	8	days.tsv		card 1; card 2; card 3; card 4	counts.tsv: days.tsv: as twitter_days, year 2021
+C.twitter_2022	count	2	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, year 2022
+C.twitter_first	count	2020-01-21	days.tsv			counts.tsv: days.tsv: first day of twitter_days
+C.twitter_last	count	2022-02-18	days.tsv			counts.tsv: days.tsv: last day of twitter_days
+C.twitter_m2020-01	count	2	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2020-01
+C.twitter_m2020-02	count	5	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2020-02
+C.twitter_m2020-03	count	4	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt	counts.tsv: days.tsv: as twitter_days, month 2020-03
+C.twitter_m2020-04	count	5	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2020-04
+C.twitter_m2020-05	count	6	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2020-05
+C.twitter_m2020-06	count	7	days.tsv		card 3	counts.tsv: days.tsv: as twitter_days, month 2020-06
+C.twitter_m2020-07	count	3	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2020-07
+C.twitter_m2020-08	count	3	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2020-08
+C.twitter_m2020-09	count	9	days.tsv		card 1; card 2; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2020-09
+C.twitter_m2020-10	count	22	days.tsv		card 1; card 4; c7_long_post.txt	counts.tsv: days.tsv: as twitter_days, month 2020-10
+C.twitter_m2020-11	count	14	days.tsv		card 2	counts.tsv: days.tsv: as twitter_days, month 2020-11
+C.twitter_m2020-12	count	2	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2020-12
+C.twitter_m2021-01	count	5	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2021-01
+C.twitter_m2021-02	count	1	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2021-02
+C.twitter_m2021-03	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2021-03
+C.twitter_m2021-04	count	1	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2021-04
+C.twitter_m2021-05	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2021-05
+C.twitter_m2021-06	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2021-06
+C.twitter_m2021-07	count	1	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2021-07
+C.twitter_m2021-08	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2021-08
+C.twitter_m2021-09	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2021-09
+C.twitter_m2021-10	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2021-10
+C.twitter_m2021-11	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2021-11
+C.twitter_m2021-12	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2021-12
+C.twitter_m2022-01	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2022-01
+C.twitter_m2022-02	count	2	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2022-02
+C.twitter_m2022-03	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2022-03
+C.twitter_m2022-04	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2022-04
+C.twitter_m2022-05	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2022-05
+C.twitter_m2022-06	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2022-06
+C.twitter_m2022-07	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2022-07
+C.twitter_m2022-08	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2022-08
+C.twitter_m2022-09	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2022-09
+C.twitter_m2022-10	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as twitter_days, month 2022-10
+C.twitter_weeks	count	36	days.tsv		card 2; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as above, Oct. 1 to Nov. 30, 2020
+C.twitter_run	count	13	days.tsv		card 2	counts.tsv: days.tsv: longest run of consecutive calendar days, as above
+C.twitter_run_from	count	2020-10-19	days.tsv			counts.tsv: days.tsv: first day of that run
+C.twitter_run_to	count	2020-10-31	days.tsv			counts.tsv: days.tsv: last day of that run
+C.twitter_nov3	count	1	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: 1 if Nov. 3, 2020 is a day
+C.twitter_nov4	count	1	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: 1 if Nov. 4, 2020 is a day
+C.facebook_days	count	151	days.tsv		card 1; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: distinct days, DHS side, either direction, blocks_not_list_mailing > 0
+C.facebook_days_with_lists	count	153	days.tsv			counts.tsv: days.tsv: distinct days, DHS side, either direction, list mailings included
+C.facebook_2020	count	86	days.tsv			counts.tsv: days.tsv: as facebook_days, year 2020
+C.facebook_2021	count	26	days.tsv		card 1; card 2; card 3; card 4	counts.tsv: days.tsv: as facebook_days, year 2021
+C.facebook_2022	count	39	days.tsv		c7_long_post.txt	counts.tsv: days.tsv: as facebook_days, year 2022
+C.facebook_first	count	2020-01-28	days.tsv			counts.tsv: days.tsv: first day of facebook_days
+C.facebook_last	count	2022-10-25	days.tsv			counts.tsv: days.tsv: last day of facebook_days
+C.facebook_m2020-01	count	2	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2020-01
+C.facebook_m2020-02	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2020-02
+C.facebook_m2020-03	count	6	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2020-03
+C.facebook_m2020-04	count	4	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt	counts.tsv: days.tsv: as facebook_days, month 2020-04
+C.facebook_m2020-05	count	9	days.tsv		card 1; card 2; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2020-05
+C.facebook_m2020-06	count	11	days.tsv		card 1	counts.tsv: days.tsv: as facebook_days, month 2020-06
+C.facebook_m2020-07	count	8	days.tsv		card 1; card 2; card 3; card 4	counts.tsv: days.tsv: as facebook_days, month 2020-07
+C.facebook_m2020-08	count	7	days.tsv		card 3	counts.tsv: days.tsv: as facebook_days, month 2020-08
+C.facebook_m2020-09	count	9	days.tsv		card 1; card 2; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2020-09
+C.facebook_m2020-10	count	19	days.tsv		card 2	counts.tsv: days.tsv: as facebook_days, month 2020-10
+C.facebook_m2020-11	count	9	days.tsv		card 1; card 2; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2020-11
+C.facebook_m2020-12	count	2	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2020-12
+C.facebook_m2021-01	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2021-01
+C.facebook_m2021-02	count	2	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2021-02
+C.facebook_m2021-03	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2021-03
+C.facebook_m2021-04	count	2	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2021-04
+C.facebook_m2021-05	count	4	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt	counts.tsv: days.tsv: as facebook_days, month 2021-05
+C.facebook_m2021-06	count	3	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2021-06
+C.facebook_m2021-07	count	4	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt	counts.tsv: days.tsv: as facebook_days, month 2021-07
+C.facebook_m2021-08	count	4	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt	counts.tsv: days.tsv: as facebook_days, month 2021-08
+C.facebook_m2021-09	count	3	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2021-09
+C.facebook_m2021-10	count	1	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2021-10
+C.facebook_m2021-11	count	3	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2021-11
+C.facebook_m2021-12	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2021-12
+C.facebook_m2022-01	count	5	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2022-01
+C.facebook_m2022-02	count	8	days.tsv		card 1; card 2; card 3; card 4	counts.tsv: days.tsv: as facebook_days, month 2022-02
+C.facebook_m2022-03	count	11	days.tsv		card 1	counts.tsv: days.tsv: as facebook_days, month 2022-03
+C.facebook_m2022-04	count	8	days.tsv		card 1; card 2; card 3; card 4	counts.tsv: days.tsv: as facebook_days, month 2022-04
+C.facebook_m2022-05	count	3	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2022-05
+C.facebook_m2022-06	count	2	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2022-06
+C.facebook_m2022-07	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2022-07
+C.facebook_m2022-08	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2022-08
+C.facebook_m2022-09	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2022-09
+C.facebook_m2022-10	count	2	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as facebook_days, month 2022-10
+C.facebook_weeks	count	28	days.tsv		card 2	counts.tsv: days.tsv: as above, Oct. 1 to Nov. 30, 2020
+C.facebook_run	count	11	days.tsv		card 1	counts.tsv: days.tsv: longest run of consecutive calendar days, as above
+C.facebook_run_from	count	2020-09-28	days.tsv			counts.tsv: days.tsv: first day of that run
+C.facebook_run_to	count	2020-10-08	days.tsv			counts.tsv: days.tsv: last day of that run
+C.facebook_nov3	count	1	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: 1 if Nov. 3, 2020 is a day
+C.facebook_nov4	count	1	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: 1 if Nov. 4, 2020 is a day
+C.microsoft_days	count	40	days.tsv		card 1; c7_long_post.txt	counts.tsv: days.tsv: distinct days, DHS side, either direction, blocks_not_list_mailing > 0
+C.microsoft_days_with_lists	count	56	days.tsv		card 4	counts.tsv: days.tsv: distinct days, DHS side, either direction, list mailings included
+C.microsoft_2020	count	30	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt	counts.tsv: days.tsv: as microsoft_days, year 2020
+C.microsoft_2021	count	3	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, year 2021
+C.microsoft_2022	count	7	days.tsv		card 3	counts.tsv: days.tsv: as microsoft_days, year 2022
+C.microsoft_first	count	2020-03-13	days.tsv			counts.tsv: days.tsv: first day of microsoft_days
+C.microsoft_last	count	2022-05-20	days.tsv			counts.tsv: days.tsv: last day of microsoft_days
+C.microsoft_m2020-01	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2020-01
+C.microsoft_m2020-02	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2020-02
+C.microsoft_m2020-03	count	1	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2020-03
+C.microsoft_m2020-04	count	5	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2020-04
+C.microsoft_m2020-05	count	6	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2020-05
+C.microsoft_m2020-06	count	2	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2020-06
+C.microsoft_m2020-07	count	4	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2020-07
+C.microsoft_m2020-08	count	2	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2020-08
+C.microsoft_m2020-09	count	1	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2020-09
+C.microsoft_m2020-10	count	6	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2020-10
+C.microsoft_m2020-11	count	3	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2020-11
+C.microsoft_m2020-12	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2020-12
+C.microsoft_m2021-01	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2021-01
+C.microsoft_m2021-02	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2021-02
+C.microsoft_m2021-03	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2021-03
+C.microsoft_m2021-04	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2021-04
+C.microsoft_m2021-05	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2021-05
+C.microsoft_m2021-06	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2021-06
+C.microsoft_m2021-07	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2021-07
+C.microsoft_m2021-08	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2021-08
+C.microsoft_m2021-09	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2021-09
+C.microsoft_m2021-10	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2021-10
+C.microsoft_m2021-11	count	2	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2021-11
+C.microsoft_m2021-12	count	1	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2021-12
+C.microsoft_m2022-01	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2022-01
+C.microsoft_m2022-02	count	3	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2022-02
+C.microsoft_m2022-03	count	2	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2022-03
+C.microsoft_m2022-04	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2022-04
+C.microsoft_m2022-05	count	2	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2022-05
+C.microsoft_m2022-06	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2022-06
+C.microsoft_m2022-07	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2022-07
+C.microsoft_m2022-08	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2022-08
+C.microsoft_m2022-09	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2022-09
+C.microsoft_m2022-10	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as microsoft_days, month 2022-10
+C.microsoft_weeks	count	9	days.tsv		card 1; card 2; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as above, Oct. 1 to Nov. 30, 2020
+C.microsoft_run	count	2	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: longest run of consecutive calendar days, as above
+C.microsoft_run_from	count	2020-04-27	days.tsv			counts.tsv: days.tsv: first day of that run
+C.microsoft_run_to	count	2020-04-28	days.tsv			counts.tsv: days.tsv: last day of that run
+C.microsoft_nov3	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: 1 if Nov. 3, 2020 is a day
+C.microsoft_nov4	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: 1 if Nov. 4, 2020 is a day
+C.google_days	count	30	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt	counts.tsv: days.tsv: distinct days, DHS side, either direction, blocks_not_list_mailing > 0
+C.google_days_with_lists	count	33	days.tsv			counts.tsv: days.tsv: distinct days, DHS side, either direction, list mailings included
+C.google_2020	count	25	days.tsv			counts.tsv: days.tsv: as google_days, year 2020
+C.google_2021	count	2	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, year 2021
+C.google_2022	count	3	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, year 2022
+C.google_first	count	2020-01-28	days.tsv			counts.tsv: days.tsv: first day of google_days
+C.google_last	count	2022-02-22	days.tsv			counts.tsv: days.tsv: last day of google_days
+C.google_m2020-01	count	2	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2020-01
+C.google_m2020-02	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2020-02
+C.google_m2020-03	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2020-03
+C.google_m2020-04	count	1	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2020-04
+C.google_m2020-05	count	1	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2020-05
+C.google_m2020-06	count	2	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2020-06
+C.google_m2020-07	count	1	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2020-07
+C.google_m2020-08	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2020-08
+C.google_m2020-09	count	1	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2020-09
+C.google_m2020-10	count	8	days.tsv		card 1; card 2; card 3; card 4	counts.tsv: days.tsv: as google_days, month 2020-10
+C.google_m2020-11	count	6	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2020-11
+C.google_m2020-12	count	3	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2020-12
+C.google_m2021-01	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2021-01
+C.google_m2021-02	count	1	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2021-02
+C.google_m2021-03	count	1	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2021-03
+C.google_m2021-04	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2021-04
+C.google_m2021-05	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2021-05
+C.google_m2021-06	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2021-06
+C.google_m2021-07	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2021-07
+C.google_m2021-08	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2021-08
+C.google_m2021-09	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2021-09
+C.google_m2021-10	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2021-10
+C.google_m2021-11	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2021-11
+C.google_m2021-12	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2021-12
+C.google_m2022-01	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2022-01
+C.google_m2022-02	count	3	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2022-02
+C.google_m2022-03	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2022-03
+C.google_m2022-04	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2022-04
+C.google_m2022-05	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2022-05
+C.google_m2022-06	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2022-06
+C.google_m2022-07	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2022-07
+C.google_m2022-08	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2022-08
+C.google_m2022-09	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2022-09
+C.google_m2022-10	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: as google_days, month 2022-10
+C.google_weeks	count	14	days.tsv		card 2	counts.tsv: days.tsv: as above, Oct. 1 to Nov. 30, 2020
+C.google_run	count	2	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: longest run of consecutive calendar days, as above
+C.google_run_from	count	2020-10-04	days.tsv			counts.tsv: days.tsv: first day of that run
+C.google_run_to	count	2020-10-05	days.tsv			counts.tsv: days.tsv: last day of that run
+C.google_nov3	count	0	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: 1 if Nov. 3, 2020 is a day
+C.google_nov4	count	1	days.tsv		card 1; card 2; card 3; card 4; c7_long_post.txt; c7_short_post.txt	counts.tsv: days.tsv: 1 if Nov. 4, 2020 is a day
+C.any_weeks	count	44	days.tsv		card 1; card 2	counts.tsv: days.tsv: as any_days, Oct. 1 to Nov. 30, 2020
+C.weeks_len	count	61	days.tsv		card 2	counts.tsv: calendar: days from Oct. 1 to Nov. 30, 2020
+C.twitter_first_text	count	Jan. 21	days.tsv		card 3	counts.tsv: twitter_first written as month and day
+C.twitter_last_text	count	Feb. 18	days.tsv		card 4	counts.tsv: twitter_last written as month and day
+C.twitter_run_from_text	count	Oct. 19	days.tsv		card 2	counts.tsv: twitter_run_from written as month and day
+C.twitter_run_to_text	count	Oct. 31	days.tsv		card 2	counts.tsv: twitter_run_to written as month and day
+C.facebook_first_text	count	Jan. 28	days.tsv			counts.tsv: facebook_first written as month and day
+C.facebook_last_text	count	Oct. 25	days.tsv			counts.tsv: facebook_last written as month and day
+C.facebook_run_from_text	count	Sept. 28	days.tsv			counts.tsv: facebook_run_from written as month and day
+C.facebook_run_to_text	count	Oct. 8	days.tsv			counts.tsv: facebook_run_to written as month and day
+C.microsoft_first_text	count	March 13	days.tsv			counts.tsv: microsoft_first written as month and day
+C.microsoft_last_text	count	May 20	days.tsv			counts.tsv: microsoft_last written as month and day
+C.microsoft_run_from_text	count	April 27	days.tsv			counts.tsv: microsoft_run_from written as month and day
+C.microsoft_run_to_text	count	April 28	days.tsv			counts.tsv: microsoft_run_to written as month and day
+C.google_first_text	count	Jan. 28	days.tsv			counts.tsv: google_first written as month and day
+C.google_last_text	count	Feb. 22	days.tsv			counts.tsv: google_last written as month and day
+C.google_run_from_text	count	Oct. 4	days.tsv			counts.tsv: google_run_from written as month and day
+C.google_run_to_text	count	Oct. 5	days.tsv			counts.tsv: google_run_to written as month and day

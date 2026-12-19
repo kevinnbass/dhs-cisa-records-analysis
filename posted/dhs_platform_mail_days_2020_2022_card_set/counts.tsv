@@ -1,0 +1,207 @@
+count	value	file	page	rests_on
+twitter_days	92	days.tsv		days.tsv: distinct days, DHS side, either direction, blocks_not_list_mailing > 0
+twitter_days_with_lists	96	days.tsv		days.tsv: distinct days, DHS side, either direction, list mailings included
+twitter_2020	82	days.tsv		days.tsv: as twitter_days, year 2020
+twitter_2021	8	days.tsv		days.tsv: as twitter_days, year 2021
+twitter_2022	2	days.tsv		days.tsv: as twitter_days, year 2022
+twitter_first	2020-01-21	days.tsv		days.tsv: first day of twitter_days
+twitter_last	2022-02-18	days.tsv		days.tsv: last day of twitter_days
+twitter_m2020-01	2	days.tsv		days.tsv: as twitter_days, month 2020-01
+twitter_m2020-02	5	days.tsv		days.tsv: as twitter_days, month 2020-02
+twitter_m2020-03	4	days.tsv		days.tsv: as twitter_days, month 2020-03
+twitter_m2020-04	5	days.tsv		days.tsv: as twitter_days, month 2020-04
+twitter_m2020-05	6	days.tsv		days.tsv: as twitter_days, month 2020-05
+twitter_m2020-06	7	days.tsv		days.tsv: as twitter_days, month 2020-06
+twitter_m2020-07	3	days.tsv		days.tsv: as twitter_days, month 2020-07
+twitter_m2020-08	3	days.tsv		days.tsv: as twitter_days, month 2020-08
+twitter_m2020-09	9	days.tsv		days.tsv: as twitter_days, month 2020-09
+twitter_m2020-10	22	days.tsv		days.tsv: as twitter_days, month 2020-10
+twitter_m2020-11	14	days.tsv		days.tsv: as twitter_days, month 2020-11
+twitter_m2020-12	2	days.tsv		days.tsv: as twitter_days, month 2020-12
+twitter_m2021-01	5	days.tsv		days.tsv: as twitter_days, month 2021-01
+twitter_m2021-02	1	days.tsv		days.tsv: as twitter_days, month 2021-02
+twitter_m2021-03	0	days.tsv		days.tsv: as twitter_days, month 2021-03
+twitter_m2021-04	1	days.tsv		days.tsv: as twitter_days, month 2021-04
+twitter_m2021-05	0	days.tsv		days.tsv: as twitter_days, month 2021-05
+twitter_m2021-06	0	days.tsv		days.tsv: as twitter_days, month 2021-06
+twitter_m2021-07	1	days.tsv		days.tsv: as twitter_days, month 2021-07
+twitter_m2021-08	0	days.tsv		days.tsv: as twitter_days, month 2021-08
+twitter_m2021-09	0	days.tsv		days.tsv: as twitter_days, month 2021-09
+twitter_m2021-10	0	days.tsv		days.tsv: as twitter_days, month 2021-10
+twitter_m2021-11	0	days.tsv		days.tsv: as twitter_days, month 2021-11
+twitter_m2021-12	0	days.tsv		days.tsv: as twitter_days, month 2021-12
+twitter_m2022-01	0	days.tsv		days.tsv: as twitter_days, month 2022-01
+twitter_m2022-02	2	days.tsv		days.tsv: as twitter_days, month 2022-02
+twitter_m2022-03	0	days.tsv		days.tsv: as twitter_days, month 2022-03
+twitter_m2022-04	0	days.tsv		days.tsv: as twitter_days, month 2022-04
+twitter_m2022-05	0	days.tsv		days.tsv: as twitter_days, month 2022-05
+twitter_m2022-06	0	days.tsv		days.tsv: as twitter_days, month 2022-06
+twitter_m2022-07	0	days.tsv		days.tsv: as twitter_days, month 2022-07
+twitter_m2022-08	0	days.tsv		days.tsv: as twitter_days, month 2022-08
+twitter_m2022-09	0	days.tsv		days.tsv: as twitter_days, month 2022-09
+twitter_m2022-10	0	days.tsv		days.tsv: as twitter_days, month 2022-10
+twitter_weeks	36	days.tsv		days.tsv: as above, Oct. 1 to Nov. 30, 2020
+twitter_run	13	days.tsv		days.tsv: longest run of consecutive calendar days, as above
+twitter_run_from	2020-10-19	days.tsv		days.tsv: first day of that run
+twitter_run_to	2020-10-31	days.tsv		days.tsv: last day of that run
+twitter_nov3	1	days.tsv		days.tsv: 1 if Nov. 3, 2020 is a day
+twitter_nov4	1	days.tsv		days.tsv: 1 if Nov. 4, 2020 is a day
+facebook_days	151	days.tsv		days.tsv: distinct days, DHS side, either direction, blocks_not_list_mailing > 0
+facebook_days_with_lists	153	days.tsv		days.tsv: distinct days, DHS side, either direction, list mailings included
+facebook_2020	86	days.tsv		days.tsv: as facebook_days, year 2020
+facebook_2021	26	days.tsv		days.tsv: as facebook_days, year 2021
+facebook_2022	39	days.tsv		days.tsv: as facebook_days, year 2022
+facebook_first	2020-01-28	days.tsv		days.tsv: first day of facebook_days
+facebook_last	2022-10-25	days.tsv		days.tsv: last day of facebook_days
+facebook_m2020-01	2	days.tsv		days.tsv: as facebook_days, month 2020-01
+facebook_m2020-02	0	days.tsv		days.tsv: as facebook_days, month 2020-02
+facebook_m2020-03	6	days.tsv		days.tsv: as facebook_days, month 2020-03
+facebook_m2020-04	4	days.tsv		days.tsv: as facebook_days, month 2020-04
+facebook_m2020-05	9	days.tsv		days.tsv: as facebook_days, month 2020-05
+facebook_m2020-06	11	days.tsv		days.tsv: as facebook_days, month 2020-06
+facebook_m2020-07	8	days.tsv		days.tsv: as facebook_days, month 2020-07
+facebook_m2020-08	7	days.tsv		days.tsv: as facebook_days, month 2020-08
+facebook_m2020-09	9	days.tsv		days.tsv: as facebook_days, month 2020-09
+facebook_m2020-10	19	days.tsv		days.tsv: as facebook_days, month 2020-10
+facebook_m2020-11	9	days.tsv		days.tsv: as facebook_days, month 2020-11
+facebook_m2020-12	2	days.tsv		days.tsv: as facebook_days, month 2020-12
+facebook_m2021-01	0	days.tsv		days.tsv: as facebook_days, month 2021-01
+facebook_m2021-02	2	days.tsv		days.tsv: as facebook_days, month 2021-02
+facebook_m2021-03	0	days.tsv		days.tsv: as facebook_days, month 2021-03
+facebook_m2021-04	2	days.tsv		days.tsv: as facebook_days, month 2021-04
+facebook_m2021-05	4	days.tsv		days.tsv: as facebook_days, month 2021-05
+facebook_m2021-06	3	days.tsv		days.tsv: as facebook_days, month 2021-06
+facebook_m2021-07	4	days.tsv		days.tsv: as facebook_days, month 2021-07
+facebook_m2021-08	4	days.tsv		days.tsv: as facebook_days, month 2021-08
+facebook_m2021-09	3	days.tsv		days.tsv: as facebook_days, month 2021-09
+facebook_m2021-10	1	days.tsv		days.tsv: as facebook_days, month 2021-10
+facebook_m2021-11	3	days.tsv		days.tsv: as facebook_days, month 2021-11
+facebook_m2021-12	0	days.tsv		days.tsv: as facebook_days, month 2021-12
+facebook_m2022-01	5	days.tsv		days.tsv: as facebook_days, month 2022-01
+facebook_m2022-02	8	days.tsv		days.tsv: as facebook_days, month 2022-02
+facebook_m2022-03	11	days.tsv		days.tsv: as facebook_days, month 2022-03
+facebook_m2022-04	8	days.tsv		days.tsv: as facebook_days, month 2022-04
+facebook_m2022-05	3	days.tsv		days.tsv: as facebook_days, month 2022-05
+facebook_m2022-06	2	days.tsv		days.tsv: as facebook_days, month 2022-06
+facebook_m2022-07	0	days.tsv		days.tsv: as facebook_days, month 2022-07
+facebook_m2022-08	0	days.tsv		days.tsv: as facebook_days, month 2022-08
+facebook_m2022-09	0	days.tsv		days.tsv: as facebook_days, month 2022-09
+facebook_m2022-10	2	days.tsv		days.tsv: as facebook_days, month 2022-10
+facebook_weeks	28	days.tsv		days.tsv: as above, Oct. 1 to Nov. 30, 2020
+facebook_run	11	days.tsv		days.tsv: longest run of consecutive calendar days, as above
+facebook_run_from	2020-09-28	days.tsv		days.tsv: first day of that run
+facebook_run_to	2020-10-08	days.tsv		days.tsv: last day of that run
+facebook_nov3	1	days.tsv		days.tsv: 1 if Nov. 3, 2020 is a day
+facebook_nov4	1	days.tsv		days.tsv: 1 if Nov. 4, 2020 is a day
+microsoft_days	40	days.tsv		days.tsv: distinct days, DHS side, either direction, blocks_not_list_mailing > 0
+microsoft_days_with_lists	56	days.tsv		days.tsv: distinct days, DHS side, either direction, list mailings included
+microsoft_2020	30	days.tsv		days.tsv: as microsoft_days, year 2020
+microsoft_2021	3	days.tsv		days.tsv: as microsoft_days, year 2021
+microsoft_2022	7	days.tsv		days.tsv: as microsoft_days, year 2022
+microsoft_first	2020-03-13	days.tsv		days.tsv: first day of microsoft_days
+microsoft_last	2022-05-20	days.tsv		days.tsv: last day of microsoft_days
+microsoft_m2020-01	0	days.tsv		days.tsv: as microsoft_days, month 2020-01
+microsoft_m2020-02	0	days.tsv		days.tsv: as microsoft_days, month 2020-02
+microsoft_m2020-03	1	days.tsv		days.tsv: as microsoft_days, month 2020-03
+microsoft_m2020-04	5	days.tsv		days.tsv: as microsoft_days, month 2020-04
+microsoft_m2020-05	6	days.tsv		days.tsv: as microsoft_days, month 2020-05
+microsoft_m2020-06	2	days.tsv		days.tsv: as microsoft_days, month 2020-06
+microsoft_m2020-07	4	days.tsv		days.tsv: as microsoft_days, month 2020-07
+microsoft_m2020-08	2	days.tsv		days.tsv: as microsoft_days, month 2020-08
+microsoft_m2020-09	1	days.tsv		days.tsv: as microsoft_days, month 2020-09
+microsoft_m2020-10	6	days.tsv		days.tsv: as microsoft_days, month 2020-10
+microsoft_m2020-11	3	days.tsv		days.tsv: as microsoft_days, month 2020-11
+microsoft_m2020-12	0	days.tsv		days.tsv: as microsoft_days, month 2020-12
+microsoft_m2021-01	0	days.tsv		days.tsv: as microsoft_days, month 2021-01
+microsoft_m2021-02	0	days.tsv		days.tsv: as microsoft_days, month 2021-02
+microsoft_m2021-03	0	days.tsv		days.tsv: as microsoft_days, month 2021-03
+microsoft_m2021-04	0	days.tsv		days.tsv: as microsoft_days, month 2021-04
+microsoft_m2021-05	0	days.tsv		days.tsv: as microsoft_days, month 2021-05
+microsoft_m2021-06	0	days.tsv		days.tsv: as microsoft_days, month 2021-06
+microsoft_m2021-07	0	days.tsv		days.tsv: as microsoft_days, month 2021-07
+microsoft_m2021-08	0	days.tsv		days.tsv: as microsoft_days, month 2021-08
+microsoft_m2021-09	0	days.tsv		days.tsv: as microsoft_days, month 2021-09
+microsoft_m2021-10	0	days.tsv		days.tsv: as microsoft_days, month 2021-10
+microsoft_m2021-11	2	days.tsv		days.tsv: as microsoft_days, month 2021-11
+microsoft_m2021-12	1	days.tsv		days.tsv: as microsoft_days, month 2021-12
+microsoft_m2022-01	0	days.tsv		days.tsv: as microsoft_days, month 2022-01
+microsoft_m2022-02	3	days.tsv		days.tsv: as microsoft_days, month 2022-02
+microsoft_m2022-03	2	days.tsv		days.tsv: as microsoft_days, month 2022-03
+microsoft_m2022-04	0	days.tsv		days.tsv: as microsoft_days, month 2022-04
+microsoft_m2022-05	2	days.tsv		days.tsv: as microsoft_days, month 2022-05
+microsoft_m2022-06	0	days.tsv		days.tsv: as microsoft_days, month 2022-06
+microsoft_m2022-07	0	days.tsv		days.tsv: as microsoft_days, month 2022-07
+microsoft_m2022-08	0	days.tsv		days.tsv: as microsoft_days, month 2022-08
+microsoft_m2022-09	0	days.tsv		days.tsv: as microsoft_days, month 2022-09
+microsoft_m2022-10	0	days.tsv		days.tsv: as microsoft_days, month 2022-10
+microsoft_weeks	9	days.tsv		days.tsv: as above, Oct. 1 to Nov. 30, 2020
+microsoft_run	2	days.tsv		days.tsv: longest run of consecutive calendar days, as above
+microsoft_run_from	2020-04-27	days.tsv		days.tsv: first day of that run
+microsoft_run_to	2020-04-28	days.tsv		days.tsv: last day of that run
+microsoft_nov3	0	days.tsv		days.tsv: 1 if Nov. 3, 2020 is a day
+microsoft_nov4	0	days.tsv		days.tsv: 1 if Nov. 4, 2020 is a day
+google_days	30	days.tsv		days.tsv: distinct days, DHS side, either direction, blocks_not_list_mailing > 0
+google_days_with_lists	33	days.tsv		days.tsv: distinct days, DHS side, either direction, list mailings included
+google_2020	25	days.tsv		days.tsv: as google_days, year 2020
+google_2021	2	days.tsv		days.tsv: as google_days, year 2021
+google_2022	3	days.tsv		days.tsv: as google_days, year 2022
+google_first	2020-01-28	days.tsv		days.tsv: first day of google_days
+google_last	2022-02-22	days.tsv		days.tsv: last day of google_days
+google_m2020-01	2	days.tsv		days.tsv: as google_days, month 2020-01
+google_m2020-02	0	days.tsv		days.tsv: as google_days, month 2020-02
+google_m2020-03	0	days.tsv		days.tsv: as google_days, month 2020-03
+google_m2020-04	1	days.tsv		days.tsv: as google_days, month 2020-04
+google_m2020-05	1	days.tsv		days.tsv: as google_days, month 2020-05
+google_m2020-06	2	days.tsv		days.tsv: as google_days, month 2020-06
+google_m2020-07	1	days.tsv		days.tsv: as google_days, month 2020-07
+google_m2020-08	0	days.tsv		days.tsv: as google_days, month 2020-08
+google_m2020-09	1	days.tsv		days.tsv: as google_days, month 2020-09
+google_m2020-10	8	days.tsv		days.tsv: as google_days, month 2020-10
+google_m2020-11	6	days.tsv		days.tsv: as google_days, month 2020-11
+google_m2020-12	3	days.tsv		days.tsv: as google_days, month 2020-12
+google_m2021-01	0	days.tsv		days.tsv: as google_days, month 2021-01
+google_m2021-02	1	days.tsv		days.tsv: as google_days, month 2021-02
+google_m2021-03	1	days.tsv		days.tsv: as google_days, month 2021-03
+google_m2021-04	0	days.tsv		days.tsv: as google_days, month 2021-04
+google_m2021-05	0	days.tsv		days.tsv: as google_days, month 2021-05
+google_m2021-06	0	days.tsv		days.tsv: as google_days, month 2021-06
+google_m2021-07	0	days.tsv		days.tsv: as google_days, month 2021-07
+google_m2021-08	0	days.tsv		days.tsv: as google_days, month 2021-08
+google_m2021-09	0	days.tsv		days.tsv: as google_days, month 2021-09
+google_m2021-10	0	days.tsv		days.tsv: as google_days, month 2021-10
+google_m2021-11	0	days.tsv		days.tsv: as google_days, month 2021-11
+google_m2021-12	0	days.tsv		days.tsv: as google_days, month 2021-12
+google_m2022-01	0	days.tsv		days.tsv: as google_days, month 2022-01
+google_m2022-02	3	days.tsv		days.tsv: as google_days, month 2022-02
+google_m2022-03	0	days.tsv		days.tsv: as google_days, month 2022-03
+google_m2022-04	0	days.tsv		days.tsv: as google_days, month 2022-04
+google_m2022-05	0	days.tsv		days.tsv: as google_days, month 2022-05
+google_m2022-06	0	days.tsv		days.tsv: as google_days, month 2022-06
+google_m2022-07	0	days.tsv		days.tsv: as google_days, month 2022-07
+google_m2022-08	0	days.tsv		days.tsv: as google_days, month 2022-08
+google_m2022-09	0	days.tsv		days.tsv: as google_days, month 2022-09
+google_m2022-10	0	days.tsv		days.tsv: as google_days, month 2022-10
+google_weeks	14	days.tsv		days.tsv: as above, Oct. 1 to Nov. 30, 2020
+google_run	2	days.tsv		days.tsv: longest run of consecutive calendar days, as above
+google_run_from	2020-10-04	days.tsv		days.tsv: first day of that run
+google_run_to	2020-10-05	days.tsv		days.tsv: last day of that run
+google_nov3	0	days.tsv		days.tsv: 1 if Nov. 3, 2020 is a day
+google_nov4	1	days.tsv		days.tsv: 1 if Nov. 4, 2020 is a day
+any_weeks	44	days.tsv		days.tsv: as any_days, Oct. 1 to Nov. 30, 2020
+weeks_len	61	days.tsv		calendar: days from Oct. 1 to Nov. 30, 2020
+twitter_first_text	Jan. 21	days.tsv		twitter_first written as month and day
+twitter_last_text	Feb. 18	days.tsv		twitter_last written as month and day
+twitter_run_from_text	Oct. 19	days.tsv		twitter_run_from written as month and day
+twitter_run_to_text	Oct. 31	days.tsv		twitter_run_to written as month and day
+facebook_first_text	Jan. 28	days.tsv		facebook_first written as month and day
+facebook_last_text	Oct. 25	days.tsv		facebook_last written as month and day
+facebook_run_from_text	Sept. 28	days.tsv		facebook_run_from written as month and day
+facebook_run_to_text	Oct. 8	days.tsv		facebook_run_to written as month and day
+microsoft_first_text	March 13	days.tsv		microsoft_first written as month and day
+microsoft_last_text	May 20	days.tsv		microsoft_last written as month and day
+microsoft_run_from_text	April 27	days.tsv		microsoft_run_from written as month and day
+microsoft_run_to_text	April 28	days.tsv		microsoft_run_to written as month and day
+google_first_text	Jan. 28	days.tsv		google_first written as month and day
+google_last_text	Feb. 22	days.tsv		google_last written as month and day
+google_run_from_text	Oct. 4	days.tsv		google_run_from written as month and day
+google_run_to_text	Oct. 5	days.tsv		google_run_to written as month and day

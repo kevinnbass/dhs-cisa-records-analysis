@@ -1,0 +1,18 @@
+cut	strip	page_image	file	page	printed_page	x0	y0	x1	y1	indent	what
+A	1	pages/DHS_Part_03_p-376.png	DHS_Part_03_pp_00910-01363.pdf	376	Page 001634	270	1885	1500	2112	0	the header of a twitter.com writer to Scully and Masterson, Jan. 21, 2020: From, Sent, To, Subject; the body is not shown
+B	1	pages/DHS_Part_01_p-063.png	DHS_Part_01_pp_00001-00455.pdf	63	CISA-000165	120	866	900	924	0	From: CFITF at hq.dhs.gov
+B	2	pages/DHS_Part_01_p-063.png	DHS_Part_01_pp_00001-00455.pdf	63	CISA-000165	120	924	1000	980	0	Sent: Tuesday, November 3, 2020 12:34 PM
+B	3	pages/DHS_Part_01_p-063.png	DHS_Part_01_pp_00001-00455.pdf	63	CISA-000165	120	980	1388	1036	0	To, first part: two twitter.com addresses
+B	4	pages/DHS_Part_01_p-063.png	DHS_Part_01_pp_00001-00455.pdf	63	CISA-000165	1388	980	1890	1036	180	To, second part (re-broken under the first): the third twitter.com address
+B	5	pages/DHS_Part_01_p-063.png	DHS_Part_01_pp_00001-00455.pdf	63	CISA-000165	120	1036	700	1092	0	Cc: CFITF at hq.dhs.gov
+B	6	pages/DHS_Part_01_p-063.png	DHS_Part_01_pp_00001-00455.pdf	63	CISA-000165	120	1092	1020	1150	0	Subject, first part: FW: Case #CIS-MIS000124: False claim
+B	7	pages/DHS_Part_01_p-063.png	DHS_Part_01_pp_00001-00455.pdf	63	CISA-000165	1020	1092	1900	1150	180	Subject, second part (re-broken under the first): voting in Ohio and PA and receiving payment
+C	1	pages/DHS_Part_24_p-353.png	DHS_Part_24_pp_10444-10897.pdf	353	Page 003569	265	336	1032	384	0	From, first part: the label and the blanked name
+C	2	pages/DHS_Part_24_p-353.png	DHS_Part_24_pp_10444-10897.pdf	353	Page 003569	1032	336	1270	384	255	From, second part (re-broken under the first): @cisa.dhs.gov]
+C	3	pages/DHS_Part_24_p-353.png	DHS_Part_24_pp_10444-10897.pdf	353	Page 003569	265	381	885	428	0	Sent: 2/18/2022 10:45:34 PM
+C	4	pages/DHS_Part_24_p-353.png	DHS_Part_24_pp_10444-10897.pdf	353	Page 003569	265	427	1015	474	0	To, first line, cut after its first fb.com address
+C	5	pages/DHS_Part_24_p-353.png	DHS_Part_24_pp_10444-10897.pdf	353	Page 003569	265	474	830	520	0	To, second line, cut after its first twitter.com address
+C	6	pages/DHS_Part_24_p-353.png	DHS_Part_24_pp_10444-10897.pdf	353	Page 003569	265	518	900	565	0	To, third line, cut after its google.com address
+C	7	pages/DHS_Part_24_p-353.png	DHS_Part_24_pp_10444-10897.pdf	353	Page 003569	265	562	940	610	0	To, fourth line, cut after its first microsoft.com address
+C	8	pages/DHS_Part_24_p-353.png	DHS_Part_24_pp_10444-10897.pdf	353	Page 003569	265	694	1081	742	0	Subject, first part: Meeting Request: Industry and Sector
+C	9	pages/DHS_Part_24_p-353.png	DHS_Part_24_pp_10444-10897.pdf	353	Page 003569	1081	694	1500	742	255	Subject, second part (re-broken under the first): Risk Management Partners

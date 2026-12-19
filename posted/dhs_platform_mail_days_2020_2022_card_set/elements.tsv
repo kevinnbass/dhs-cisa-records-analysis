@@ -1,0 +1,98 @@
+element	card	picture	text	claims	source	font	size	x0	y0	x1	y1
+c1.e1	1	card_1_the_months.png	HOMELAND SECURITY RECORDS  ·  DAYS WITH MAIL		card.tsv:kicker	b	70	135	127	1865	179
+c1.e2	1	card_1_the_months.png	1 / 4		label:n_of	b	70	2737.0625	125	2865.0625	186
+c1.e3	1	card_1_the_months.png	The release prints mail between Homeland Security	C.facebook_days C.twitter_days	card.tsv:headline	h	116	135	292	2768	406
+c1.e4	1	card_1_the_months.png	and Facebook on at least 151 different days, and	C.facebook_days C.twitter_days	card.tsv:headline	h	116	135	417	2579	531
+c1.e5	1	card_1_the_months.png	Twitter on at least 92.	C.facebook_days C.twitter_days	card.tsv:headline	h	116	135	542	1256	629
+c1.e6	1	card_1_the_months.png	January 2020 to October 2022, one cell a month, shaded by the number of days that		card.tsv:sub	r	72	135	716	2780	784
+c1.e7	1	card_1_the_months.png	month with e-mail between the agency's addresses and the platform's.		card.tsv:sub	r	72	135	814	2339	881
+c1.e8	1	card_1_the_months.png	DAYS WITH MAIL, MONTH BY MONTH		card.tsv:panel	b	70	135	1020	1364	1081
+c1.e9	1	card_1_the_months.png	Election day, Nov. 3, 2020		card.tsv:extra_1	b	70	572.0896139705883	1140	1382.0896139705883	1205
+c1.e10	1	card_1_the_months.png	Twitter		label:platform	x	76	135	1242	382	1298
+c1.e11	1	card_1_the_months.png	at least 92 days	C.twitter_days	card.tsv:extra_3	b	76	2325.390625	1241	2865.390625	1312
+c1.e12	1	card_1_the_months.png	Facebook or Meta		label:platform	x	76	135	1564	767	1620
+c1.e13	1	card_1_the_months.png	at least 151 days	C.facebook_days	card.tsv:extra_3	b	76	2314.625	1564	2864.625	1634
+c1.e14	1	card_1_the_months.png	Microsoft or LinkedIn		label:platform	x	76	135	1886	876	1942
+c1.e15	1	card_1_the_months.png	at least 40 days	C.microsoft_days	card.tsv:extra_3	b	76	2318.546875	1885	2864.546875	1956
+c1.e16	1	card_1_the_months.png	Google or YouTube		label:platform	x	76	135	2208	792	2279
+c1.e17	1	card_1_the_months.png	at least 30 days	C.google_days	card.tsv:extra_3	b	76	2320.921875	2207	2864.921875	2278
+c1.e18	1	card_1_the_months.png	2020		label:years	b	70	149.0	2498	320.0	2551
+c1.e19	1	card_1_the_months.png	2021		label:years	b	70	1114.6470588235293	2498	1267.6470588235293	2551
+c1.e20	1	card_1_the_months.png	2022		label:years	b	70	2080.2941176470586	2498	2248.2941176470586	2551
+c1.e21	1	card_1_the_months.png	Days with mail in the month:		card.tsv:extra_2	r	70	135	2618	986	2683
+c1.e22	1	card_1_the_months.png	0		label:bins	r	70	1116	2617	1159	2670
+c1.e23	1	card_1_the_months.png	1 to 2		label:bins	r	70	1299	2617	1458	2670
+c1.e24	1	card_1_the_months.png	3 to 5		label:bins	r	70	1598	2617	1775	2670
+c1.e25	1	card_1_the_months.png	6 to 10		label:bins	r	70	1915	2617	2119	2670
+c1.e26	1	card_1_the_months.png	11 or more		label:bins	r	70	2259	2618	2562	2670
+c1.e27	1	card_1_the_months.png	A day counts when the release prints at least one e-mail header dated that day with a		card.tsv:foot_principle	b	70	135	2804	2817	2869
+c1.e28	1	card_1_the_months.png	sender at one side's printed address and a recipient at the other's. A day counts once,		card.tsv:foot_principle	b	70	135	2896	2823	2961
+c1.e29	1	card_1_the_months.png	however many copies print it. Every count is a floor. Calendar invitations and		card.tsv:foot_principle	b	70	135	2988	2528	3053
+c1.e30	1	card_1_the_months.png	cancellations between the addresses count as mail.		card.tsv:foot_principle	b	70	135	3080	1763	3132
+c1.e31	1	card_1_the_months.png	Senator Rand Paul's release of Department of Homeland Security records, Dec. 18, 2026		card.tsv:foot_source	r	70	135	3177	2811	3243
+c1.e32	1	card_1_the_months.png	(text layer of DHS_Part_01 to Part_44). Homeland Security: cisa.dhs.gov and other dhs.gov		card.tsv:foot_source	r	70	135	3263	2859	3335
+c1.e33	1	card_1_the_months.png	addresses. The agency's list mailings to election vendors are left out.		card.tsv:foot_source	r	70	135	3362	2206	3427
+c2.e1	2	card_2_the_election_weeks.png	HOMELAND SECURITY RECORDS  ·  THE ELECTION WEEKS		card.tsv:kicker	b	70	135	127	2055	179
+c2.e2	2	card_2_the_election_weeks.png	2 / 4		label:n_of	b	70	2722.671875	125	2864.671875	186
+c2.e3	2	card_2_the_election_weeks.png	In the 61 days from Oct. 1 to Nov. 30, 2020, the	C.weeks_len C.twitter_weeks	card.tsv:headline	h	116	135	292	2570	406
+c2.e4	2	card_2_the_election_weeks.png	release prints mail between Homeland Security and	C.weeks_len C.twitter_weeks	card.tsv:headline	h	116	135	417	2753	531
+c2.e5	2	card_2_the_election_weeks.png	Twitter on at least 36 of them.	C.weeks_len C.twitter_weeks	card.tsv:headline	h	116	135	542	1681	628
+c2.e6	2	card_2_the_election_weeks.png	One dot a day. A filled dot: at least one e-mail that day between the agency's addresses		card.tsv:sub	r	72	135	716	2861	784
+c2.e7	2	card_2_the_election_weeks.png	and the platform's.		card.tsv:sub	r	72	135	814	710	881
+c2.e8	2	card_2_the_election_weeks.png	DAYS WITH MAIL, OCT. 1 TO NOV. 30, 2020		card.tsv:panel	b	70	135	1020	1511	1081
+c2.e9	2	card_2_the_election_weeks.png	Election day		card.tsv:extra_1	b	70	1440.9107325819673	1140	1827.9107325819673	1205
+c2.e10	2	card_2_the_election_weeks.png	Twitter		label:platform	x	76	135	1242	382	1298
+c2.e11	2	card_2_the_election_weeks.png	36 of 61 days	C.twitter_weeks C.weeks_len	card.tsv:extra_3	b	76	2413.3125	1241	2865.3125	1312
+c2.e12	2	card_2_the_election_weeks.png	13 days in a row, Oct. 19 to Oct. 31	C.twitter_run C.twitter_run_from_text C.twitter_run_to_text	card.tsv:extra_2	b	70	946.8393442622951	1440	1994.839344262295	1505
+c2.e13	2	card_2_the_election_weeks.png	Facebook or Meta		label:platform	x	76	135	1602	767	1658
+c2.e14	2	card_2_the_election_weeks.png	28 of 61 days	C.facebook_weeks C.weeks_len	card.tsv:extra_3	b	76	2415.53125	1601	2864.53125	1672
+c2.e15	2	card_2_the_election_weeks.png	Microsoft or LinkedIn		label:platform	x	76	135	1828	876	1884
+c2.e16	2	card_2_the_election_weeks.png	9 of 61 days	C.microsoft_weeks C.weeks_len	card.tsv:extra_3	b	76	2459.890625	1827	2864.890625	1898
+c2.e17	2	card_2_the_election_weeks.png	Google or YouTube		label:platform	x	76	135	2054	792	2125
+c2.e18	2	card_2_the_election_weeks.png	14 of 61 days	C.google_weeks C.weeks_len	card.tsv:extra_3	b	76	2428.078125	2053	2865.078125	2124
+c2.e19	2	card_2_the_election_weeks.png	Oct. 1		label:axis	b	70	135	2268	308	2320
+c2.e20	2	card_2_the_election_weeks.png	Oct. 15		label:axis	b	70	676.9500512295082	2268	890.9500512295082	2320
+c2.e21	2	card_2_the_election_weeks.png	Nov. 1		label:axis	b	70	1454.9572233606557	2268	1634.9572233606557	2320
+c2.e22	2	card_2_the_election_weeks.png	Nov. 15		label:axis	b	70	2060.788037909836	2268	2281.788037909836	2320
+c2.e23	2	card_2_the_election_weeks.png	Nov. 30		label:axis	b	70	2624.5	2268	2865.5	2321
+c2.e24	2	card_2_the_election_weeks.png	A day counts when the release prints at least one e-mail header dated that day with a		card.tsv:foot_principle	b	70	135	2454	2817	2519
+c2.e25	2	card_2_the_election_weeks.png	sender at one side's printed address and a recipient at the other's. A day counts once,		card.tsv:foot_principle	b	70	135	2546	2823	2611
+c2.e26	2	card_2_the_election_weeks.png	however many copies print it. Every count is a floor. Calendar invitations and		card.tsv:foot_principle	b	70	135	2638	2528	2703
+c2.e27	2	card_2_the_election_weeks.png	cancellations between the addresses count as mail.		card.tsv:foot_principle	b	70	135	2730	1763	2782
+c2.e28	2	card_2_the_election_weeks.png	Senator Rand Paul's release of Department of Homeland Security records, Dec. 18, 2026		card.tsv:foot_source	r	70	135	2827	2811	2893
+c2.e29	2	card_2_the_election_weeks.png	(text layer of DHS_Part_01 to Part_44). Homeland Security: cisa.dhs.gov and other dhs.gov		card.tsv:foot_source	r	70	135	2913	2859	2985
+c2.e30	2	card_2_the_election_weeks.png	addresses. The agency's list mailings to election vendors are left out.		card.tsv:foot_source	r	70	135	3012	2206	3077
+c3.e1	3	card_3_the_headers_2020.png	HOMELAND SECURITY RECORDS  ·  THE HEADERS		card.tsv:kicker	b	70	135	127	1781	179
+c3.e2	3	card_3_the_headers_2020.png	3 / 4		label:n_of	b	70	2720.796875	125	2864.796875	186
+c3.e3	3	card_3_the_headers_2020.png	A day counts when a header prints its date, a sender at		card.tsv:headline	h	116	134	292	2864	406
+c3.e4	3	card_3_the_headers_2020.png	one side and a recipient at the other.		card.tsv:headline	h	116	135	417	1967	530
+c3.e5	3	card_3_the_headers_2020.png	TWO HEADERS FROM 2020, LONG LINES RE-BROKEN, THE DATE MARKED		card.tsv:panel	b	70	135	667	2546	728
+c3.e6	3	card_3_the_headers_2020.png	A twitter.com writer whose name is blanked to Brian Scully at cisa.dhs.gov and Matthew		card.tsv:cut_label_1	r	70	135	1335	2784	1401
+c3.e7	3	card_3_the_headers_2020.png	Masterson, Tuesday, Jan. 21, 2020. DHS_Part_03, page 376 of the file, printed Page		card.tsv:cut_label_1	r	70	135	1426	2655	1492
+c3.e8	3	card_3_the_headers_2020.png	001634.		card.tsv:cut_label_1	r	70	135	1517	385	1570
+c3.e9	3	card_3_the_headers_2020.png	CFITF at hq.dhs.gov to three twitter.com addresses, election day, Tuesday, Nov. 3, 2020.		card.tsv:cut_label_2	r	70	135	2754	2796	2820
+c3.e10	3	card_3_the_headers_2020.png	DHS_Part_01, page 63 of the file, printed CISA-000165.		card.tsv:cut_label_2	r	70	135	2845	1807	2911
+c3.e11	3	card_3_the_headers_2020.png	A day counts when the release prints at least one e-mail header dated that day with a		card.tsv:foot_principle	b	70	135	3027	2817	3092
+c3.e12	3	card_3_the_headers_2020.png	sender at one side's printed address and a recipient at the other's. A day counts once,		card.tsv:foot_principle	b	70	135	3119	2823	3184
+c3.e13	3	card_3_the_headers_2020.png	however many copies print it. Every count is a floor. Calendar invitations and		card.tsv:foot_principle	b	70	135	3211	2528	3276
+c3.e14	3	card_3_the_headers_2020.png	cancellations between the addresses count as mail.		card.tsv:foot_principle	b	70	135	3303	1763	3355
+c3.e15	3	card_3_the_headers_2020.png	Senator Rand Paul's release of Department of Homeland Security records, Dec. 18, 2026.		card.tsv:foot_source	r	70	135	3400	2824	3466
+c3.e16	3	card_3_the_headers_2020.png	The pages are the release's own pixels at 300 dpi; the names and addresses blanked are		card.tsv:foot_source	r	70	135	3492	2818	3558
+c3.e17	3	card_3_the_headers_2020.png	blanked in the release.		card.tsv:foot_source	r	70	135	3585	811	3637
+c4.e1	4	card_4_the_header_2022.png	HOMELAND SECURITY RECORDS  ·  2022		card.tsv:kicker	b	70	135	127	1476	180
+c4.e2	4	card_4_the_header_2022.png	4 / 4		label:n_of	b	70	2718.609375	125	2864.609375	186
+c4.e3	4	card_4_the_header_2022.png	On Feb. 18, 2022, one header from a cisa.dhs.gov		card.tsv:headline	h	116	135	292	2631	408
+c4.e4	4	card_4_the_header_2022.png	address lists Facebook, Twitter, Google and Microsoft		card.tsv:headline	h	116	135	417	2852	533
+c4.e5	4	card_4_the_header_2022.png	addresses together.		card.tsv:headline	h	116	135	542	1101	658
+c4.e6	4	card_4_the_header_2022.png	THE HEADER, ITS LINES CUT AT THE RIGHT, THE DATE MARKED		card.tsv:panel	b	70	135	792	2208	853
+c4.e7	4	card_4_the_header_2022.png	A cisa.dhs.gov writer whose name is blanked to fb.com, twitter.com, google.com and		card.tsv:cut_label_1	r	70	135	2522	2686	2587
+c4.e8	4	card_4_the_header_2022.png	microsoft.com addresses, Feb. 18, 2022: a meeting request as Russian-Ukrainian tensions		card.tsv:cut_label_1	r	70	135	2612	2846	2678
+c4.e9	4	card_4_the_header_2022.png	escalate, signed by the MDM Team. DHS_Part_24, page 353 of the file, printed Page		card.tsv:cut_label_1	r	70	135	2703	2683	2769
+c4.e10	4	card_4_the_header_2022.png	003569.		card.tsv:cut_label_1	r	70	135	2794	398	2847
+c4.e11	4	card_4_the_header_2022.png	A day counts when the release prints at least one e-mail header dated that day with a		card.tsv:foot_principle	b	70	135	2976	2817	3041
+c4.e12	4	card_4_the_header_2022.png	sender at one side's printed address and a recipient at the other's. A day counts once,		card.tsv:foot_principle	b	70	135	3068	2823	3133
+c4.e13	4	card_4_the_header_2022.png	however many copies print it. Every count is a floor. Calendar invitations and		card.tsv:foot_principle	b	70	135	3160	2528	3225
+c4.e14	4	card_4_the_header_2022.png	cancellations between the addresses count as mail.		card.tsv:foot_principle	b	70	135	3252	1763	3304
+c4.e15	4	card_4_the_header_2022.png	Senator Rand Paul's release of Department of Homeland Security records, Dec. 18, 2026.		card.tsv:foot_source	r	70	135	3349	2824	3415
+c4.e16	4	card_4_the_header_2022.png	The pages are the release's own pixels at 300 dpi; the names and addresses blanked are		card.tsv:foot_source	r	70	135	3441	2818	3507
+c4.e17	4	card_4_the_header_2022.png	blanked in the release.		card.tsv:foot_source	r	70	135	3534	811	3586

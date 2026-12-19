@@ -1,0 +1,23 @@
+RECORD E: how a day was counted (R-349; Senator Paul's DHS release of Dec. 18, 2026). Text layer finds and counts; page images check.
+
+START: record B's headers.tsv (8,420 e-mail header blocks of the text layer; one row a printed block: From, To, Cc, Sent, Subject as printed, file, page in the file). Read only. Record B's parser and its limits stand (a block is cut after 25 lines, so a very long To list can lose later recipients and its Subject; a block whose From line is on the page before is not counted).
+
+THE UNIT: a calendar day on which the release prints at least one header block whose sender is at one side's printed address domain and whose To or Cc holds an address at the other side's domain. The day is the date the Sent (or Date) line prints, with no time-zone change. A day counts once however many blocks, copies or pages print mail for it, so reply-chain copies cannot inflate it. Every count is a floor ("at least").
+
+SIDES, from the printed address only (scripts/days.py list R; a key is matched in the field with spaces removed and counts only where it stands in an address: an @ within 30 characters before it, a dot in the key itself, or a dot-domain right after it; a name alone counts for no side):
+- platforms: Facebook or Meta (facebook, fb.com, meta.com, instagram), Twitter, Google or YouTube (google, youtube; NOT googlegroups.com, a list host), Microsoft or LinkedIn, Amazon, Reddit, Pinterest, Wikimedia, Nextdoor, TikTok (none found), others listed. OCR spellings such as fb.corn, twitter corn, rnicrosoft are included.
+- (a) the Department of Homeland Security: cisa.dhs.gov and its OCR spellings (cisa,dhs; isa.dhs; cisa.dbs), associates.cisa.dhs.gov, and every other dhs.gov address (hq.dhs.gov, the Countering Foreign Influence Task Force, usss.dhs.gov ...), including the OCR spellings dhs.goy and dhs,gov. hhs.gov is NOT DHS.
+- (b) any other federal agency, kept apart: fbi.gov, state.gov, nsa.gov, usdoj.gov, eac.gov, .mil, dni.gov / odni.gov, uspis.gov, treasury.gov, fec.gov, eop.gov, nist.gov, hhs.gov.
+- SENDER: the first organisation in the From field. "X on behalf of Y": Y. An automated sender (Google Calendar, a "(via Google Docs)" notice, noreply, mailer-daemon) is no side unless it prints on whose behalf it sends (found by the image checks: sample cell 26 and picture page Part 44 p.206).
+- DIRECTION: platform to agency = sender at a platform, a To or Cc at DHS (or other federal). Agency to platform = sender at DHS (or other federal), a To or Cc at a platform. Either direction = the union of the two.
+- LEFT OUT (counts for no side, so every count is a floor): names printed without an address (most CISA staff in the Exchange print, "Scully, Brian [/O=EXCHANGELABS/...]"), fields blanked by the release. Per platform, the blocks so left out are in no_address_blocks.tsv and counts.tsv section 0.
+
+DATES (scripts/days.py day_of): formats M/D/YYYY, Month D, YYYY, D Mon YYYY. Where the sent line prints a weekday it must agree with the date, else the block is left out. A damaged month-name date is repaired only when exactly one repair (spaces inside the word removed; O, S, I, l read as digits beside digits; a doubled day; an l read as 1 before the day) fits the printed weekday ("repaired (printed weekday confirms)"); a numeric date with a non-digit sign where the first slash stands (9j28/2020) is read as a slash. Years outside 2018-2024, unparsed dates and weekday mismatches are left out and listed (dates_left_out.tsv: 233 platform-federal blocks). No date was taken from an image.
+
+LIST MAILINGS: a block whose To and Cc print 10 or more different address domains (CISA's Election Infrastructure lists to election vendors reach amazon.com and microsoft.com addresses: sample cells 1-4). Counted in section 1; counted out in section 1b.
+
+BUSIEST DAYS: most distinct (sender organisation, printed hh:mm) pairs that day, DHS side, either direction; ties by blocks. Subjects as the text layer prints them (leads; a quotation is read on the image), OCR variants merged when 85% alike. No private person's name or account is typed; none appeared in these subject lines.
+
+PICTURE PAGES (part 5): the owner's transcriptions (ocr/batch_release, 4,975 pages; leads only) parsed by the same parser and rules; days the text layer lacks are listed in picture_page_new_days.tsv and counted in NO floor.
+
+CHECKS: 40 (platform, day) cells drawn by a seeded script (scripts/sample40.py, seed 20261218), each proof page rendered at 110 dpi and the header read on the image (sample_40.tsv). 20 picture pages drawn by scripts/picture_sample.py (seed 20261219) and read on the image. Controls in controls.txt.
