@@ -1,4 +1,5 @@
 card	picture	kind	width	height	scale_of_the_cut	bars_before_all_other
 1	card_1_the_count.png	count	3000	3174		6 6 8
 2	card_2_what_the_companies_answered.png	count	3000	2346		6 6 8
-3	card_3_one_e-mail_on_its_page.png	cut	3000	3737	1.12	
+3	card_3_twitters_two_answers.png	cut	3000	3592	2.45	
+4	card_4_the_e-mail_and_its_notice.png	cut	3000	3746	1.71	

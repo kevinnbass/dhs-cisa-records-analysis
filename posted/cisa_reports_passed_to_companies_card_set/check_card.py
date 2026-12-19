@@ -2,6 +2,7 @@
 """check_card.py: the checks of this card set (CHECKS.md). Reads only this folder; writes nothing.
 
   python3 -I -B check_card.py              # one line a check, last line `<n> failures`; exit 0 only with 0 failures
+  python3 -I -B check_card.py --measure    # prints the phone-width measure of every line of the cuts (c12)
   python3 -I -B check_card.py --control    # plants a fault of each kind in a copy held in memory; each must be reported
 Needs Python 3 with Pillow and numpy."""
 import copy, csv, hashlib, json, os, re, sys
@@ -99,13 +100,14 @@ def checks(S):
                 bad.append(f"{e['element']} number {n} not a count")
     F.append(('c5', bad))
     # c6 and c7
-    bad, rows_drawn = [], set()
+    bad, rows_drawn, covered = [], set(), {}
     pages_img = {}
     for l in S['layout']:
         if l['kind'] != 'piece': continue
         m = re.match(r'(\S+) row=(\S+) part=(\d+) box=(\d+),(\d+),(\d+),(\d+) scale=([\d.]+) mark=(\w+)', l['detail'])
         img, row, part, x0, y0, x1, y1, sc, mark = m.groups()
-        rows_drawn.add(row)
+        rows_drawn.add((l['card'], row))
+        covered.setdefault((l['card'], row), []).append((int(x0), int(y0), int(x1), int(y1)))
         if img not in pages_img: pages_img[img] = Image.open(os.path.join(HERE, img)).convert('RGB')
         X0, Y0, X1, Y1 = (int(l[k]) for k in ('x0', 'y0', 'x1', 'y1'))
         reg = pages_img[img].crop((int(x0), int(y0), int(x1), int(y1))).resize((X1 - X0, Y1 - Y0), Image.LANCZOS)
@@ -118,8 +120,25 @@ def checks(S):
             if not (drawn.shape == a.shape and mark == 'yes' and (np.abs(drawn[:-2] - a[:-2]) > 0).sum() == 0):
                 bad.append(f'piece {row} part {part} differs from its page region')
     F.append(('c6', bad))
-    need = {r['row'] for r in S['cut_rows'] if r['block'] in NOTICE_BLOCKS}
-    F.append(('c7', sorted(need - rows_drawn) + ([] if need else ['no notice rows in cut_rows.tsv'])))
+    # c7: every row named for a card is drawn on it; the card that shows the forward (block F) shows the notice (blocks H, I, J) whole
+    need = {(r['card'], r['row']) for r in S['cut_rows']}
+    fwd = {r['card'] for r in S['cut_rows'] if r['block'] in ('F', 'G')}
+    notice = {(c, b) for c in fwd for b in NOTICE_BLOCKS}
+    have_blocks = {(r['card'], r['block']) for r in S['cut_rows']}
+    F.append(('c7', sorted(map(str, need - rows_drawn)) + sorted(map(str, notice - have_blocks)) + ([] if fwd else ['no forward rows in cut_rows.tsv'])))
+    # c11: re-breaking a row loses no ink: every dark column of the row stands in one of its pieces, and in one only
+    bad = []
+    for r in S['cut_rows']:
+        img = pages_img.get(r['page_image'])
+        if img is None: bad.append(f"{r['row']} page not drawn"); continue
+        x0, y0, x1, y1 = (int(r[k]) for k in ('x0', 'y0', 'x1', 'y1'))
+        ink = np.flatnonzero((np.asarray(img.convert('L').crop((x0, y0, x1, y1))) < card.INK_LEVEL).any(0)) + x0
+        pcs = covered.get((r['card'], r['row']), [])
+        n = sum(((ink >= a) & (ink < c)).astype(int) for a, b, c, d in pcs) if pcs else np.zeros(len(ink), int)
+        if (n != 1).any() or any(b > y0 or d < y1 for a, b, c, d in pcs): bad.append(f"{r['row']}: {int((n != 1).sum())} columns of ink not drawn once")
+    F.append(('c11', bad))
+    # c12: at 390 wide every line of a cut stands 11 pixels or more from the next, baseline to baseline, and its letters' x-height is 5 or more
+    F.append(('c12', [m['say'] for m in phone_measure(S['layout'], S['cut_rows'], S['pix'], {c['card']: c['picture'] for c in S['cards']}) if not m['ok']]))
     # c8
     F.append(('c8', [f'{f}: {m.group(0)}' for f, t in S['texts'].items() if f != 'check_card.py' for m in PRIVATE.finditer(t)]))
     # c9
@@ -127,6 +146,42 @@ def checks(S):
     # c10
     F.append(('c10', [c['picture'] for c in S['cards'] if S['pix'][c['picture']].shape[0] > 1.25 * S['pix'][c['picture']].shape[1]]))
     return F
+
+
+PHONE, MIN_PITCH, MIN_XHEIGHT = 390 / 3000, 11.0, 5.0
+
+
+def phone_measure(layout, cut_rows, pix, picture_of):
+    """One dict a piece of a cut: its x-height (the commonest height of the letters that stand on the baseline, read on the
+    drawn picture) and the distance from its baseline to the nearest baseline below it, both in pixels at 390 wide."""
+    base = {r['row']: int(r['baseline']) for r in cut_rows}
+    P = []
+    for l in layout:
+        if l['kind'] != 'piece' or not any(f'row={r} ' in l['detail'] for r in base): continue   # a row missing from the table is c7's to report
+        row, y0, sc = re.search(r'row=(\S+) ', l['detail']).group(1), int(re.search(r'box=\d+,(\d+)', l['detail']).group(1)), float(re.search(r'scale=([\d.]+)', l['detail']).group(1))
+        P.append(dict(card=l['card'], row=row, part=re.search(r'part=(\d+)', l['detail']).group(1), x0=int(l['x0']), y0=int(l['y0']), x1=int(l['x1']), y1=int(l['y1']), b=int(l['y0']) + (base[row] - y0) * sc))
+    out = []
+    for p in P:
+        a = pix[picture_of[p['card']]][p['y0']:p['y1'] - 3, p['x0']:p['x1']].astype(int)   # without the last rows, where an underline may stand
+        ink = a.sum(2) < 3 * card.INK_LEVEL
+        cols = ink.any(0); ed = np.flatnonzero(np.diff(np.concatenate([[0], cols.astype(int), [0]])))
+        hs = []
+        for s, e in zip(ed[::2], ed[1::2]):
+            ys = np.flatnonzero(ink[:, s:e].any(1)); foot = p['y0'] + ys[-1] + 1
+            h = ys[-1] + 1 - ys[0]
+            if abs(foot - p['b']) <= 5 and h >= 20 and e - s >= 12: hs.append(h)
+        # the x-height is the lowest of the two heights letters come in: the commonest height among the lower half of the spread
+        x = 0.0
+        if hs:
+            mid = (min(hs) + max(hs)) / 2 if max(hs) > 1.25 * min(hs) else max(hs) + 1
+            x = float(np.median([h for h in hs if h <= mid]))
+        nxt = [q['b'] for q in P if q['card'] == p['card'] and q['b'] > p['b'] + 20]
+        pitch = (min(nxt) - p['b']) * PHONE if nxt else None
+        xh = x * PHONE
+        ok = xh >= MIN_XHEIGHT and (pitch is None or pitch >= MIN_PITCH)
+        out.append(dict(card=p['card'], row=p['row'], part=p['part'], pitch=pitch, xheight=xh, ok=ok, letters=len(hs),
+                        say=f"card {p['card']} {p['row']}.{p['part']}: {'-' if pitch is None else f'{pitch:.1f}'} to the next line, x-height {xh:.2f}"))
+    return out
 
 
 def report(F, quiet=False):
@@ -140,7 +195,8 @@ def report(F, quiet=False):
 def control(S):
     plants = []
     def plant(name, check, f):
-        T = copy.deepcopy(S); f(T); got = dict(checks(T))[check]
+        T = {k: dict(v) if k == 'pix' else copy.deepcopy(v) for k, v in S.items()}; f(T);   # the pictures are shared; a plant that changes one copies it first
+        got = dict(checks(T))[check]
         plants.append((name, bool(got)))
     plant('a sha line that does not hold', 'c1', lambda T: T['sums'].append(['0' * 64, 'LIMITS.md']))
     plant('a count changed', 'c2', lambda T: T['counts'][0].__setitem__('value', str(int(T['counts'][0]['value']) + 1)))
@@ -149,9 +205,20 @@ def control(S):
     plant('a drawn number not a count', 'c5', lambda T: [e.__setitem__('text', '103') for e in T['elements'] if e['source'] == 'count:emails'][:1])
     def px(T):
         l = [l for l in T['layout'] if l['kind'] == 'piece'][3]
-        T['pix'][[c['picture'] for c in T['cards'] if c['kind'] == 'cut'][0]][int(l['y0']) + 5, int(l['x0']) + 5] = [255, 0, 0]
+        p = [c['picture'] for c in T['cards'] if c['kind'] == 'cut'][0]
+        T['pix'][p] = T['pix'][p].copy(); T['pix'][p][int(l['y0']) + 5, int(l['x0']) + 5] = [255, 0, 0]
     plant('a pixel of a piece changed', 'c6', px)
     plant('a row of the notice left out', 'c7', lambda T: T.__setitem__('layout', [l for l in T['layout'] if 'row=R15 ' not in l['detail']]))
+    plant('a paragraph of the notice left out of the table', 'c7', lambda T: T.__setitem__('cut_rows', [r for r in T['cut_rows'] if r['block'] != 'J']))
+    plant('a part of a re-broken row left out', 'c11', lambda T: T.__setitem__('layout', [l for l in T['layout'] if 'row=R17 part=2 ' not in l['detail']]))
+    def small(T):   # card 4 as if it were drawn at seven tenths of its size
+        p = [c['picture'] for c in T['cards'] if c['card'] == '4'][0]
+        im = Image.fromarray(T['pix'][p]); T['pix'][p] = np.asarray(im.resize((im.width * 7 // 10, im.height * 7 // 10), Image.LANCZOS))
+        for l in T['layout']:
+            if l['card'] == '4' and l['kind'] == 'piece':
+                for k in ('x0', 'y0', 'x1', 'y1'): l[k] = str(round(int(l[k]) * 0.7))
+                l['detail'] = re.sub(r'scale=([\d.]+)', lambda m: f'scale={float(m.group(1)) * 0.7:.4f}', l['detail'])
+    plant('a cut too small to read at 390 wide', 'c12', small)
     plant('a reported post in a table', 'c8', lambda T: T['texts'].__setitem__('data/x.tsv', 'https://twitter.com/someone/status/1333885769493131269'))
     plant('a page image sha changed', 'c9', lambda T: T['pages'][0].__setitem__('sha256_of_the_image', '0' * 64))
     plant('a picture too tall', 'c10', lambda T: T['pix'].__setitem__(T['cards'][0]['picture'], np.zeros((3800, 3000, 3), np.uint8)))
@@ -165,6 +232,9 @@ if __name__ == '__main__':
     S = load()
     if '--control' in sys.argv:
         sys.exit(1 if control(S) else 0)
+    if '--measure' in sys.argv:
+        for m in phone_measure(S['layout'], S['cut_rows'], S['pix'], {c['card']: c['picture'] for c in S['cards']}): print(m['say'], 'ok' if m['ok'] else 'TOO SMALL')
+        sys.exit(0)
     n = report(checks(S))
     print(f'{n} failures')
     sys.exit(1 if n else 0)

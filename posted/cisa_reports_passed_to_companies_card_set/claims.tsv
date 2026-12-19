@@ -3,9 +3,9 @@ Q01	quote_whole	This tweet has been actioned for misinformation.	DHS_Part_02_pp_
 Q01.1	quote_piece	This tweet has been actioned for misinformation.	DHS_Part_02_pp_00456-00909.pdf	52		the file text of the page
 Q02	quote_whole	Quick update. This was a false positive, with accurate information. The tweet and the account have been reinstated.	DHS_Part_02_pp_00456-00909.pdf	52	card 3 sub and cut (marked); long post; short post (second sentence)	read on the page image pages/DHS_Part_02_p-052.png (Twitter message, Sent: 11/4/2020 5:06:53 AM)
 Q02.1	quote_piece	Quick update. This was a false positive, with accurate information. The tweet and the account have been reinstated.	DHS_Part_02_pp_00456-00909.pdf	52		the file text of the page
-Q03	quote_whole	Please see the below report from GA.	DHS_Part_02_pp_00456-00909.pdf	52	card 3 headline (its last words) and cut (marked)	read on the page image pages/DHS_Part_02_p-052.png (under "On Tue, Nov 3, 2020 at 8:22 PM CFITF ... wrote:")
+Q03	quote_whole	Please see the below report from GA.	DHS_Part_02_pp_00456-00909.pdf	52	card 3 headline; card 4 cut (marked)	read on the page image pages/DHS_Part_02_p-052.png (under "On Tue, Nov 3, 2020 at 8:22 PM CFITF ... wrote:")
 Q03.1	quote_piece	Please see the below report from GA.	DHS_Part_02_pp_00456-00909.pdf	52		the file text of the page
-Q04	quote_whole	CISA affirms that it neither has nor seeks the ability to remove or edit what information is made available on social media platforms.	DHS_Part_02_pp_00456-00909.pdf	53	long post; card 3 cut	read on the page image pages/DHS_Part_02_p-053.png (the notice of the 8:22 PM forward, run on from file page 52)
+Q04	quote_whole	CISA affirms that it neither has nor seeks the ability to remove or edit what information is made available on social media platforms.	DHS_Part_02_pp_00456-00909.pdf	53	long post; card 4 headline and cut	read on the page image pages/DHS_Part_02_p-053.png (the notice of the 8:22 PM forward, run on from file page 52)
 Q04.1	quote_piece	CISA affirms that it neither has nor seeks the ability to remove or edit what information is made available on social media platforms.	DHS_Part_02_pp_00456-00909.pdf	53		the file text of the page
 Q05	quote_whole	As a reminder, I can't (and will not) ask you to take a specific actions related to this report.	DHS_Part_04_pp_01364-01817.pdf	51	long post	read on the page image pages/DHS_Part_04_p-051.png (Scully, "On Fri, Aug 21, 2020 at 12:29 PM"); the image prints "a specific actions"; the file text reads "action s"
 Q05.1	quote_piece	As a reminder, I can't (and will not) ask you to take a specific action	DHS_Part_04_pp_01364-01817.pdf	51		the file text of the page
@@ -14,7 +14,7 @@ Q06	quote_whole	Oh sure. Yes, we removed the Tweet from the service.	DHS_Part_04
 Q06.1	quote_piece	Oh sure. Yes, we removed the Tweet from the service.	DHS_Part_04_pp_01364-01817.pdf	50		the file text of the page
 Q07	quote_whole	Our team concluded that the Tweet was not in violation of our Civic Integrity Policy.	DHS_Part_01_pp_00001-00455.pdf	342	long post	read on the page image pages/DHS_Part_01_p-342.png (Twitter, Sent: 10/27/2020 4:38:48 PM)
 Q07.1	quote_piece	Our team concluded that the Tweet was not in violation of our Civic Integrity Policy.	DHS_Part_01_pp_00001-00455.pdf	342		the file text of the page
-D01	fact	Election night, Nov. 3, 2020: the CFITF mailbox forwards the Georgia report to Twitter; Twitter's replies quote the forward as sent at 8:22 PM, which is Twitter's clock	DHS_Part_02_pp_00456-00909.pdf	52	card 3 headline; long post	read on pages/DHS_Part_02_p-052.png
+D01	fact	Election night, Nov. 3, 2020: the CFITF mailbox forwards the Georgia report to Twitter; Twitter's replies quote the forward as sent at 8:22 PM, which is Twitter's clock	DHS_Part_02_pp_00456-00909.pdf	52	card 3 headline; card 4 cut; long post	read on pages/DHS_Part_02_p-052.png
 D01.1	quote_piece	On Tue, Nov 3, 2020 at 8:22 PM CFITF	DHS_Part_02_pp_00456-00909.pdf	52		the file text of the page
 D02	fact	Thirty-one minutes later Twitter answers: its Sent line prints 8:53:42 PM, between the forward (quoted as 8:22 PM) and the mailbox's thanks (quoted as 8:56 PM), all three printed by the same Twitter client, so on one clock	DHS_Part_02_pp_00456-00909.pdf	52	card 3 headline; long post	read on pages/DHS_Part_02_p-052.png
 D02.1	quote_piece	Sent: Tuesday, November 3, 2020 8:53:42 PM	DHS_Part_02_pp_00456-00909.pdf	52		the file text of the page
@@ -25,8 +25,16 @@ D04.1	quote_piece	On Tue, Nov 3, 2020 at 8:56 PM CFITF	DHS_Part_02_pp_00456-0090
 D04.2	quote_piece	Thank you for updating with your response.	DHS_Part_02_pp_00456-00909.pdf	52		the file text of the page
 D05	fact	the report: when polls close in Spalding County, Georgia, sent by the Georgia Secretary of State's office (sos.ga.gov)	DHS_Part_02_pp_00456-00909.pdf	52	long post	read on pages/DHS_Part_02_p-052.png (subject) and file page 53 (the sender's address ends sos.ga.gov)
 D05.1	quote_piece	inaccurate time when polls close in Spalding County, GA	DHS_Part_02_pp_00456-00909.pdf	52		the file text of the page
-D06	fact	printed page number of file page 52	DHS_Part_02_pp_00456-00909.pdf	52	card 3 sub	printed in the page foot of pages/DHS_Part_02_p-052.png
+D06	fact	printed page number of file page 52	DHS_Part_02_pp_00456-00909.pdf	52	card 3 sub; card 4 sub	printed in the page foot of pages/DHS_Part_02_p-052.png
 D06.1	quote_piece	Page 000678	DHS_Part_02_pp_00456-00909.pdf	52		the file text of the page
+D11	fact	printed page number of file page 53	DHS_Part_02_pp_00456-00909.pdf	53	card 4 sub	printed in the page foot of pages/DHS_Part_02_p-053.png
+D11.1	quote_piece	Page 000679	DHS_Part_02_pp_00456-00909.pdf	53		the file text of the page
+D12	fact	CISA's notice on the forward stands whole on card 4: three paragraphs, the first on file page 52 (the second and third: D13)	DHS_Part_02_pp_00456-00909.pdf	52	card 4 cut (LIMITS.md gives the words)	read on pages/DHS_Part_02_p-052.png
+D12.1	quote_piece	is not the originator of this information	DHS_Part_02_pp_00456-00909.pdf	52		the file text of the page
+D12.2	quote_piece	law enforcement or intelligence agencies	DHS_Part_02_pp_00456-00909.pdf	52		the file text of the page
+D13	fact	the second and third paragraphs of CISA's notice on the forward	DHS_Part_02_pp_00456-00909.pdf	53	card 4 cut (LIMITS.md gives the words)	read on pages/DHS_Part_02_p-053.png
+D13.1	quote_piece	CISA makes no recommendations about how the information it is sharing should be handled or used by social media companies.	DHS_Part_02_pp_00456-00909.pdf	53		the file text of the page
+D13.2	quote_piece	In the event that CISA follows up to request further information, such a request is not a requirement or demand.	DHS_Part_02_pp_00456-00909.pdf	53		the file text of the page
 D07	fact	Aug. 21, 2020: Scully passes Twitter a report received from Colorado	DHS_Part_04_pp_01364-01817.pdf	51	long post	read on pages/DHS_Part_04_p-051.png
 D07.1	quote_piece	On Fri, Aug 21, 2020 at 12:29 PM	DHS_Part_04_pp_01364-01817.pdf	51		the file text of the page
 D07.2	quote_piece	received from Colorado.	DHS_Part_04_pp_01364-01817.pdf	51		the file text of the page

@@ -1,6 +1,6 @@
 element	card	picture	text	claims	source	font	size	x0	y0	x1	y1
 c1.e1	1	card_1_the_count.png	HOMELAND SECURITY RECORDS  ·  WHAT CISA PASSED ON		card.tsv:kicker	b	70	135	127	2090	179
-c1.e2	1	card_1_the_count.png	1 / 3		label:n_of	b	70	2739.25	125	2865.25	186
+c1.e2	1	card_1_the_count.png	1 / 4		label:n_of	b	70	2737.0625	125	2865.0625	186
 c1.e3	1	card_1_the_count.png	From June 2020 to Feb. 2021, CISA passed reports on	C.emails	card.tsv:headline	h	112	135	292	2793	402
 c1.e4	1	card_1_the_count.png	to companies in at least 127 e-mails. 64 were sent in	C.emails	card.tsv:headline	h	112	135	412	2673	522
 c1.e5	1	card_1_the_count.png	October 2020 and 51 in November.	C.emails	card.tsv:headline	h	112	135	532	1881	616
@@ -52,7 +52,7 @@ c1.e50	1	card_1_the_count.png	its first and last e-mail.		card.tsv:foot_principl
 c1.e51	1	card_1_the_count.png	Department of Homeland Security records released by Senator Rand Paul, Dec. 18, 2026		card.tsv:foot_source	r	70	135	2916	2816	2982
 c1.e52	1	card_1_the_count.png	(47 files, 19,955 pages). Every e-mail with its file and page: data/input/emails.tsv.		card.tsv:foot_source	r	70	135	3002	2558	3074
 c2.e1	2	card_2_what_the_companies_answered.png	HOMELAND SECURITY RECORDS  ·  WHAT THE COMPANIES ANSWERED		card.tsv:kicker	b	70	135	127	2492	179
-c2.e2	2	card_2_what_the_companies_answered.png	2 / 3		label:n_of	b	70	2724.859375	125	2864.859375	186
+c2.e2	2	card_2_what_the_companies_answered.png	2 / 4		label:n_of	b	70	2722.671875	125	2864.671875	186
 c2.e3	2	card_2_what_the_companies_answered.png	In at least 31 e-mails, the company's answer says it	C.acted:together	card.tsv:headline	h	112	135	292	2586	402
 c2.e4	2	card_2_what_the_companies_answered.png	acted on the report. 37 have no reply on these pages.	C.acted:together	card.tsv:headline	h	112	135	412	2687	524
 c2.e5	2	card_2_what_the_companies_answered.png	51 answers say only that the report was received, is under review or was escalated.		card.tsv:sub	r	72	135	568	2706	635
@@ -85,18 +85,30 @@ c2.e31	2	card_2_what_the_companies_answered.png	2	C.answer:other	count:answer:ot
 c2.e32	2	card_2_what_the_companies_answered.png	Each e-mail is classed by the words of the company's answer in the same thread.		card.tsv:foot_principle	b	70	135	1991	2688	2056
 c2.e33	2	card_2_what_the_companies_answered.png	Department of Homeland Security records released by Senator Rand Paul, Dec. 18, 2026		card.tsv:foot_source	r	70	135	2088	2816	2154
 c2.e34	2	card_2_what_the_companies_answered.png	(47 files, 19,955 pages). Every e-mail with its file and page: data/input/emails.tsv.		card.tsv:foot_source	r	70	135	2174	2558	2246
-c3.e1	3	card_3_one_e-mail_on_its_page.png	HOMELAND SECURITY RECORDS  ·  ONE E-MAIL ON ITS PAGE		card.tsv:kicker	b	70	135	127	2141	179
-c3.e2	3	card_3_one_e-mail_on_its_page.png	3 / 3		label:n_of	b	70	2722.984375	125	2864.984375	186
-c3.e3	3	card_3_one_e-mail_on_its_page.png	Election night, Nov. 3, 2020. A DHS task-force mailbox	Q.answer Q.forward	card.tsv:headline	h	102	135	293	2586	392
-c3.e4	3	card_3_one_e-mail_on_its_page.png	"(CFITF) writes to Twitter: ""Please see the below report from"	Q.answer Q.forward	card.tsv:headline	h	102	135	402	2783	500
-c3.e5	3	card_3_one_e-mail_on_its_page.png	"GA."" Thirty-one minutes later Twitter answers: ""This tweet"	Q.answer Q.forward	card.tsv:headline	h	102	135	513	2744	611
-c3.e6	3	card_3_one_e-mail_on_its_page.png	"has been actioned for misinformation."""	Q.answer Q.forward	card.tsv:headline	h	102	135	623	1847	697
-c3.e7	3	card_3_one_e-mail_on_its_page.png	"Then Twitter wrote again: ""Quick update. This was a false positive, with accurate"	P.page	card.tsv:sub	r	70	135	764	2560	830
-c3.e8	3	card_3_one_e-mail_on_its_page.png	"information. The tweet and the account have been reinstated."" DHS Part 02, file page 52"	P.page	card.tsv:sub	r	70	135	855	2807	921
-c3.e9	3	card_3_one_e-mail_on_its_page.png	"(printed ""Page 000678""), notice to file page 53."	P.page	card.tsv:sub	r	70	135	944	1568	1012
-c3.e10	3	card_3_one_e-mail_on_its_page.png	Left out: To and CC lines, addresses, Twitter's signature and account, caution banners,	P.page	card.tsv:number_label	r	70	135	3051	2738	3117
-c3.e11	3	card_3_one_e-mail_on_its_page.png	CFITF's thanks, the reported post (file page 53).	P.page	card.tsv:number_label	r	70	135	3136	1583	3208
-c3.e12	3	card_3_one_e-mail_on_its_page.png	Cut from the page images; no word changed. Marked: the line that passes the report		card.tsv:foot_principle	b	70	135	3290	2784	3355
-c3.e13	3	card_3_one_e-mail_on_its_page.png	on, and Twitter's two answers.		card.tsv:foot_principle	b	70	135	3382	1088	3443
-c3.e14	3	card_3_one_e-mail_on_its_page.png	Department of Homeland Security records released by Senator Rand Paul, Dec. 18, 2026:		card.tsv:foot_source	r	70	135	3479	2831	3545
-c3.e15	3	card_3_one_e-mail_on_its_page.png	DHS_Part_02_pp_00456-00909.pdf, pages 52 and 53.		card.tsv:foot_source	r	70	135	3571	1804	3637
+c3.e1	3	card_3_twitters_two_answers.png	HOMELAND SECURITY RECORDS  ·  TWITTER'S TWO ANSWERS		card.tsv:kicker	b	70	135	127	2215	179
+c3.e2	3	card_3_twitters_two_answers.png	3 / 4		label:n_of	b	70	2720.796875	125	2864.796875	186
+c3.e3	3	card_3_twitters_two_answers.png	Election night, Nov. 3, 2020. A DHS task-force mailbox	Q01 Q03	card.tsv:headline	h	102	135	293	2586	392
+c3.e4	3	card_3_twitters_two_answers.png	"(CFITF) writes to Twitter: ""Please see the below report from"	Q01 Q03	card.tsv:headline	h	102	135	402	2783	500
+c3.e5	3	card_3_twitters_two_answers.png	"GA."" Thirty-one minutes later Twitter answers: ""This tweet"	Q01 Q03	card.tsv:headline	h	102	135	513	2744	611
+c3.e6	3	card_3_twitters_two_answers.png	"has been actioned for misinformation."""	Q01 Q03	card.tsv:headline	h	102	135	623	1847	697
+c3.e7	3	card_3_twitters_two_answers.png	"Then Twitter wrote again: ""Quick update. This was a false positive, with accurate"	P.page	card.tsv:sub	r	70	135	764	2560	830
+c3.e8	3	card_3_twitters_two_answers.png	"information. The tweet and the account have been reinstated."" DHS Part 02, file page 52"	P.page	card.tsv:sub	r	70	135	855	2807	921
+c3.e9	3	card_3_twitters_two_answers.png	"(printed ""Page 000678"")."	P.page	card.tsv:sub	r	70	135	944	897	1012
+c3.e10	3	card_3_twitters_two_answers.png	Left out: To and CC lines, addresses, Twitter's signature and account, caution banners,	P.page	card.tsv:number_label	r	70	135	2906	2738	2972
+c3.e11	3	card_3_twitters_two_answers.png	CFITF's thanks; the forward and its notice are on card 4.	P.page	card.tsv:number_label	r	70	135	2997	1828	3059
+c3.e12	3	card_3_twitters_two_answers.png	Cut from the page image; lines re-broken to fit; no word changed. Marked: Twitter's		card.tsv:foot_principle	b	70	135	3145	2747	3210
+c3.e13	3	card_3_twitters_two_answers.png	two answers.		card.tsv:foot_principle	b	70	135	3242	555	3289
+c3.e14	3	card_3_twitters_two_answers.png	Department of Homeland Security records released by Senator Rand Paul, Dec. 18, 2026:		card.tsv:foot_source	r	70	135	3334	2831	3400
+c3.e15	3	card_3_twitters_two_answers.png	DHS_Part_02_pp_00456-00909.pdf, page 52.		card.tsv:foot_source	r	70	135	3426	1541	3492
+c4.e1	4	card_4_the_e-mail_and_its_notice.png	HOMELAND SECURITY RECORDS  ·  THE E-MAIL AND ITS NOTICE		card.tsv:kicker	b	70	135	127	2254	179
+c4.e2	4	card_4_the_e-mail_and_its_notice.png	4 / 4		label:n_of	b	70	2718.609375	125	2864.609375	186
+c4.e3	4	card_4_the_e-mail_and_its_notice.png	The e-mail that passed the Georgia report on to Twitter	Q04	card.tsv:headline	h	102	135	293	2583	392
+c4.e4	4	card_4_the_e-mail_and_its_notice.png	"carries this notice: ""CISA affirms that it neither has nor seeks"	Q04	card.tsv:headline	h	102	135	403	2820	477
+c4.e5	4	card_4_the_e-mail_and_its_notice.png	the ability to remove or edit what information is made	Q04	card.tsv:headline	h	102	135	513	2524	611
+c4.e6	4	card_4_the_e-mail_and_its_notice.png	"available on social media platforms."""	Q04	card.tsv:headline	h	102	135	623	1733	720
+c4.e7	4	card_4_the_e-mail_and_its_notice.png	"DHS Part 02, file pages 52 and 53 (printed ""Page 000678"" and ""Page 000679"")."	P.page	card.tsv:sub	r	70	135	762	2572	830
+c4.e8	4	card_4_the_e-mail_and_its_notice.png	Left out: Twitter's answers (card 3); the report and the reported post (file page 53).	P.page	card.tsv:number_label	r	70	135	3145	2613	3217
+c4.e9	4	card_4_the_e-mail_and_its_notice.png	Cut from the page images; lines re-broken to fit; no word changed. Marked: the line		card.tsv:foot_principle	b	70	135	3299	2742	3364
+c4.e10	4	card_4_the_e-mail_and_its_notice.png	that passes the report on.		card.tsv:foot_principle	b	70	135	3391	944	3456
+c4.e11	4	card_4_the_e-mail_and_its_notice.png	Department of Homeland Security records released by Senator Rand Paul, Dec. 18, 2026:		card.tsv:foot_source	r	70	135	3488	2831	3554
+c4.e12	4	card_4_the_e-mail_and_its_notice.png	DHS_Part_02_pp_00456-00909.pdf, pages 52 and 53.		card.tsv:foot_source	r	70	135	3580	1804	3646

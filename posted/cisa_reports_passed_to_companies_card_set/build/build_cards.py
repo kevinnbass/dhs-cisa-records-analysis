@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""build_cards.py --out <folder>: draws the two pictures of this folder and its tables (counts.tsv, elements.tsv, layout.tsv,
+"""build_cards.py --out <folder>: draws the four pictures of this folder and its tables (counts.tsv, elements.tsv, layout.tsv,
 cards.tsv) from data/input/ and pages/, with one command.
 
   python3 -I -B build/build_cards.py --out out

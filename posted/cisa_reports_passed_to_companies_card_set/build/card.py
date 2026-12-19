@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""card.py: draws the two cards of this folder from its own tables.
+"""card.py: draws the four cards of this folder from its own tables.
 
   python3 -I -B build/build_cards.py --out <folder>      (the one command; it calls draw_all below)
 
 Reads data/input/emails.tsv (one row a distinct e-mail in which CISA passed a report on to a company), data/input/card.tsv (the
-cards' own sentences, with {count} slots), data/input/cut_rows.tsv (the rows of the page image shown on card 2) and pages/.
-Writes card_1_the_count.png, card_2_what_the_companies_answered.png, card_3_one_e-mail_on_its_page.png, counts.tsv, elements.tsv, layout.tsv and cards.tsv.
+cards' own sentences, with {count} slots), data/input/cut_rows.tsv (the rows of the page image shown on cards 3 and 4) and pages/.
+Writes card_1_the_count.png, card_2_what_the_companies_answered.png, card_3_twitters_two_answers.png,
+card_4_the_e-mail_and_its_notice.png, counts.tsv, elements.tsv, layout.tsv and cards.tsv.
 Every word on a card is a cell of data/input/card.tsv with its slots filled from counts.tsv, a class or company named in
 data/input/emails.tsv, or a fixed label of LABELS. The cut is the page image's own pixels, resized; nothing is retouched.
 Needs Python 3 with Pillow and numpy; fonts in build/fonts/."""
@@ -283,72 +284,132 @@ def card_answers(cardrow, counts, total_cards, provisional):
 
 
 # ======================= the cut: rows of the page image, re-broken at gaps between words =======================
+INK_LEVEL, PAD, BLOCK_GAP, INDENT, SHEET_X, SHEET_Y = 140, 10, 36, 60, 46, 38
 _INK, _PAGES = {}, {}
 
 
-def pieces_of(img, row, scale, maxw):
-    if row['page_image'] not in _INK:
-        _INK[row['page_image']] = np.asarray(img.convert('L')) < 140
-    a = _INK[row['page_image']]
+def page_of(name):
+    if name not in _PAGES:
+        _PAGES[name] = Image.open(here(name)).convert('RGB')
+        _INK[name] = np.asarray(_PAGES[name].convert('L')) < INK_LEVEL
+    return _PAGES[name]
+
+
+def words_of(row):
+    """The row's pieces between gaps of at least word_gap blank columns: [(first ink column, column after the last ink)]."""
+    page_of(row['page_image'])
     x0, y0, x1, y1 = (int(row[k]) for k in ('x0', 'y0', 'x1', 'y1'))
-    if (x1 - x0) * scale <= maxw:
-        return [(x0, x1)]
-    ink = a[y0:y1, x0:x1].any(0)
-    gaps, run = [], 0
-    for i, v in enumerate(ink):
-        if not v:
-            run += 1
-        else:
-            if run >= 14:
-                gaps.append(x0 + i - run // 2)
-            run = 0
-    ok = [g for g in gaps if (g - x0) * scale <= maxw and (x1 - g) * scale <= maxw]
-    if not ok:
-        raise SystemExit(f'cut row {row["row"]}: no gap between words splits it within {maxw}px')
-    mid = (x0 + x1) / 2
-    g = min(ok, key=lambda g: (abs(g - mid), g))
-    return [(x0, g), (g, x1)]
+    cols = np.flatnonzero(_INK[row['page_image']][y0:y1, x0:x1].any(0)) + x0
+    cuts = np.flatnonzero(np.diff(cols) > int(row['word_gap']))
+    starts = [cols[0]] + [cols[i + 1] for i in cuts]
+    ends = [cols[i] + 1 for i in cuts] + [cols[-1] + 1]
+    return [(int(a), int(b)) for a, b in zip(starts, ends)]
 
 
-def card_cut(cardrow, rows, counts, total_cards, provisional, scale, dry=False):
-    c = Card(3, 'card_3_one_e-mail_on_its_page.png', MAXH + 400)
-    y = head(c, cardrow, counts, total_cards, provisional)
-    y = c.wrap(MARGIN, y, fill(cardrow['headline'], counts), 'h', SIZE['headline'] - 10, INK, W - 2 * MARGIN, 1.08, 'card.tsv:headline', 'Q.answer Q.forward')
-    y = c.wrap(MARGIN, y + 18, fill(cardrow['sub'], counts), 'r', SIZE['small'], SECOND, W - 2 * MARGIN, 1.3, 'card.tsv:sub', 'P.page')
-    y += 40
-    sheet_top = y
-    inner = W - 2 * MARGIN - 2 * 50
-    pages = {}
-    yy = y + 50
-    prev_block = None
+def groups_of(rows):
+    """Rows that run on (one paragraph of the page) make one group; every other row is a group of its own."""
+    G = []
     for r in rows:
-        if r['page_image'] not in _PAGES:
-            _PAGES[r['page_image']] = Image.open(here(r['page_image'])).convert('RGB')
-        img = _PAGES[r['page_image']]
-        if prev_block is not None and r['block'] != prev_block:
-            yy += 46
-        prev_block = r['block']
-        y0, y1 = int(r['y0']) - 6, int(r['y1']) + 6
-        parts = pieces_of(img, r, scale, inner)
-        for i, (px0, px1) in enumerate(parts):
-            px0 = px0 - 10 if i == 0 else px0
-            px1 = px1 + 10 if i == len(parts) - 1 else px1
-            w_, h_ = round((px1 - px0) * scale), round((y1 - y0) * scale)
-            if dry:
-                yy += h_ + 2
-                continue
-            reg = img.crop((px0, y0, px1, y1)).resize((w_, h_), Image.LANCZOS)
-            x = MARGIN + 50 + (0 if i == 0 else 60)
-            if r['mark'] == 'yes':
-                arr = np.asarray(reg).astype(np.int16)
-                wash = np.array(Image.new('RGB', (1, 1), ACCENT_BG)).reshape(1, 1, 3).astype(np.int16)
-                reg = Image.fromarray(np.minimum(arr, wash).astype(np.uint8))
-            c.im.paste(reg, (x, yy))
-            c.layout.append([3, 'piece', x, yy, x + w_, yy + h_, '', f"{r['page_image']} row={r['row']} part={i + 1} box={px0},{y0},{px1},{y1} scale={scale:.4f} mark={r['mark']}"])
-            if r['mark'] == 'yes':
-                c.rect((x, yy + h_ - 2, x + w_, yy + h_ + 6), ACCENT, 'underline', f"row={r['row']}")
-            yy += h_ + 2
-    sheet_bottom = yy + 50
+        if r['runs_on'] == 'yes':
+            G[-1].append(r)
+        else:
+            G.append([r])
+    return G
+
+
+_WORDS = {}
+
+
+def lines_of(group, scale, maxw):
+    """The group's lines: each a list of spans (row, first page column, last page column), in the page's order. A group is broken
+    only where the page has a gap between words, into the fewest lines that fit maxw, as even as they come."""
+    key = group[0]['row']
+    if key not in _WORDS:
+        _WORDS[key] = []
+        for r in group:
+            ww = words_of(r)
+            for i, (a, b) in enumerate(ww):   # up to PAD blank columns on each side, never past the middle of a gap
+                left = PAD if i == 0 else min(PAD, (a - ww[i - 1][1]) // 2)
+                right = PAD if i == len(ww) - 1 else min(PAD, (ww[i + 1][0] - b) // 2)
+                _WORDS[key].append((r, i, a - left, b + right))
+    W_ = _WORDS[key]
+    n = len(W_)
+
+    def spans(i, j):
+        out = []
+        for r, k, a, b in W_[i:j]:
+            if out and out[-1][0] is r:
+                out[-1][2] = b
+            else:
+                out.append([r, a, b])
+        return out
+
+    def width(i, j):
+        return sum(round((b - a) * scale) for _, a, b in spans(i, j))
+    if width(0, n) <= maxw:
+        return [spans(0, n)]
+    best = {0: (0, 0, None)}
+    for j in range(1, n + 1):
+        for i in range(j - 1, -1, -1):
+            w_ = width(i, j) + (INDENT if i and len(group) == 1 else 0)
+            if w_ > maxw:
+                break
+            if i in best:
+                c = (best[i][0] + 1, best[i][1] + (maxw - w_) ** 2, i)
+                if j not in best or c[:2] < best[j][:2]:
+                    best[j] = c
+    if n not in best:
+        return None   # a word wider than the card at this scale
+    cut, j = [], n
+    while j:
+        cut.append(spans(best[j][2], j)); j = best[j][2]
+    return cut[::-1]
+
+
+def card_cut(n, name, cardrow, rows, counts, total_cards, provisional, scale, line_gap, dry=False):
+    c = Card(n, name, MAXH + 2400)
+    y = head(c, cardrow, counts, total_cards, provisional)
+    y = c.wrap(MARGIN, y, fill(cardrow['headline'], counts), 'h', SIZE['headline'] - 10, INK, W - 2 * MARGIN, 1.08, 'card.tsv:headline', cardrow['claims'])
+    y = c.wrap(MARGIN, y + 18, fill(cardrow['sub'], counts), 'r', SIZE['small'], SECOND, W - 2 * MARGIN, 1.3, 'card.tsv:sub', 'P.page')
+    y += 34
+    sheet_top = y
+    inner = W - 2 * MARGIN - 2 * SHEET_X
+    yy = y + SHEET_Y
+    prev_block, split = None, False
+    for g in groups_of(rows):
+        if prev_block is not None and g[0]['block'] != prev_block:
+            yy += BLOCK_GAP
+        prev_block = g[0]['block']
+        # one height above and below the baseline for the whole paragraph, so its lines stand evenly
+        above = max(int(r['baseline']) - int(r['y0']) for r in g) + 4
+        below = max(int(r['y1']) - int(r['baseline']) for r in g) + 4
+        if g[0]['mark'] == 'yes':
+            below = max(below, 11)   # room for the underline
+        h_ = round((above + below) * scale)
+        lines = lines_of(g, scale, inner)
+        if lines is None:
+            return None, MAXH * 9
+        split = split or len(lines) != len(g) or len(lines) > 1
+        part = {}
+        for i, line in enumerate(lines):
+            x = MARGIN + SHEET_X + (INDENT if i and len(g) == 1 else 0)
+            for r, px0, px1 in line:
+                w_ = round((px1 - px0) * scale)
+                part[r['row']] = part.get(r['row'], 0) + 1
+                if not dry:
+                    y0, y1 = int(r['baseline']) - above, int(r['baseline']) + below
+                    reg = page_of(r['page_image']).crop((px0, y0, px1, y1)).resize((w_, h_), Image.LANCZOS)
+                    if r['mark'] == 'yes':
+                        arr = np.asarray(reg).astype(np.int16)
+                        wash = np.array(Image.new('RGB', (1, 1), ACCENT_BG)).reshape(1, 1, 3).astype(np.int16)
+                        reg = Image.fromarray(np.minimum(arr, wash).astype(np.uint8))
+                    c.im.paste(reg, (x, yy))
+                    c.layout.append([n, 'piece', x, yy, x + w_, yy + h_, '', f"{r['page_image']} row={r['row']} part={part[r['row']]} box={px0},{y0},{px1},{y1} scale={scale:.4f} mark={r['mark']}"])
+                    if r['mark'] == 'yes':
+                        c.rect((x, yy + h_ - 2, x + w_, yy + h_ + 6), ACCENT, 'underline', f"row={r['row']}")
+                x += w_
+            yy += h_ + line_gap
+    sheet_bottom = yy - line_gap + SHEET_Y
     # the sheet: a hairline frame round the page's own white (drawn under nothing: lines only)
     for box in ((MARGIN, sheet_top, W - MARGIN, sheet_top + 3), (MARGIN, sheet_bottom - 3, W - MARGIN, sheet_bottom),
                 (MARGIN, sheet_top, MARGIN + 3, sheet_bottom), (W - MARGIN - 3, sheet_top, W - MARGIN, sheet_bottom)):
@@ -356,16 +417,19 @@ def card_cut(cardrow, rows, counts, total_cards, provisional, scale, dry=False):
     y = sheet_bottom + 30
     y = c.wrap(MARGIN, y, fill(cardrow['number_label'], counts), 'r', SIZE['small'], SECOND, W - 2 * MARGIN, 1.3, 'card.tsv:number_label', 'P.page')
     y += 20
-    split = any(l[1] == 'piece' and 'part=2' in l[7] for l in c.layout)
     y = foot(c, y, cardrow, counts, {'rebroken': LABELS['rebroken'] if split else ''})
     return c, y + 90
+
+
+# card, picture, claims of its headline, largest scale tried (hundredths), blank between two lines
+CUTS = [(3, 'card_3_twitters_two_answers.png', 'Q01 Q03', 245, 12), (4, 'card_4_the_e-mail_and_its_notice.png', 'Q04', 245, 6)]
 
 
 def draw_all(out):
     emails = tsv(here('data', 'input', 'emails.tsv'))
     cards = {r['card']: r for r in tsv(here('data', 'input', 'card.tsv'))}
     rows = tsv(here('data', 'input', 'cut_rows.tsv'))
-    N = 3
+    N = 4
     for caps in CAPS:
         C = make_counts(emails, caps)
         counts = {k: v for k, v, _ in C}
@@ -374,25 +438,29 @@ def draw_all(out):
         c2, h2 = card_answers(cards['2'], counts, N, provisional)
         if max(h1, h2) <= MAXH:
             break
-    # card 3: the largest scale (in steps of 0.01) that keeps the card within MAXH
-    for s in [x / 100 for x in range(180, 100, -1)]:
-        _, h3 = card_cut(cards['3'], rows, counts, N, provisional, s, dry=True)
-        if h3 <= MAXH:
-            break
-    c3, h3 = card_cut(cards['3'], rows, counts, N, provisional, s)
-    made = []
-    for c, h in ((c1, h1), (c2, h2), (c3, h3)):
-        im = c.im.crop((0, 0, W, h))
-        im.save(os.path.join(out, c.name), format='PNG', optimize=False)
+    made = [(c1, h1), (c2, h2)]
+    # cards 3 and 4: each the largest scale (in steps of 0.01) that keeps the card within MAXH; one scale a card
+    cut_scale = {}
+    for n, name, claims, smax, line_gap in CUTS:
+        cr = dict(cards[str(n)], claims=claims)
+        mine = [r for r in rows if r['card'] == str(n)]
+        for s in [x / 100 for x in range(smax, 100, -1)]:
+            _, h = card_cut(n, name, cr, mine, counts, N, provisional, s, line_gap, dry=True)
+            if h <= MAXH:
+                break
+        c, h = card_cut(n, name, cr, mine, counts, N, provisional, s, line_gap)
+        cut_scale[n] = s
         made.append((c, h))
+    for c, h in made:
+        c.im.crop((0, 0, W, h)).save(os.path.join(out, c.name), format='PNG', optimize=False)
     w = lambda name, header, rowsout: _write(os.path.join(out, name), header, rowsout)
     w('counts.tsv', ['count', 'value', 'status'], C)
     w('elements.tsv', ['element', 'card', 'picture', 'text', 'claims', 'source', 'font', 'size', 'x0', 'y0', 'x1', 'y1'],
       [e for c, _ in made for e in c.elements])
     w('layout.tsv', ['card', 'kind', 'x0', 'y0', 'x1', 'y1', 'color', 'detail'], [l for c, _ in made for l in c.layout])
     w('cards.tsv', ['card', 'picture', 'kind', 'width', 'height', 'scale_of_the_cut', 'bars_before_all_other'],
-      [[1, c1.name, 'count', W, h1, '', ' '.join(map(str, caps))], [2, c2.name, 'count', W, h2, '', ' '.join(map(str, caps))],
-       [3, c3.name, 'cut', W, h3, f'{s:.2f}', '']])
+      [[1, c1.name, 'count', W, h1, '', ' '.join(map(str, caps))], [2, c2.name, 'count', W, h2, '', ' '.join(map(str, caps))]]
+      + [[c.n, c.name, 'cut', W, h, f'{cut_scale[c.n]:.2f}', ''] for c, h in made[2:]])
     return 0
 
 
