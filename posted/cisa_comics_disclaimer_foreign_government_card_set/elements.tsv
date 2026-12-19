@@ -1,0 +1,42 @@
+card	element	text	source
+1	kicker	HOMELAND SECURITY RECORDS  ·  CISA'S COMICS: THE DISCLAIMER  1 / 2	
+1	headline	The disclaimer supplied for CISA’s second comic names a foreign government or a nation-state 4 times. The disclaimer page of its third comic: 0.	
+1	sub	“Bug Bytes”: the disclaimer as CISA’s contractor quotes it on July 4, 2022, asking CISA to review it for the third comic. “Train Reaction”: the disclaimer page of the copy in the release, undated.	
+1	panel_1	ONE MARK FOR EACH PLACE THAT SAYS “FOREIGN” OR “NATION-STATE”	
+1	label_A	“Bug Bytes”, as quoted July 4, 2022	
+1	big_A	4	count:places_A
+1	mark_A1	1	
+1	mark_words_A1	“foreign government-backed disinformation campaigns”	
+1	mark_A2	2	
+1	mark_words_A2	“a foreign government”	
+1	mark_A3	3	
+1	mark_words_A3	“a foreign government-backed campaign”	
+1	mark_A4	4	
+1	mark_words_A4	“actual nation-state adversary activity”	
+1	label_B	“Train Reaction”, disclaimer page	
+1	big_B	0	count:places_B
+1	mark_none_B		
+1	none_B	no place says “foreign” or “nation-state”	
+1	panel_2	THE SAME THREE PLACES, IN EACH TEXT	
+1	column_A	“Bug Bytes”, as quoted July 4, 2022	
+1	column_B	“Train Reaction”, disclaimer page	
+1	swap_A1	“foreign government-backed disinformation campaigns”	
+1	swap_B1	“mis-, dis-, and mal- information campaigns”	
+1	swap_A2	“CISA celebrates the First Amendment rights of all U.S. persons without restriction.”	
+1	swap_B2	“CISA respects the first amendment rights of all U.S. persons without restriction.”	
+1	swap_A3	“actual nation-state adversary activity”	
+1	swap_B3	“actual adversary tactics”	
+1	foot_principle	A mark is a place where the text says “foreign” or “nation-state”. Words as printed; both texts whole, cut from the pages, on card 2.	
+1	foot_source	Department of Homeland Security records released by Senator Rand Paul, Dec. 18, 2026: DHS Part 43, file page 453 (printed Page 0001046); DHS Part 40, file page 130.	
+2	kicker	HOMELAND SECURITY RECORDS  ·  CISA'S COMICS: THE TWO PAGES  2 / 2	
+2	headline	Both texts whole, cut from the pages. Numbered: the 4 places of card 1. Marked: the words that differ.	
+2	label_A	July 4, 2022, Kannan Raj, CTEC, MDM Program Manager, to three CISA addresses: “This was the one that CISA provide for the prior Bug Bytes Graphic Novel.” DHS Part 43, file page 453.	
+2	cut_A	DHS_Part_43_pp_19070-19523.pdf, file page 453: the disclaimer, cut from the page image; 13 printed lines set	cut
+2	number_1	1	
+2	number_2	2	
+2	number_3	3	
+2	number_4	4	
+2	label_B	“Train Reaction”, the third comic: its disclaimer page, undated. DHS Part 40, file page 130.	
+2	cut_B	DHS_Part_40_pp_17708-18161.pdf, file page 130: the disclaimer, cut from the page image; 13 printed lines set	cut
+2	foot_principle	Cut from the page images; no word changed; lines re-broken to fit.	
+2	foot_source	Department of Homeland Security records released by Senator Rand Paul, Dec. 18, 2026.	

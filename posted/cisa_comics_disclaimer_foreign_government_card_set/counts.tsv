@@ -1,0 +1,4 @@
+count	value	file	page	rests_on
+places_A	4	DHS_Part_43_pp_19070-19523.pdf	453	rows of places.tsv with version A: foreign government-backed disinformation campaigns; a foreign government; a foreign government-backed campaign; actual nation-state adversary activity
+places_B	0	DHS_Part_40_pp_17708-18161.pdf	130	rows of places.tsv with version B (none: no word "foreign" or "nation-state" in the text)
+date_A	July 4, 2022	DHS_Part_43_pp_19070-19523.pdf	453	the page prints "Sent: Mon 7/4/2022 3:58:45 PM (UTC)"

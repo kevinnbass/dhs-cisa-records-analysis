@@ -1,0 +1,18 @@
+crop	line	word_from	word_to	kind	place	words
+A	2	1	4	place	1	foreign government-backed disinformation campaigns
+A	4	19	19	differs		including
+A	5	1	8	differs		opinions or beliefs that align with those of
+A	5	9	11	place	2	a foreign government,
+A	5	12	14	differs		are expressed by
+A	5	15	17	place	3	a foreign government-backed
+A	6	1	1	place	3	campaign,
+A	6	2	6	differs		or dissent from the majority.
+A	6	8	11	differs		celebrates the First Amendment
+A	7	6	8	place	4	nation-state adversary activity,
+B	2	10	11	differs		mis-, dis-,
+B	3	1	4	differs		and mal- information campaigns
+B	8	1	4	differs		respects the first amendment
+B	9	6	7	differs		adversary tactics,
+B	11	4	8	differs		Any positions expressed by fictional
+B	12	1	8	differs		characters herein regarding any particular issues or technologies
+B	13	1	11	differs		do not represent the positions of CISA or the federal government.

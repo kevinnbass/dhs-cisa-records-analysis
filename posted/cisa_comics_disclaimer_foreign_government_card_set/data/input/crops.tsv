@@ -1,0 +1,3 @@
+crop	file	page	printed_number	page_image	x0	y0	x1	y1	ink	slant	word_gap	scale	out_pitch_src	heading_lines
+A	DHS_Part_43_pp_19070-19523.pdf	453	Page 0001046	pages/DHS_Part_43_p-453.png	150	1695	2400	2160	dark	0.2	9	1.95	44	0
+B	DHS_Part_40_pp_17708-18161.pdf	130		pages/DHS_Part_40_p-130.png	900	8350	7550	11700	light	0	40	0.37	232	0
