@@ -1,6 +1,7 @@
 path	bytes	sha256	role
 CHECKS.md	1340	1ec833e96457505df96c970b16adf09511e59e39d38557d3175f4b5e6ca1bd12	table or note
 LIMITS.md	9493	3f3748572bacc280c76fb94ae66546bcd197220f43b811d138c8e65e98301692	table or note
+README.md	3675	a295546f8c655918f5e9a3d0549435fc2c1010f8d9b3a0f5fff5f78e1115a432	the page of the folder: the finding, the picture, its limits, its sources and the check
 REPRODUCE.md	2233	d98901d2a5f2bc9dd23ccf711cf7f658500096ed7a4397558f63945b186d83fe	table or note
 build/EXPECTED.sha256	674	a5064bdb2fe363312542c79dc060965aa4e23d356029c28a64e0342445c0ff74	build script
 build/build_cards.py	748	c7d519a49c03a4478ccc3234bfc18ff6175cccf7d810103b5e8f0e2482d89b1d	build script

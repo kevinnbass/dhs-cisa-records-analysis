@@ -2,6 +2,7 @@ file	what	bytes	sha256
 CHECKS.md	what check_card.py checks	2737	013aa20d3ac75fd24ce9d3703313a73cfc10ad10b5f17947799183f24ab2b993
 LIMITS.md	what the pages do not show; limits of the cards	9668	8fe7e77569702cc447dbde6b6c4e8703298a32967325d07a5eb1813f36de4a6d
 PROVISIONAL_NUMBERS.tsv	every number not yet ruled by the records owner	56	cdd13a95a31491c9f0673a67b81773e82e00911289fc7016b967d8a13112a127
+README.md	the page of the folder: the finding, the picture, its limits, its sources and the check	3953	a59b24970bc9efdce5ba444c758cfa41fdbfb75f8c86ba2f65ef1ee561e36973
 REPRODUCE.md	how to rebuild the pictures from the released files	3671	37575cabe661a715d4d5086a06a40dbe4178867d1c3030d65fcbe3b991b5eacd
 build/EXPECTED.sha256	build	702	cce5f403c32b639b2d988ad556f977f0aef9a1302949b4bc5236b847846c0130
 build/build_cards.py	build	743	a5c088e7aabd3fad8340960cc86b209a5a778743fcaf7e175bf2afc4c0f558ab
